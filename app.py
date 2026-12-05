@@ -35,6 +35,7 @@ elif mode == "Direktori laporan":
         col.page_link(f"pages/{route}.py", label=f"{label} →")
     st.page_link("pages/5_kalender_transaksi.py", label="Kalender transaksi →")
     st.page_link("pages/4_etl_monitor.py", label="Monitor gudang data →")
+    st.page_link("pages/6_mti_sus_evaluation.py", label="Evaluasi MTI & SUS (20 Responden) →")
 else:
     days = daily_activity()
     if days.empty:
