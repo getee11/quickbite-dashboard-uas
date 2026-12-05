@@ -1,0 +1,73 @@
+<script type="module">
+const host = parent.document;
+const frame = window.frameElement;
+const script = host.createElement("script");
+script.type = "module";
+script.textContent = `(${enhance.toString()})(document.getElementById("${frame.id = "qb-" + crypto.getRandomValues(new Uint32Array(1))[0]}"))`;
+host.head.append(script);
+script.remove();
+
+async function enhance(frame) {
+  if (!frame?.isConnected) return;
+  const media = matchMedia("(prefers-reduced-motion: reduce)");
+  let dispose = () => {};
+  let generation = 0;
+  async function start() {
+    const current = ++generation;
+    dispose();
+    if (media.matches) return;
+    const main = document.querySelector('[data-testid="stMain"], section.main');
+    if (!main) return;
+    const cards = '[data-testid="stMetric"], [data-testid="stPageLink"]';
+    const live = () => frame.isConnected && current === generation;
+    const active = new Set();
+    dispose = () => {
+      for (const cleanup of active) cleanup();
+      active.clear();
+    };
+    await Promise.allSettled([
+      (async () => {
+        const { animate } = await import("https://esm.sh/motion@12.23.12");
+        if (!live()) return;
+        const hover = event => {
+          const card = event.target.closest(cards);
+          if (card && !card.contains(event.relatedTarget)) {
+            animate(card, { y: event.type === "pointerover" ? -2 : 0 }, { duration: 0.16 });
+          }
+        };
+        main.addEventListener("pointerover", hover);
+        main.addEventListener("pointerout", hover);
+        active.add(() => {
+          main.removeEventListener("pointerover", hover);
+          main.removeEventListener("pointerout", hover);
+          main.querySelectorAll(cards).forEach(card => animate(card, { opacity: 1, y: 0 }, { duration: 0 }));
+        });
+      })(),
+      (async () => {
+        const [{ gsap }, { ScrollTrigger }] = await Promise.all([
+          import("https://esm.sh/gsap@3.12.5"),
+          import("https://esm.sh/gsap@3.12.5/ScrollTrigger")
+        ]);
+        if (!live()) return;
+        gsap.registerPlugin(ScrollTrigger);
+        const bar = document.createElement("div");
+        bar.style.cssText = "position:fixed;bottom:0;left:0;right:0;height:2px;background:#17654f;transform:scaleX(0);transform-origin:left;pointer-events:none;z-index:1000";
+        document.body.append(bar);
+        const tween = gsap.to(bar, { scaleX: 1, ease: "none", scrollTrigger: {
+          scroller: main, start: 0, end: "max", scrub: true
+        }});
+        const resize = new ResizeObserver(() => tween.scrollTrigger.refresh());
+        resize.observe(main.firstElementChild || main);
+        active.add(() => { resize.disconnect(); tween.scrollTrigger.kill(); tween.kill(); bar.remove(); });
+      })()
+    ]);
+  }
+  media.addEventListener("change", start);
+  frame.contentWindow.addEventListener("pagehide", () => {
+    generation++;
+    media.removeEventListener("change", start);
+    dispose();
+  }, { once: true });
+  start();
+}
+</script>

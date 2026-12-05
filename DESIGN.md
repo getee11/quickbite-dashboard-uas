@@ -1,0 +1,2 @@
+# QuickBite · Citrus Garden
+Kanvas gading (#fcfcf7), panel putih (#ffffff), dan sidebar mint menempatkan data di atas latar terang. Pakai hijau (#17654f) untuk seri utama dan menu aktif, serta aprikot (#fff0df) untuk catatan bulanan. Teks utama berwarna #193a32. Judul editorial memakai Georgia, label memakai sans-serif, dan KPI memakai angka tabular. Foto hidangan berada pada sampul dan direktori laporan.

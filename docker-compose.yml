@@ -1,0 +1,16 @@
+services:
+  dashboard:
+    build: .
+    container_name: quickbite-dashboard
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./app.py:/app/app.py:ro
+      - ./dashboard_ui.py:/app/dashboard_ui.py:ro
+      - ./pages:/app/pages:ro
+      - ./assets:/app/assets:ro
+      - ./.streamlit:/app/.streamlit:ro
+      - ./data:/app/data:ro
+    restart: unless-stopped
+    environment:
+      - PYTHONUNBUFFERED=1

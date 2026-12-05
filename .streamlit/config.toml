@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#17654f"
+backgroundColor = "#fcfcf7"
+secondaryBackgroundColor = "#edf4ef"
+textColor = "#193a32"
+
+[server]
+fileWatcherType = "poll"
+runOnSave = true
+
+[client]
+showSidebarNavigation = false
