@@ -17,10 +17,9 @@ page_heading("merchant",
 def load_data():
     path = os.path.join(os.path.dirname(__file__), '..', 'data', 'quickbite_marts', 'view_merchant_performance.csv')
     df = pd.read_csv(path)
-    df['restaurant_name'] = df['restaurant_name'].fillna('Unassigned Merchant')
-    df['city'] = df['city'].fillna('Unknown City')
+    df['restaurant_id'] = df['restaurant_id'].astype('Int64')
+    df['city'] = df['city'].fillna('Kota belum tercatat')
     df['merchant_rank'] = df['merchant_rank'].fillna(9999)
-    df['average_rating'] = df['average_rating'].fillna(0.0)
     return df
 
 df = load_data()
@@ -39,14 +38,20 @@ if selected_city != 'All':
 else:
     df_filtered = df
 
+known = df_filtered.dropna(subset=["restaurant_id"])
+named = known.restaurant_name.notna().sum()
+missing_id = df_filtered[df_filtered.restaurant_id.isna()]
+st.caption(f"Nama restoran tersedia untuk {number(named)} dari {number(known.restaurant_id.nunique())} merchant. "
+           "Merchant lainnya ditampilkan menggunakan ID transaksi.")
+
 ranking, summary = st.columns([2, 1])
 with ranking:
     st.subheader("Peringkat omzet")
-    df_top = df_filtered.sort_values(by='merchant_sales', ascending=False).head(top_n)
+    df_top = known.sort_values(by='merchant_sales', ascending=False).head(top_n)
 
     df_top = df_top.copy()
     df_top["merchant_label"] = df_top.apply(
-        lambda row: f"{row.restaurant_name} · {int(row.restaurant_id)}" if pd.notna(row.restaurant_id) else "Tanpa ID", axis=1)
+        lambda row: f"{row.restaurant_name} · {row.restaurant_id}" if pd.notna(row.restaurant_name) else f"ID {row.restaurant_id}", axis=1)
     fig_bar = px.bar(
         df_top,
         x='merchant_sales',
@@ -61,7 +66,6 @@ with ranking:
     show_chart(fig_bar)
 
 with summary:
-    known = df_filtered.dropna(subset=["restaurant_id"])
     leaders = known.groupby("restaurant_id").merchant_sales.sum().nlargest(5)
     total_sales = df_filtered.merchant_sales.sum()
     st.subheader("Konsentrasi omzet merchant")
@@ -76,11 +80,15 @@ with summary:
 
 st.subheader("Total untuk wilayah terpilih")
 col1, col2, col3, col4 = st.columns(4)
-col1.metric("Merchant aktif", number(len(df_filtered)))
+col1.metric("Merchant aktif", number(known.restaurant_id.nunique()))
 col2.metric("Omzet merchant", f"INR {number(df_filtered['merchant_sales'].sum())}")
 col3.metric("Jumlah pesanan", number(df_filtered['order_volume'].sum()))
 rating = df_filtered.loc[df_filtered.average_rating > 0, "average_rating"].mean()
 col4.metric("Rating rata-rata", f"{number(rating, 2)} / 5" if pd.notna(rating) else "—")
+
+if not missing_id.empty:
+    st.caption(f"Total mencakup {number(missing_id.order_volume.sum())} pesanan tanpa ID merchant "
+               f"(INR {number(missing_id.merchant_sales.sum())}). Pesanan ini dikecualikan dari peringkat.")
 
 st.subheader("Buku merchant")
 st.dataframe(
