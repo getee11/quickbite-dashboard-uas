@@ -10,7 +10,7 @@ export function mountTopography(main) {
   frame.title = 'QuickBite interactive topography background';
   frame.setAttribute('aria-hidden', 'true');
   frame.tabIndex = -1;
-  frame.src = `${win.location.origin}/app/static/topography/topography.html`;
+  frame.srcdoc = atob("__QB_DOCUMENT__");
   frame.style.cssText = 'position:fixed;inset:0;width:100vw;height:100vh;border:0;z-index:0;pointer-events:none;background:transparent';
   main.prepend(frame);
 

@@ -1,6 +1,7 @@
 from html import escape
 from pathlib import Path
 import base64
+import re
 
 import streamlit as st
 
@@ -13,6 +14,19 @@ def photo_url(key: str) -> str:
         return ""
     data = base64.b64encode(path.read_bytes()).decode("ascii")
     return f"data:image/jpeg;base64,{data}"
+
+
+def topography_document():
+    folder = ASSETS.parent / "static" / "topography"
+    html = (folder / "topography.html").read_text()
+
+    def embed(match):
+        path = folder / "assets" / match.group(1)
+        mime = "text/css" if path.suffix == ".css" else "text/javascript"
+        data = base64.b64encode(path.read_bytes()).decode("ascii")
+        return f'"data:{mime};base64,{data}"'
+
+    return re.sub(r'"\./assets/([\w.-]+\.(?:js|css))"', embed, html)
 
 
 def apply_design(current: str):
@@ -38,7 +52,9 @@ def apply_design(current: str):
     if motion.exists():
         motion_html = motion.read_text()
         if topo_module.exists():
-            source = base64.b64encode(topo_module.read_bytes()).decode("ascii")
+            document = base64.b64encode(topography_document().encode()).decode("ascii")
+            module = topo_module.read_text().replace("__QB_DOCUMENT__", document)
+            source = base64.b64encode(module.encode()).decode("ascii")
             motion_html = motion_html.replace("__QB_TOPOGRAPHY_MODULE__", source)
         st.components.v1.html(motion_html, height=0, scrolling=False)
 

@@ -29,8 +29,18 @@ async function enhance(frame) {
     if (!live()) return;
     active.add(topoModule.mountTopography(main));
     if (media.matches) return;
+    const spotlightCards = cards;
     const mountVisuals = () => {
-      mountSpotlight();
+      main.querySelectorAll(spotlightCards).forEach(card => {
+        if (card.classList.contains("qb-spotlight")) return;
+        card.classList.add("qb-spotlight");
+        for (const kind of ["light", "edge"]) {
+          const layer = document.createElement("span");
+          layer.className = "qb-spotlight-" + kind;
+          layer.setAttribute("aria-hidden", "true");
+          card.append(layer);
+        }
+      });
     };
     mountVisuals();
     const cardObserver = new MutationObserver(mountVisuals);
