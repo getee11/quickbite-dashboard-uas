@@ -59,7 +59,7 @@ elif mode == "Direktori laporan":
             st.markdown(f'<div class="qb-report-kicker">{category}</div>', unsafe_allow_html=True)
             st.markdown(f"### {title}")
             st.markdown(f'<p class="qb-report-description">{description}</p>', unsafe_allow_html=True)
-            st.page_link(f"pages/{route}.py", label="Buka laporan →", use_container_width=True)
+            st.page_link(f"pages/{route}.py", label="Buka laporan →", width="stretch")
 
     for start in range(0, len(reports), 3):
         row_reports = reports[start:start + 3]
@@ -133,7 +133,7 @@ else:
         st.divider()
         st.subheader("Ritme pesanan")
         st.caption(f"Jumlah pesanan menurut hari · {period.month:02d}/{period.year}")
-        counts = month.groupby(month.tanggal.dt.weekday).pesanan.sum().reindex(range(7), fill_value=0)
+        counts = month.groupby(month.tanggal.dt.day_of_week).pesanan.sum().reindex(range(7), fill_value=0)
         bars = "".join(
             f'<li><span>{day}</span><meter min="0" max="{counts.max()}" value="{count}"></meter><b>{count}</b></li>'
             for day, count in zip(DAYS, counts)

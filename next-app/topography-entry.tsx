@@ -22,6 +22,7 @@ if (root) {
       clickEffect="pulse"
       markers="dots"
       glitch={0.35}
+      dpr={1}
       style={{ width: "100%", height: "100%" }}
     />,
   );

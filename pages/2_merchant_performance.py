@@ -86,5 +86,5 @@ st.subheader("Buku merchant")
 st.dataframe(
     df_filtered[['restaurant_id', 'restaurant_name', 'city', 'order_volume', 'merchant_sales', 'average_rating', 'profile_status']]
     .sort_values(by='merchant_sales', ascending=False),
-    use_container_width=True
+    width="stretch"
 )

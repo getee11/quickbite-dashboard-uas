@@ -80,7 +80,7 @@ with col2:
     """)
 
 st.subheader("Detail Rekapitulasi 20 Responden SUS")
-st.dataframe(df_sus, use_container_width=True)
+st.dataframe(df_sus, width="stretch")
 
 st.markdown("---")
 st.subheader("Simulator Kuesioner SUS Interaktif")

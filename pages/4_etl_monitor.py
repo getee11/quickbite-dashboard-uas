@@ -50,7 +50,7 @@ with schema:
     if stats:
         st.subheader("Jumlah baris per tabel")
         df_stats = pd.DataFrame(stats)
-        st.dataframe(df_stats, use_container_width=True)
+        st.dataframe(df_stats, width="stretch")
 with editor:
     query = st.text_area("Masukkan SQL Query ke food_delivery_dw.db:", "SELECT * FROM fact_orders_uas LIMIT 5;")
 
@@ -60,6 +60,6 @@ with editor:
             df_res = pd.read_sql_query(query, conn)
             conn.close()
             st.success("Query berhasil dieksekusi!")
-            st.dataframe(df_res, use_container_width=True)
+            st.dataframe(df_res, width="stretch")
         except Exception as e:
             st.error(f"Error SQL: {e}")

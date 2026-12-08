@@ -81,4 +81,4 @@ with col_b:
     show_chart(fig_pie)
 
 st.subheader("Rincian segmen")
-st.dataframe(df, use_container_width=True)
+st.dataframe(df, width="stretch")

@@ -81,5 +81,5 @@ def sales_report(page):
                           font_color="#193a32", height=420, clickmode="event+select", showlegend=False,
                           margin=dict(l=8, r=8, t=10, b=12), yaxis_title="INR")
         st.plotly_chart(fig, key=chart_key, on_select=select_bar, selection_mode="points",
-                        theme=None, use_container_width=True, config={"scrollZoom": False})
+                        theme=None, width="stretch", config={"scrollZoom": False})
     return selected

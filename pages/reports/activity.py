@@ -9,7 +9,7 @@ DATABASE = Path(__file__).resolve().parents[2] / "data/food_delivery_dw.db"
 DAYS = ["Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu", "Minggu"]
 
 
-@st.cache_data(show_spinner="Memuat ringkasan transaksi…")
+@st.cache_data(show_spinner=False)
 def read_days(modified):
     with closing(sqlite3.connect(f"{DATABASE.as_uri()}?mode=ro", uri=True)) as db:
         return pd.read_sql_query("""

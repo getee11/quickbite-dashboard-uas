@@ -42,4 +42,4 @@ with col_b:
     show_chart(fig_aov)
 
 st.subheader("Buku penjualan")
-st.dataframe(df, use_container_width=True)
+st.dataframe(df, width="stretch")

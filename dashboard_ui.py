@@ -31,7 +31,7 @@ def apply_design(current: str):
         )
         for key, page, label, icon in routes:
             with st.container(key=f"qb-nav-{'active' if key == current else key}"):
-                st.page_link(page, label=label, icon=f":material/{icon}:", use_container_width=True)
+                st.page_link(page, label=label, icon=f":material/{icon}:", width="stretch")
 
     motion = ASSETS / "motion.html"
     topo_module = ASSETS / "topography.js"
@@ -65,4 +65,4 @@ def show_chart(fig):
                       hoverlabel=dict(bgcolor="#193a32", font_color="#ffffff"))
     fig.update_xaxes(gridcolor="#dde7e1")
     fig.update_yaxes(gridcolor="#dde7e1")
-    st.plotly_chart(fig, use_container_width=True, theme=None, config={"scrollZoom": False})
+    st.plotly_chart(fig, width="stretch", theme=None, config={"scrollZoom": False})
