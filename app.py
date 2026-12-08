@@ -7,7 +7,7 @@ from pages.reports.format_id import month_name, number
 from pages.reports.activity import DAYS, daily_activity
 from pages.reports.sales import sales_report
 
-st.set_page_config(page_title="QuickBite | Buku layanan", page_icon="🍋", layout="wide")
+st.set_page_config(page_title="QuickBite | Buku layanan", page_icon="Q", layout="wide")
 apply_design("home")
 
 home_img = photo_url("brasserie")
@@ -19,23 +19,53 @@ if home_img:
 else:
     st.markdown('<header class="qb-strip"><div><h1>Buku layanan</h1><p>Omzet, pesanan, dan ritme penjualan QuickBite.</p></div></header>', unsafe_allow_html=True)
 
-mode = st.radio("Tampilan beranda", ["Ikhtisar bulanan", "Bandingkan periode", "Direktori laporan"],
-                horizontal=True)
+with st.container(key="qb-home-switcher"):
+    mode = st.radio("Tampilan beranda", ["Ikhtisar bulanan", "Bandingkan periode", "Direktori laporan"],
+                    horizontal=True, label_visibility="collapsed")
 if mode == "Bandingkan periode":
     sales_report("home")
 elif mode == "Direktori laporan":
-    for col, (key, route, label) in zip(st.columns(3), [
-        ("sales", "1_executive_sales", "Tren penjualan"),
-        ("merchant", "2_merchant_performance", "Peringkat merchant"),
-        ("customer", "3_customer_demographics", "Profil pelanggan"),
-    ]):
-        img = photo_url(key)
-        if img:
-            col.markdown(f'<img class="qb-index-photo" alt="" src="{img}">', unsafe_allow_html=True)
-        col.page_link(f"pages/{route}.py", label=f"{label} →")
-    st.page_link("pages/5_kalender_transaksi.py", label="Kalender transaksi →")
-    st.page_link("pages/4_etl_monitor.py", label="Monitor gudang data →")
-    st.page_link("pages/6_mti_sus_evaluation.py", label="Evaluasi MTI & SUS (20 Responden) →")
+    st.markdown(
+        '<div class="qb-directory-intro"><span>QUICKBITE INTELLIGENCE</span>'
+        '<h2>Pilih laporan yang ingin Anda jelajahi</h2>'
+        '<p>Ringkasan operasional, pelanggan, mitra, dan kualitas data dalam satu tempat.</p></div>',
+        unsafe_allow_html=True,
+    )
+    reports = [
+        ("sales", "1_executive_sales", "Penjualan", "KINERJA PENJUALAN",
+         "Telusuri omzet, volume pesanan, dan perubahan tren penjualan.", "sales"),
+        ("merchant", "2_merchant_performance", "Merchant", "PERFORMA MITRA",
+         "Bandingkan performa merchant dan temukan kontributor utama.", "merchant"),
+        ("customer", "3_customer_demographics", "Pelanggan", "PROFIL PELANGGAN",
+         "Pahami segmen pelanggan dan pola nilai transaksi.", "customer"),
+        ("calendar", "5_kalender_transaksi", "Kalender transaksi", "RITME TRANSAKSI",
+         "Jelajahi aktivitas pesanan menurut tanggal dan periode.", None),
+        ("etl", "4_etl_monitor", "Monitor gudang data", "KUALITAS DATA",
+         "Pantau proses pemuatan dan kesiapan data analitik.", "etl"),
+    ]
+
+    def render_report_card(col, report):
+        key, route, title, category, description, image_key = report
+        with col.container(key=f"qb-report-card-{key}", border=True):
+            image = photo_url(image_key) if image_key else ""
+            if image:
+                st.markdown(f'<img class="qb-index-photo" alt="" src="{image}">', unsafe_allow_html=True)
+            else:
+                st.markdown(
+                    '<div class="qb-report-cover qb-report-cover-calendar" aria-hidden="true">'
+                    '<span>KALENDER</span><strong>01—31</strong><small>Ritme transaksi</small></div>',
+                    unsafe_allow_html=True,
+                )
+            st.markdown(f'<div class="qb-report-kicker">{category}</div>', unsafe_allow_html=True)
+            st.markdown(f"### {title}")
+            st.markdown(f'<p class="qb-report-description">{description}</p>', unsafe_allow_html=True)
+            st.page_link(f"pages/{route}.py", label="Buka laporan →", use_container_width=True)
+
+    for start in range(0, len(reports), 3):
+        row_reports = reports[start:start + 3]
+        row = st.columns(3 if len(row_reports) == 3 else 2, gap="medium")
+        for col, report in zip(row, row_reports):
+            render_report_card(col, report)
 else:
     days = daily_activity()
     if days.empty:
@@ -100,6 +130,7 @@ else:
             st.table(pd.DataFrame({"Tanggal": dates.strftime("%d/%m/%Y"),
                                    "Omzet (INR)": timeline.omzet.map(number).to_list()}))
     with st.container():
+        st.divider()
         st.subheader("Ritme pesanan")
         st.caption(f"Jumlah pesanan menurut hari · {period.month:02d}/{period.year}")
         counts = month.groupby(month.tanggal.dt.weekday).pesanan.sum().reindex(range(7), fill_value=0)

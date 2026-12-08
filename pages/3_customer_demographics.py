@@ -1,6 +1,6 @@
 import streamlit as st
 from pages.reports.format_id import number
-from dashboard_ui import apply_design, page_heading, photo_url, show_chart
+from dashboard_ui import apply_design, page_heading, show_chart
 import pandas as pd
 import plotly.express as px
 import os
@@ -27,9 +27,6 @@ total_seg_sales = df.segment_sales.sum()
 total_seg_vol = df.order_volume.sum()
 profile, analysis = st.columns([1, 2])
 with profile:
-    img = photo_url("customer")
-    if img:
-        st.markdown(f'<img class="qb-profile-photo" src="{img}" alt="">', unsafe_allow_html=True)
     group = st.selectbox("Jelajahi kelompok usia", ["Semua usia", *sorted(df.age_group.unique())])
     if group != "Semua usia":
         df = df.loc[df.age_group == group]
@@ -64,7 +61,7 @@ with col_a:
         text_auto='.2s',
         color_discrete_map={'Unknown': '#536c91', 'Male': '#17654f', 'Female': '#b45323'},
         color_discrete_sequence=['#17654f', '#b45323', '#536c91'],
-        labels={'segment_sales': 'Total Sales (INR)', 'age_group': 'Age Group', 'gender': 'Gender'}
+        labels={'segment_sales': 'Penjualan (INR)', 'age_group': 'Kelompok usia', 'gender': 'Gender'}
     )
     fig_bar.update_layout(height=420)
     show_chart(fig_bar)

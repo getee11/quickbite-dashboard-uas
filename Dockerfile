@@ -1,3 +1,10 @@
+FROM node:24-alpine AS topography-build
+WORKDIR /app/next-app
+COPY next-app/package.json next-app/package-lock.json ./
+RUN npm ci
+COPY next-app/ ./
+RUN npm run build:topography
+
 FROM python:3.11-slim
 
 WORKDIR /app
@@ -6,6 +13,7 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
+COPY --from=topography-build /app/static/topography /app/static/topography
 
 EXPOSE 8501
 

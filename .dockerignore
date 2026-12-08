@@ -1,0 +1,10 @@
+**/node_modules
+**/build
+**/__pycache__
+**/*.py[cod]
+.venv
+.claude
+.agents
+.codex
+.git
+.DS_Store

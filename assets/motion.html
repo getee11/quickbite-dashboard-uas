@@ -15,16 +15,70 @@ async function enhance(frame) {
   async function start() {
     const current = ++generation;
     dispose();
-    if (media.matches) return;
     const main = document.querySelector('[data-testid="stMain"], section.main');
     if (!main) return;
-    const cards = '[data-testid="stMetric"], [data-testid="stPageLink"]';
+
+    const cards = '[data-testid="stMetric"], [data-testid="stPageLink"], .qb-month-sheet, .qb-insight, .qb-feature, [data-testid="stPlotlyChart"]';
     const live = () => frame.isConnected && current === generation;
     const active = new Set();
     dispose = () => {
       for (const cleanup of active) cleanup();
       active.clear();
     };
+    const topoModule = await import("data:text/javascript;base64,__QB_TOPOGRAPHY_MODULE__");
+    if (!live()) return;
+    active.add(topoModule.mountTopography(main));
+    if (media.matches) return;
+    const mountVisuals = () => {
+      mountSpotlight();
+    };
+    mountVisuals();
+    const cardObserver = new MutationObserver(mountVisuals);
+    cardObserver.observe(main, { childList: true, subtree: true });
+    let pointerX = -1000;
+    let pointerY = -1000;
+    let paintFrame = 0;
+    const paintSpotlights = () => {
+      paintFrame = 0;
+      main.querySelectorAll(spotlightCards).forEach(card => {
+        const rect = card.getBoundingClientRect();
+        const x = pointerX - rect.left;
+        const y = pointerY - rect.top;
+        const gapX = Math.max(0, -x, x - rect.width);
+        const gapY = Math.max(0, -y, y - rect.height);
+        const gap = Math.hypot(gapX, gapY);
+        const proximity = 80;
+        const strength = gap === 0 ? 1 : Math.max(0, 1 - gap / proximity) ** 2;
+        card.style.setProperty("--qb-light-x", x + "px");
+        card.style.setProperty("--qb-light-y", y + "px");
+        card.style.setProperty("--qb-light-strength", String(strength));
+      });
+    };
+    const moveSpotlight = event => {
+      pointerX = event.clientX;
+      pointerY = event.clientY;
+      if (!paintFrame) paintFrame = requestAnimationFrame(paintSpotlights);
+    };
+    const clearSpotlight = () => {
+      pointerX = -1000;
+      pointerY = -1000;
+      if (!paintFrame) paintFrame = requestAnimationFrame(paintSpotlights);
+    };
+    main.addEventListener("pointermove", moveSpotlight, { passive: true });
+    main.addEventListener("pointerleave", clearSpotlight);
+    active.add(() => {
+      cardObserver.disconnect();
+      main.removeEventListener("pointermove", moveSpotlight);
+      main.removeEventListener("pointerleave", clearSpotlight);
+      cancelAnimationFrame(paintFrame);
+      main.querySelectorAll(spotlightCards).forEach(card => {
+        card.classList.remove("qb-spotlight");
+        card.querySelectorAll(":scope > .qb-spotlight-light, :scope > .qb-spotlight-edge").forEach(layer => layer.remove());
+        card.style.removeProperty("--qb-light-x");
+        card.style.removeProperty("--qb-light-y");
+        card.style.removeProperty("--qb-light-strength");
+      });
+    });
     await Promise.allSettled([
       (async () => {
         const { animate } = await import("https://esm.sh/motion@12.23.12");

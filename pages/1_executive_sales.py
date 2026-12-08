@@ -23,7 +23,7 @@ with col_a:
         x='month_start',
         y='order_volume',
         markers=True,
-        labels={'month_start': 'Bulan', 'order_volume': 'Volume Pesanan'}
+        labels={'month_start': 'Bulan', 'order_volume': 'Jumlah pesanan'}
     )
     fig_vol.update_layout(height=380)
     show_chart(fig_vol)
@@ -36,7 +36,7 @@ with col_b:
         y='aov',
         markers=True,
         color_discrete_sequence=['#17654f'],
-        labels={'month_start': 'Bulan', 'aov': 'AOV (INR)'}
+        labels={'month_start': 'Bulan', 'aov': 'Rata-rata per pesanan (INR)'}
     )
     fig_aov.update_layout(height=380)
     show_chart(fig_aov)

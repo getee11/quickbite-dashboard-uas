@@ -16,10 +16,11 @@ def photo_url(key: str) -> str:
 
 
 def apply_design(current: str):
-    st.html(f"<style>{(ASSETS / 'style.css').read_text()}</style>")
+    styles = (ASSETS / "style.css").read_text()
+    st.html(f"<style>{styles}</style>")
     with st.sidebar:
         st.html('<div class="qb-brand"><span aria-hidden="true">Q</span><div>QuickBite'
-                '<small>Delivery Analytics</small></div></div>')
+                '<small>Analitik Pengiriman</small></div></div>')
         routes = (
             ("home", "app.py", "Beranda", "home"),
             ("sales", "pages/1_executive_sales.py", "Penjualan", "monitoring"),
@@ -33,13 +34,25 @@ def apply_design(current: str):
                 st.page_link(page, label=label, icon=f":material/{icon}:", use_container_width=True)
 
     motion = ASSETS / "motion.html"
+    topo_module = ASSETS / "topography.js"
     if motion.exists():
-        st.components.v1.html(motion.read_text(), height=0, scrolling=False)
+        motion_html = motion.read_text()
+        if topo_module.exists():
+            source = base64.b64encode(topo_module.read_bytes()).decode("ascii")
+            motion_html = motion_html.replace("__QB_TOPOGRAPHY_MODULE__", source)
+        st.components.v1.html(motion_html, height=0, scrolling=False)
 
 
 def page_heading(current, title, description):
+    letters = "".join(
+        f'<span class="qb-title-char" aria-hidden="true" style="--char-index:{index}">{escape(char)}</span>'
+        if char != " " else '<span class="qb-title-space" aria-hidden="true"> </span>'
+        for index, char in enumerate(title)
+    )
     st.markdown(
-        f'<header class="qb-desk qb-desk-{current}"><h1>{escape(title)}</h1>'
+        f'<header class="qb-desk qb-desk-{current}"><h1 aria-label="{escape(title)}">'
+        f'<span class="qb-title-accessible">{escape(title)}</span>'
+        f'<span class="qb-title-animated" aria-hidden="true">{letters}</span></h1>'
         f'<p>{escape(description)}</p></header>',
         unsafe_allow_html=True,
     )

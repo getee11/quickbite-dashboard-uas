@@ -5,14 +5,13 @@ import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
 
-from dashboard_ui import apply_design, show_chart
+from dashboard_ui import apply_design, page_heading, show_chart
 from pages.reports.activity import DAYS, daily_activity
 
 st.set_page_config(page_title="Kalender Transaksi | QuickBite BI", page_icon="📅", layout="wide")
 apply_design("calendar")
 
-st.title("Kalender transaksi")
-st.write("Bandingkan aktivitas antarhari, lalu pilih tanggal untuk membaca rinciannya.")
+page_heading("calendar", "Kalender transaksi", "Bandingkan aktivitas antarhari dan pilih tanggal untuk membaca rinciannya.")
 days = daily_activity()
 if days.empty:
     st.info("Belum ada transaksi untuk ditampilkan.")
@@ -21,7 +20,7 @@ if days.empty:
 periods = days.tanggal.dt.to_period("M")
 left, right = st.columns(2)
 period = left.selectbox("Bulan transaksi", sorted(periods.unique(), reverse=True), format_func=month_name)
-metric = right.radio("Warna kalender", ["Pesanan", "Omzet"], horizontal=True)
+metric = right.radio("Tampilkan", ["Pesanan", "Omzet"], horizontal=True)
 month = days.loc[periods == period].set_index("tanggal")
 weeks = calendar.Calendar().monthdayscalendar(period.year, period.month)
 values, labels = [], []
@@ -30,7 +29,7 @@ for week in weeks:
     for day in week:
         if day:
             date = pd.Timestamp(period.year, period.month, day)
-            value = month.at[date, metric.lower()] if date in month.index else 0
+            value = month.at[date, ("pesanan" if metric == "Pesanan" else "omzet")] if date in month.index else 0
             row.append(value)
             dates.append(str(day))
         else:

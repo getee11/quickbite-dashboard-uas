@@ -32,7 +32,7 @@ with st.expander("🔍 Filter Merchant & Kota", expanded=True):
         cities = ['All'] + sorted(df['city'].unique().tolist())
         selected_city = st.selectbox("Pilih Kota", cities)
     with col_f2:
-        top_n = st.slider("Top Merchant Rank Display", 5, 50, 10)
+        top_n = st.slider("Jumlah merchant ditampilkan", 5, 50, 10)
 
 if selected_city != 'All':
     df_filtered = df[df['city'] == selected_city]
@@ -55,7 +55,7 @@ with ranking:
         text_auto='.2s',
         color='merchant_sales',
         color_continuous_scale=['#8ebda9', '#17654f'],
-        labels={'merchant_sales': 'Total Sales (INR)', 'merchant_label': 'Merchant'}
+        labels={'merchant_sales': 'Penjualan (INR)', 'merchant_label': 'Merchant'}
     )
     fig_bar.update_layout(yaxis={'categoryorder':'total ascending'}, height=max(360, len(df_top) * 24))
     show_chart(fig_bar)

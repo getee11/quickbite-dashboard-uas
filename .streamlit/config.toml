@@ -8,6 +8,7 @@ textColor = "#193a32"
 [server]
 fileWatcherType = "poll"
 runOnSave = true
+enableStaticServing = true
 
 [client]
 showSidebarNavigation = false

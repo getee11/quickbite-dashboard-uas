@@ -1,7 +1,7 @@
 services:
   dashboard:
     build: .
-    container_name: quickbite-dashboard
+    container_name: quickbite-dashboard-v2
     ports:
       - "8501:8501"
     volumes:

@@ -5,9 +5,9 @@ import plotly.express as px
 from dashboard_ui import apply_design, page_heading, show_chart
 
 st.set_page_config(page_title="Evaluasi MTI & SUS | QuickBite BI", page_icon="🧪", layout="wide")
-apply_design("customer")
+apply_design("evaluation")
 
-page_heading("customer",
+page_heading("evaluation",
     "Evaluasi Metode MTI (System Usability Scale - SUS)",
     "Pengujian usabilitas antarmuka Dashboard BI QuickBite Delivery melibatkan 20 responden dari berbagai latar belakang (Manajemen, Data Analyst, Mahasiswa, dan Merchant)."
 )

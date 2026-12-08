@@ -1,23 +1,27 @@
-# QuickBite Delivery BI
+# QuickBite Dashboard V2
 
-Jalankan dari direktori proyek agar Streamlit membaca tema di `.streamlit/config.toml`.
+V2 merapikan label visualisasi ke Bahasa Indonesia, menambah jarak antarbagian dan responsivitas tablet, menghapus foto yang tidak relevan pada halaman Pelanggan, serta menyediakan lima halaman laporan dan alur data yang ada.
 
-```sh
-cd "/Users/lutfigusti/Documents/SEMESTER 5/BI/UTS/quickbite-dashboard"
-python3.11 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
+Latar Topography memakai source React Bits yang dibuild sebagai bundle React terisolasi. Streamlit menyajikannya dari `static/topography` di iframe transparan di belakang konten; pointer diteruskan dari dashboard agar hover dan pulse bekerja tanpa menangkap klik chart.
 
-Buka http://localhost:8501. Panduan visual ada di `DESIGN.md`. Warna widget berasal dari konfigurasi tema, sedangkan tipografi, panel, dan jarak diatur di `assets/style.css`. Inter memakai fallback font sistem jika belum terpasang.
+## Jalankan dengan Docker
 
-Setiap halaman memanggil `apply_design()` sesudah `st.set_page_config`. Komponen iframe di `assets/motion.html` memasang animasi pada kontainer utama Streamlit 1.41.1. Browser memerlukan akses HTTPS ke esm.sh dan izin skrip modul serta akses iframe ke dokumen induk. Saat CDN diblokir, tema lokal dan kontrol Streamlit tetap tersedia. Preferensi reduced motion menonaktifkan kedua efek.
+    cd "Dashboard Quickbite V2"
+    docker compose up -d --build
 
-## Pemeriksaan setelah penerapan
+Buka http://localhost:8501. V2 memakai port 8501 di Mac dan port 8501 di dalam container. Hentikan container dashboard lama yang memakai port 8501 sebelum menjalankan V2.
 
-Buka halaman penjualan dan arahkan pointer ke KPI. Scroll mengikuti perilaku browser. Gulir dengan roda mouse untuk melihat garis progres di dasar layar. Di halaman merchant, ubah kota dan jumlah merchant, periksa pembaruan grafik dan tabel, lalu coba hover serta zoom Plotly. Di monitor ETL, jalankan kueri SELECT bawaan. Aktifkan reduced motion pada sistem operasi dan ulangi navigasi.
+## Jalankan lokal
 
-## Docker Compose
+    cd next-app
+    npm ci
+    npm run build:topography
+    cd ..
+    python3 -m pip install -r requirements.txt
+    python3 -m streamlit run app.py
 
-Dari direktori proyek, jalankan `docker compose up -d --build dashboard`, lalu buka http://localhost:8501. Compose memasang kode, aset, konfigurasi tema, dan data lokal sebagai volume baca-saja. Setelah mengubah konfigurasi tema, jalankan `docker compose restart dashboard`. Jika dependensi Python berubah, jalankan kembali perintah dengan `--build`.
+## Spotlight pada kartu
+
+Efek sorot pointer diterapkan pada KPI dan panel ringkasan dengan JavaScript dan CSS lokal di assets/motion.html serta assets/style.css. Efek mengikuti pointer dan menyorot garis tepi kartu. Efek mati saat perangkat tidak mendukung hover atau sistem meminta reduced motion. Implementasi ini mempertahankan perilaku SpotlightCard pada permukaan Streamlit tanpa membangun frontend React terpisah.
+
+Bundle Topography dibuat saat image Docker dibuild melalui `next-app/package-lock.json` dan `next-app/vite.topography.config.ts`. Setelah mengubah source atau preset, jalankan ulang `docker compose up -d --build --force-recreate dashboard`.
