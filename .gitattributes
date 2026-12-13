@@ -1,0 +1,2 @@
+etl/input/*.csv -text
+data/quickbite_marts/*.csv -text

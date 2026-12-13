@@ -1,0 +1,3952 @@
+restaurant_id,name,city,rating
+237,Anupam's Coast II Coast,"Koramangala,Bangalore",4.2
+263,Cupcake Noggins - Vintage Patisserie,"Koramangala,Bangalore",4.2
+363,Meghana Foods,"Kadubeesanahalli,Bangalore",4.2
+820,Sum Yum Asia,Bikaner,4.2
+897,Hotel Empire,"Kammanahalli/Kalyan Nagar,Bangalore",4.0
+1278,Hong Kong Chinese Restaurant,"Gachibowli,Hyderabad",--
+1525,KARACHI BAKERY,"Madhapur,Hyderabad",4.2
+1968,Tibbs Frankie,"Madhapur,Hyderabad",3.7
+1971,Mayur Pan Shop,"Himayath Nagar,Hyderabad",3.8
+1981,Al-Malik Chicken Point,"Greater Kailash 2,Delhi",--
+2057,Eatsome,"Baner,Pune",4.2
+2338,Urvasi Hotel,"Banjara Hills,Hyderabad",3.6
+2595,Karavali Deluxe,"Yeshwanthpur,Bangalore",--
+2698,Gam's Delicacy,"Koramangala,Bangalore",4.4
+2846,Tewari Bros Mithai Shop,"Central Bangalore,Bangalore",3.8
+3409,Marrakesh,"Kalyani Nagar,Pune",4.1
+3610,Tasty Bites,"JP Nagar,Bangalore",4.3
+3796,Juno's Pizza - Baking Fresh Since 1974,"Mahalaxmi Malabar Hill,Mumbai",4.2
+4068,Mad Over Donuts,"Magarpatta,Pune",4.3
+4086,RushHrs,"Kothrud,Pune",4.2
+4245,Pizza Time,"Kothapet & Dilsukhnagar,Hyderabad",4.2
+4256,Nakshatra Inn Multi Cuisine Restaurant,"Kothapet & Dilsukhnagar,Hyderabad",3.6
+4586,Koshe Kosha - Salt Lake,"Salt Lake,Kolkata",4.2
+4597,Banana Leaf,"Salt Lake,Kolkata",4.3
+4720,Otik Cake Shop,"Rajouri Garden,Delhi",3.8
+5471,Wok in the Clouds,"Rajouri Garden,Delhi",3.6
+6498,Hotel Sandarshini,"Banjara Hills,Hyderabad",4.3
+6594,Hot Chips,"Velachery,Chennai",4.0
+6771,La Komida,"Santoshpur,Kolkata",4.2
+7048,Cafe Coffee Day,"R.T. Nagar,Bangalore",4.4
+7312,Achayyan's,"Indiranagar,Bangalore",3.6
+7907,Chowman-Behala,"Behala,Kolkata",4.3
+7924,Chili's American Grill & Bar,"Powai,Mumbai",4.3
+8296,Amritsari Chaap Wale,"Greater Kailash 2,Delhi",3.3
+8399,Chaitanya Paranthas,"Hinjewadi,Pune",3.8
+8506,Ganga Sweets,"OMR Navalur,Chennai",4.3
+8799,Pizza Stop,"Central Bangalore,Bangalore",--
+8939,Udipi Sri Ganesh Bhavan,"Mylapore,Chennai",4.5
+9020,Agra Sweets Banjara,"West Marredpally,Hyderabad",4.2
+9275,Golden Palace Restaurant,"Attapur,Hyderabad",3.9
+9357,Fruit Shop On Greams Road,"T Nagar,Chennai",4.6
+9694,Peshawari's Delux,"Ashok Vihar,Delhi",3.8
+10080,French Loaf,"Annanagar,Chennai",4.3
+10140,Dindigul Thalappakatti,"Annanagar,Chennai",4.1
+10240,Fungry Hut,"Rohini,Delhi",4.0
+10306,Chai Point,"HSR,Bangalore",4.4
+10327,Pooran's Ambala Wale,"Rohini,Delhi",4.0
+10746,Saundarya Garden,"Hinjewadi,Pune",4.3
+11371,Mitraa Di Chaap,"Mayur Vihar,Delhi",4.0
+11668,Pizza Hut,Bikaner,3.8
+12615,Ratna Cafe (Estd.1948),"Royapettah,Chennai",4.3
+12824,Mathura Pure Veg,"Shivaji Nagar,Pune",4.0
+12980,China Bistro,"Jubilee Hills,Hyderabad",4.1
+13015,Tewary's Kulfi,"Nungambakkam,Chennai",--
+13253,Al Ajwain,"Porur,Chennai",4.1
+13713,Little Italy,"Nungambakkam,Chennai",4.4
+13790,9X Restro',"sohna road,Gurgaon",--
+14662,Zea Gourmet,"T Nagar,Chennai",--
+15168,Burger King,"Bandra West,Mumbai",4.2
+15176,Behrouz Biryani,"CV Raman Nagar,Bangalore",3.9
+15428,Pindi,"Khan Market,Delhi",--
+15499,Burger King,"Madhapur,Hyderabad",4.1
+15565,Ponnusamy Hotel,"Adyar,Chennai",4.0
+16568,Sanjos Donuts,"Himayath Nagar,Hyderabad",3.6
+16634,A2B Veg,"Royapettah,Chennai",4.4
+16688,New Rangeela Dhaba,"Chinar Park,Kolkata",4.0
+16986,New Hyderabad Biriyani,"Egmore,Chennai",3.3
+17256,Nagaland's Kitchen,Sultanpur,4.5
+17586,Coorg Lunch Home,"Kammanahalli/Kalyan Nagar,Bangalore",4.3
+17702,Dumpling Khang,"Scruz Bandra East,Mumbai",3.6
+18017,Biryani Blues,"Malviya Nagar,Delhi",4.2
+18288,Spice Lane,"Mulund,Mumbai",--
+18356,Sanjha Chulha,"Ruby Area,Kolkata",4.2
+18362,Juicy Fresh,"Central Kolkata,Kolkata",4.7
+18584,Kaleva,"Laxmi Nagar,Delhi",4.2
+18958,Wanton House,"Bandra West,Mumbai",4.3
+18963,Rahul's Food Court,"Matunga Wadala,Mumbai",4.2
+18971,Nandhana Palace,"Kammanahalli/Kalyan Nagar,Bangalore",4.1
+19289,Patiala Shahi,"Uttam Nagar,Delhi",3.8
+19629,Chikpet Donne Biriyani House,"Kammanahalli/Kalyan Nagar,Bangalore",3.8
+19940,CALCUTTA 64,"Salt Lake,Kolkata",4.3
+20058,SP's Biryani House,"Swargate,Pune",4.3
+20244,Krazy for Chocolates-Forum Mall,"Central Kolkata,Kolkata",4.2
+20254,New Paratha Corner,"Whitefield,Bangalore",4.2
+21538,Akshay Hotel,"Magarpatta,Pune",--
+21843,Mayur Dawat,"Mayur Vihar,Delhi",4.2
+22393,Ritika Bhavan,"OMR Navalur,Chennai",3.8
+22753,Empire Garden,"PCMC,Pune",4.3
+22814,The Flavours,"Dumdum,Kolkata",4.2
+23138,Pizza Hut,Faridabad,2.8
+23578,Roast It,"Uttam Nagar,Delhi",3.9
+23590,FingerLickerz Bombaywala (Shalimar Bagh),"Ashok Vihar,Delhi",4.1
+23698,McDonald's,"Banjara Hills,Hyderabad",4.4
+23699,McDonald's,"Sanjay Nagar, New BEL Road,Bangalore",4.3
+23848,Domino's Pizza,"Arekere,Bangalore",3.9
+23941,Domino's Pizza,"Dumdum,Kolkata",4.5
+24052,Charcoal Grill,"Central Kolkata,Kolkata",4.2
+24213,Domino's Pizza,"Uttam Nagar,Delhi",4.1
+24415,Domino's Pizza,"Sinhgad Road,Pune",4.5
+24417,Domino's Pizza,"Kondhwa,Pune",4.2
+24613,Domino's Pizza,"Himayath Nagar,Hyderabad",4.2
+24811,Singla's,"Mayur Vihar,Delhi",4.1
+25401,Oven Story Pizza,"Adyar,Chennai",3.9
+25770,Hong Kong Express,"Malviya Nagar,Delhi",3.8
+25799,Ayaan's Bbq & Mataam Mandi,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",3.2
+25945,Bake Club,"Punjabi Bagh,Delhi",--
+26265,Ramji Di Hatti,"Rajouri Garden,Delhi",4.0
+26326,KFC,"Begumpet,Hyderabad",4.0
+26372,Chandu Halwai,"Mahalaxmi Malabar Hill,Mumbai",4.4
+27390,MOM'S CHEF,"Manikonda,Hyderabad",--
+27658,Satguru Tiffin Service,"Rajouri Garden,Delhi",--
+27995,Karavali Lunch Home - Kumaraswamy Layout,"Kumaraswamy Layout & Uttarahalli,Bangalore",4.4
+28423,Jyoti Lunch Home,"Mulund,Mumbai",4.4
+28981,Baskin Robbins,"HSR,Bangalore",4.6
+29250,Tipsy Topsy,"Banjara Hills,Hyderabad",3.7
+29483,Just Shawarma,"Arekere,Bangalore",3.6
+29577,Wong's Chopsticks,"Kirti Nagar,Delhi",--
+29605,la coupe,"OMR Navalur,Chennai",--
+29632,The Chowmein Shop,"Royapettah,Chennai",4.2
+30041,Vrundavan,"Hadapsar,Pune",3.5
+30577,Lala Da Shudh Vaishno Dhaba,"Uttam Nagar,Delhi",3.8
+30649,Beijing Bites,"Rajarajeshwari Nagar,Bangalore",4.2
+31199,Burger Home,"Rajarhat,Kolkata",3.8
+31324,New Chinese Point,"Bhayandar,Mumbai",3.6
+31526,Cafe Durga,"Sinhgad Road,Pune",--
+31651,Bawa Zest by Cheron,"Bandra West,Mumbai",4.5
+31999,Sikkim Fast Food,Bikaner,3.9
+32056,New Burger Bits,"Kondhwa,Pune",3.8
+32170,Dorangos Pizza,"Bandra West,Mumbai",--
+32186,Desi Dhaba,"Padur,Chennai",4.1
+32529,Burger Zone,"Dwarka,Delhi",--
+32581,Starbucks Coffee,"Bandra West,Mumbai",4.3
+32902,Grill Royale,"Aundh,Pune",--
+33176,My Shoppe (D.C. Chowk),"Rohini,Delhi",--
+33209,Wasabee,"Santoshpur,Kolkata",4.2
+33288,Ashok Nagar Coffee House,"KK Nagar,Chennai",3.6
+33537,Juice Paradise,"Arumbakkam,Chennai",--
+33796,Burger Singh (Big Punjabi Burgers),"Indirapuram,Delhi",4.2
+34431,Foodeementals,"Scruz Bandra East,Mumbai",--
+34634,Shah Ghouse Cafe & Restaurant,"Tolichowki,Hyderabad",4.0
+34768,Angaar Biryani,"Kadugodi,Bangalore",4.0
+34843,Nazim's Kathi Roll,"Sector-14,Gurgaon",4.1
+34884,Sushiya,Sultanpur,4.4
+34962,Angels in my Kitchen,"South Campus,Delhi",4.6
+34974,Angels in my Kitchen,Bikaner,4.1
+35029,Makhan Lal Das & Sons,"Hatibagan,Kolkata",4.4
+35057,Alwar Sweets,Bikaner,4.1
+35208,Crosta The Cake Boutique,"Bandra West,Mumbai",3.8
+35281,Biryani By Kilo,Bikaner,4.2
+35433,Momo,"T Nagar,Chennai",4.2
+35537,Sweet Truth - Cake and Desserts,"Gachibowli,Hyderabad",3.7
+35658,Gokul Veg,"Yelahanka,Bangalore",4.2
+36272,Tea Villa Cafe,"Viman Nagar,Pune",--
+37005,Kwality Wall's Swirl's,"Chinar Park,Kolkata",3.2
+37137,DS Dosa Factory,"Dilshad Gardens,Delhi",4.2
+37298,Cafe 1St Story,"Naranpura,Ahmedabad",--
+37407,Punjab Junction,"CV Raman Nagar,Bangalore",3.6
+37681,Behrouz Biryani,"Ghatlodia,Ahmedabad",4.2
+37739,Jashn,"Kondhwa,Pune",3.8
+37817,Cakes N Bakes,"Navrangpura,Ahmedabad",3.6
+38442,Sree Gupta Bhavan,"Urapakkam,Chennai",4.4
+38672,Ganesh Tiffin Center,"T Nagar,Chennai",4.2
+38758,Club 10 chicken,"Chrompet,Chennai",--
+38980,Rana Restaurant,"Jadavpur,Kolkata",--
+39484,ZaikaKathi Rolls,Noida-1,4.0
+39537,Grills N Fries,"Chrompet,Chennai",4.4
+39563,Infinity Family Restaurant,"Mahadevpura,Bangalore",3.7
+39763,Frangipani - Ambrosia Resort and Spa,"Bavdhan,Pune",--
+39768,La Delice,"Nigdi,Pune",3.7
+40011,Too Indian,"Rajouri Garden,Delhi",--
+40350,O Chicken India - Oil Free Healthy Chicken,"East Chd,Chandigarh",3.9
+41098,Nagarjuna,"JP Nagar,Bangalore",4.4
+41415,Bike Barbecue,"OMR Perungudi,Chennai",4.0
+41448,Wah Ji Wah,"West Chd,Chandigarh",4.2
+41534,The Bench Cafe,"Villivakkam,Chennai",--
+41908,Shiv Sagar Veg Restaurant (Kemp's Corner),"Mahalaxmi Malabar Hill,Mumbai",4.3
+41944,The Naaz Kitchen,"Vashi,Mumbai",4.0
+41995,Theobroma,Bikaner,4.6
+42362,ASAP - As Spicy As Possible,Noida-1,4.1
+42365,Zaffran,"Rohini,Delhi",--
+42400,Aanja,"Garia,Kolkata",3.9
+42525,DHABA CURRY,"Hinjewadi,Pune",--
+42715,United Burgers of Punjab,"GTB Nagar,Delhi",--
+42767,Subway,"West Chd,Chandigarh",4.1
+42941,Firangi Bake,"Sector-14,Gurgaon",4.3
+42957,French Loaf,"ECR-Kottivakkam,Chennai",4.0
+43266,Subway,"Bopal,Ahmedabad",4.2
+43407,Laxmi Corner,"South Campus,Delhi",3.9
+43729,Santos Dhaba-The Veg Pakwan,"Attapur,Hyderabad",3.7
+44017,Kukkad Station,"Kirti Nagar,Delhi",--
+44149,Mamagoto,Bikaner,4.3
+44272,Fantasy Juice Bar & Snacks,"Koregaon Park,Pune",--
+44648,CMR  Food Court,"Jubilee Hills,Hyderabad",--
+44883,Cafe Grill,"Indiranagar,Bangalore",4.0
+44885,Chickpet Donne Biriyani Mane,"Battarahalli,Bangalore",3.1
+45860,FreshMenu,"Kadubeesanahalli,Bangalore",3.9
+46141,Cold Fusion,"North Mohali,Chandigarh",--
+46580,Cafe 9,"Bhosari,Pune",3.5
+46903,Kanchi residency,"Annanagar,Chennai",--
+46907,Mehmaan,"Maninagar,Ahmedabad",3.5
+46952,Chulha,"Vashi,Mumbai",4.2
+47676,Mummy Daddy Andhra Mess,"Velachery,Chennai",4.2
+47840,Burgrill - The Win Win Burger,"East Chd,Chandigarh",4.2
+47903,Tosita Bakery,"Bandra West,Mumbai",--
+47952,Breakfast kitchen,"Chattarpur,Delhi",--
+47981,Mandava Curry Express,"Kothapet & Dilsukhnagar,Hyderabad",3.8
+47983,Sri Raghavendra Curry Express,Warangal,4.3
+48237,Chaat King,"Rajarajeshwari Nagar,Bangalore",3.7
+48796,Dhingra'z salute to salads,Faridabad,3.8
+49191,Flavours Of Chakhna Xpress,"Indirapuram,Delhi",--
+49823,Hot Breads,"Kilpauk,Chennai",4.5
+50223,The Coffee Bean & Tea Leaf,"Velachery,Chennai",4.0
+50581,Mr. Puff,"Ghatlodia,Ahmedabad",4.3
+50621,Mintelaa,"South Kolkata,Kolkata",3.9
+51201,Haribhavanam,"Race Course,Coimbatore",4.3
+51336,Shree Anandhaas,"Race Course,Coimbatore",4.6
+51712,Tandoori Tonight,"Ramanathapuram,Coimbatore",4.0
+52103,Murthal Parantha,"Malviya Nagar,Delhi",3.3
+52139,Girijaa,"Vashi,Mumbai",4.1
+52187,RP's Pizzeria,"Bopal,Ahmedabad",3.6
+52361,Tatva,"Wakad,Pune",4.0
+52758,Pizza Hut,"Lulu Mall,Kochi",3.8
+53709,Ibaco,"ECR-Kottivakkam,Chennai",4.7
+53782,Pizza Hut,"Vasant Kunj,Delhi",3.8
+54381,Nectar-Cold Pressed Natural Juices,"Ramanathapuram,Coimbatore",--
+54635,Panino The Sandwich World,"Dharampeth,Nagpur",3.3
+54728,THE SERIAL GRILLER - BURGERS PLUS,"Bandra West,Mumbai",4.4
+54885,@Mango,"Bopal,Ahmedabad",4.4
+54889,Baba Biryani,"Vishrantwadi,Pune",3.2
+54970,Flavours-Kalyan Grand,"Urapakkam,Chennai",--
+55067,SS Pandiyan Hotel,"Poonamallee,Chennai",4.0
+55156,BIB - English Breakfast in the Box,"Kammanahalli/Kalyan Nagar,Bangalore",4.1
+55219,Dindigul Thalappakatti,"Poonamallee,Chennai",4.1
+55529,Thalassery Restaurant,"Yelahanka,Bangalore",3.8
+55747,The Cake World,"Mogappair,Chennai",4.2
+56338,The Belgian Waffle Co.,"Bopal,Ahmedabad",4.3
+56407,Big Chicken,"Kammanahalli/Kalyan Nagar,Bangalore",4.1
+56505,McDonald's,"Coi_Ganapathy,Coimbatore",4.1
+56753,Fountain fast food (Ajmera),"PCMC,Pune",3.9
+56769,Natural Ice Cream,"Panampilly Nagar,Kochi",4.7
+56798,Lezzetli Bakery & Cafe,"Greater Mohali,Chandigarh",3.8
+57062,Subway,"BTM,Bangalore",4.0
+57284,Shama Dhaba,Bahadurgarh,3.5
+57303,Browse N Joy,"Sai Baba Colony,Coimbatore",4.0
+57994,Subway,"Dwarka,Delhi",3.8
+58114,La Monza Pizzeria,"Indirapuram,Delhi",--
+58691,Jannat- Dayal Paradise,"Gomti Nagar,Lucknow",--
+58735,Firangi Bake,"Vasai,Mumbai",3.7
+58748,Big Bite,"Rajarajeshwari Nagar,Bangalore",4.1
+58845,Dosa Plaza,"Hazratganj,Lucknow",--
+58849,Aagrah,"Chandkheda,Ahmedabad",4.5
+58979,Jarlie - Fine Desserts,"Nanakramguda,Hyderabad",4.1
+59741,The Haven International Coffee House,Noida-1,4.1
+59893,Hungry Singh,"Gomti Nagar,Lucknow",--
+59894,Ammus Kitchen,"ECR-Kottivakkam,Chennai",4.1
+59971,Kebabery,"Annanagar,Chennai",4.3
+60279,Pushpak Vihar_Mulund,"Mulund,Mumbai",4.3
+60677,Al Arabian Delights,"Velachery,Chennai",3.7
+61185,Tycoon Multicuisine Restaurant,"Dwarka Nagar,Vizag",3.9
+61529,Theobroma,Sultanpur,4.5
+61708,Courtallam Border Rahmath Kadai,"Race Course,Coimbatore",4.0
+61826,The Pizzaman,"Vasai,Mumbai",4.3
+62005,Sparsh Restaurant & Bar,"Airoli,Mumbai",3.6
+62430,Dosa Chicken & Tiffins,"HSR,Bangalore",4.2
+62577,Sai Garden,"Airoli,Mumbai",4.3
+62686,The Pizza Cafe,"Raj Nagar,Noida",3.0
+62988,LunchBox - Meals and Thalis,"GTB Nagar,Delhi",4.0
+63008,LunchBox - Meals and Thalis,"Ashok Vihar,Delhi",4.0
+63079,Oum Kailash Dairy,"Swargate,Pune",--
+63171,Sri Guru Raghavendra Pure Veg,"Alwal,Hyderabad",4.1
+63326,Food Express,"Vijay Nagar,Indore",3.9
+63332,Shreeman,"Kothrud,Pune",4.4
+63435,Chef Lucky's Paratha On Wheels,"Vijay Nagar,Indore",4.2
+63833,Kanhaji Family Restaurant,"Dwarka Nagar,Vizag",3.9
+64060,NIC Natural Ice Creams,"Magarpatta,Pune",4.6
+64188,Bhikharam Chandmal Food Court,"Esplanade,Kolkata",4.1
+64518,Davanagere Benne Dose (HSR),"HSR,Bangalore",4.2
+64761,Azad Sweets & Restaurant,"Maninagar,Ahmedabad",4.0
+64776,Alif Sandburg,"Maninagar,Ahmedabad",--
+65128,Firangi Bake,"Old Palasia,Indore",4.2
+65228,BIB - English Breakfast in the Box,"Adyar,Chennai",4.1
+65650,Date Palm,"Urapakkam,Chennai",4.3
+65696,Pizza Da Dhaba,"Piplod,Surat",--
+65710,Tandoori Chaska,"Nandanvan,Nagpur",4.2
+65712,Nick's Kitchen,"Lajpat Nagar,Delhi",--
+65851,Wok On Fire,"Piplod,Surat",3.9
+66541,Hungry Point,"BRS Nagar,Ludhiana",3.9
+66602,J K Fish Land,"Jayanagar,Bangalore",4.3
+66679,Kasturi Restaurant,"Ganeshguri,Guwahati",4.0
+66839,Cafe Delhi Heights,"Malviya Nagar,Delhi",4.0
+66873,Friends Tandoori Point,"Gajuwaka,Vizag",--
+66909,Cream Stone Ice Cream,"Dwarka Nagar,Vizag",4.3
+67052,Maharaja,"Dumdum,Kolkata",4.2
+67165,Baskin Robbins,"Akota,Vadodara",4.5
+67476,Kolkata Roll,"Paltan Bazaar,Guwahati",4.1
+67724,Azad Hind Dhaba,"Burrabazar,Kolkata",3.8
+67951,Miloo Ki Biryani ( Pure Veg ),"Akota,Vadodara",3.7
+67990,The Blue Oven,"Vadiwadi,Vadodara",4.2
+68095,Subway,"Akota,Vadodara",4.0
+68209,Reliance Bakery,"Begumpet,Hyderabad",4.3
+68262,Rasooi Magic,"Mysore North,Mysore",4.1
+68350,Lazzate Nayab,"Akota,Vadodara",3.7
+68461,The Food Lounge,"Governorpet,Vijayawada",3.1
+68515,Sri Durga Bhavan,"Mysore North,Mysore",4.3
+68871,JG's,"Paltan Bazaar,Guwahati",2.9
+69121,Burger Singh (Big Punjabi Burgers),"Vasant Kunj,Delhi",4.2
+69161,Guilt Trip,Kanpur,3.2
+69190,Khau Galli Mysore,"Mysore North,Mysore",--
+69510,South Indian Vibes Restaurant,"Chukkuwala,Dehradun",4.4
+69760,Hotel Annavaasal,"Ramanathapuram,Coimbatore",3.9
+70215,Kiranshree Sweets & Snacks,"Paltan Bazaar,Guwahati",4.2
+70590,Milton's South Corner,"Akota,Vadodara",3.8
+70681,3 Idiots Dhaba,"Ruby Area,Kolkata",2.8
+71355,Meat and Eat,"Ramanathapuram,Coimbatore",3.9
+71419,Eat Hot Chinese fast food,"Ameerpet,Hyderabad",3.6
+71423,The London Shakes & Cafe,"Kharkhana & Trimulgherry,Hyderabad",--
+71554,La Pizza Treno,"Vadiwadi,Vadodara",--
+71561,Ikk Panjab,"Rajouri Garden,Delhi",4.1
+71627,William John's Pizza,"Paldi & Ambawadi,Ahmedabad",--
+71686,Amru Meat Wale,"Rohini,Delhi",3.4
+71756,Simply Kebab,"OMR Perungudi,Chennai",4.3
+71888,Rizvi Biryani,"Dwarka Nagar,Vizag",3.6
+72388,Keventers - Milkshakes and Desserts,"Ghatlodia,Ahmedabad",4.5
+72680,Wat A Roll,"Hathibarkala,Dehradun",3.8
+73187,Bigg Bites,"Ganeshguri,Guwahati",3.8
+73475,SnackArt,"Purasawalkam,Chennai",3.8
+73541,R.B Food Point,"BTM,Bangalore",--
+73665,Bismillah briyani & fast food,"Perambur,Chennai",3.7
+73802,Sham's Kitchen,"Magarpatta,Pune",--
+73941,Prem Prakash,"Bhawar Kuan,Indore",--
+73987,Mokoholic Juice 2.1,Aurangabad,3.1
+74037,Burger King,"Annanagar,Chennai",4.3
+74132,Pizza Hut,Mangaluru,4.0
+74218,Ratan Sev Bhandar,"Old Palasia,Indore",4.6
+74354,Chopstix,Agra,4.1
+74376,Siyaram Sweets,"Gomti Nagar,Lucknow",4.4
+74558,Bhagat Halwai & Sons - Shahganj,Agra,3.9
+74649,395 The Chinese Place,"Piplod,Surat",4.0
+74684,Rootage Restaurant and Lounge,Udaipur,3.8
+74830,Thalassery Kitchen,Mangaluru,3.8
+74866,The Pallet,"Whitefield,Bangalore",4.0
+75166,Michael & Son's Ice Creams & Cool Drinks,Trichy,4.4
+75666,Raja Chick Chicken,Amritsar,3.9
+75724,Doon Darbar,"Chukkuwala,Dehradun",3.7
+75754,Aurah,Amritsar,--
+75942,Subbayya Gari Hotel,"Kukatpally,Hyderabad",3.8
+76620,Burger Hub - West Fort,Thrissur,4.3
+77007,Marc Brown cafe,Central-goa,4.1
+77136,Sippers,Kanpur,3.4
+77152,Arabian Knights,Manipal,3.4
+77251,Shawarma Broast,Manipal,4.0
+77470,Hotel Taj Palayam,Thiruvananthapuram,3.7
+77549,Burger Point,"sohna road,Gurgaon",--
+77602,Shalimar Biryani & Tava Fry,"Adajan,Surat",4.3
+77798,China Bistro,"Indiranagar,Bangalore",4.2
+78085,Grand,"Scruz Bandra East,Mumbai",4.4
+78317,Hotel Aryaas Park,"Panampilly Nagar,Kochi",4.4
+78336,Cream N Crust,"Athwa,Surat",3.5
+78627,Kiara Soul Kitchen,"Greater Kailash 2,Delhi",--
+79855,Grill Sandwich And Juice,"Esplanade,Kolkata",4.2
+79900,Deli By The Blue,"Bandra West,Mumbai",4.6
+80013,royal dhaba,Bikaner,3.7
+80104,Cafe Jayaram,Madurai,4.1
+80517,Savoury,"Frazer Town,Bangalore",4.3
+80697,Occasion,Allahabad,3.5
+81209,Mad Drop,Faridabad,3.1
+81376,Vaishno Punjabi Dhaba,Varanasi,2.5
+81984,Dalma,"Koramangala,Bangalore",4.1
+82042,Pabrai's Fresh & Naturelle Ice Creams,"Paltan Bazaar,Guwahati",4.7
+82200,Food Stock Exchange,Agra,3.7
+82465,New Inn Restaurant,Bhopal,3.6
+83129,UBQ by Barbeque Nation,"Indiranagar,Bangalore",3.7
+83199,KFC,"Behala,Kolkata",4.4
+83575,Foodaholic,Gondal,4.3
+83577,Jay Bhavani Vadapav,Gondal,4.1
+83618,Adingo,Gondal,4.3
+83694,RK Food Court,"Lingampally & Nalagandla,Hyderabad",--
+84142,The Sandwich 1919,"Gandhinagar,Ahmedabad",--
+84144,Royal garden family restaurant,"Sanjay Nagar, New BEL Road,Bangalore",--
+84292,Michi'S,Gondal,4.3
+84677,Chaayos Chai+Snacks=Relax,"Vashi,Mumbai",4.3
+84792,Hungernomia,"Civil Lines,Ludhiana",4.0
+84849,Neelkanth Sweets,"Gomti Nagar,Lucknow",4.3
+85022,Cafe One Way,Thiruvananthapuram,3.7
+85239,The Falak Restaurant,Agra,--
+85295,The Burger Place,"Koramangala,Bangalore",4.0
+85358,Players Cafe,"Kilpauk,Chennai",3.6
+86460,The Temple Run,Bahadurgarh,3.8
+86477,Umami By Curries,"Navrangpura,Ahmedabad",4.3
+86537,Chicken Chaska,Kota,3.4
+86586,Sanskruti Sikkim Momos,"Manish Nagar,Nagpur",--
+86661,New Dwaraka Fruit Juice,Guntur,4.2
+86835,Ghosh Food corner,"Dumdum,Kolkata",3.9
+87003,The Chinese Kafei,"Laxmi Nagar,Delhi",--
+87058,Burger Lounge,Thiruvananthapuram,4.2
+87146,The Munchin Co.,Bikaner,3.9
+87261,KFC,Patiala,4.1
+87314,Cafe Coffee Day,"Mysore North,Mysore",4.1
+87380,Spicy Daawat,Varanasi,--
+87408,Foresto Paradise,Patna,3.6
+87997,The Fisherman's Wharf,North-goa,4.0
+88051,Keventers - Milkshakes and Desserts,"Baner,Pune",4.0
+88107,Artinci - Indulge Guilt Free!,"Nungambakkam,Chennai",4.3
+88211,Fannito Pizza,"Pimple Saudagar,Pune",--
+89123,Sai Kathi Zone,"Chattarpur,Delhi",--
+89439,Bikanervala,Varanasi,4.0
+89564,Ubq By Barbeque Nation,"Hathibarkala,Dehradun",3.8
+89676,Noxx,"Howrah,Kolkata",4.0
+90017,Punjabi Dhaba,"NIT_FBD,Gurgaon",4.0
+90021,UBQ by Barbeque Nation,"Raj Nagar,Noida",3.7
+90063,SD Chat And Fast Food,Kanpur,3.8
+90681,Behrouz Biryani,"Ambattur,Chennai",4.0
+91020,Waffles & More,"Bhawar Kuan,Indore",3.9
+91081,Spice Box (Khar),"Bandra West,Mumbai",--
+91093,New Divine Cafe,Vellore,4.0
+91468,Just Baked,"Howrah,Kolkata",--
+91790,Noor Cake Shop,"North Mohali,Chandigarh",3.8
+91945,Friends Non Veg Point,"Bbd,Lucknow",--
+92067,Paro's Kitchen,"Ruby Area,Kolkata",4.1
+92123,Iinsta Food,"Jadavpur,Kolkata",3.9
+92384,Ambur Star Briyani Since 1890,"Indiranagar,Bangalore",4.3
+92584,Falafel Affair,"Tolichowki,Hyderabad",4.1
+92932,Jalaram Food Junction,Bilaspur,4.0
+93625,Arabian Tasty,Manipal,3.8
+94754,Holy Chopsticks,Varanasi,3.8
+94900,Victorian Vantage,Gwalior,--
+95189,I cafe co.,"Bandra West,Mumbai",--
+95194,Amrat sagar juice centre sec 9 vashi,"Vashi,Mumbai",3.7
+95848,Aranya's,Bokaro,--
+95907,Maggi N Maggi House,"BTM,Bangalore",3.7
+95988,Manna biriyani,Vellore,3.6
+96041,Makers of Milkshakes,"Kompally,Hyderabad",3.7
+96043,Burger King,Meerut,4.2
+96112,Shawarma Zone,"Kothapet & Dilsukhnagar,Hyderabad",4.0
+96192,Ananta Food Court,Meerut,--
+96227,The Treat Pizza,Gwalior,3.6
+96313,Farmish Sandwich,Aurangabad,3.7
+96462,Parvathi Bavan Sweets,"Vadapalani,Chennai",4.2
+96508,Oye Kulcha!,"Indiranagar,Bangalore",--
+96525,IceBreakers Ice Cream,"HSR,Bangalore",3.4
+96578,Waah! Indore,"Kharadi,Pune",4.2
+96768,Baskin Robbins,"Mysore South,Mysore",4.1
+96790,Aansh Samosa Cafe,"PCMC,Pune",--
+96908,C Cube Restaurant,Thrissur,4.1
+97135,Mumbai Carter's Blue,Manipal,4.4
+97167,Gokul Restaurant,Hubli,4.1
+97306,Akkis Bistro,Kolhapur,3.9
+97427,Wonder Chinese,Morbi,4.2
+97610,Royal Punjab Restaurant & Bar,"Bibwewadi,Pune",--
+97656,Glacies Crepito,"OMR Perungudi,Chennai",--
+98093,K-9 Yummy Momos,"Viman Nagar,Pune",--
+98139,Rolls Rice Cafe,Kolhapur,4.4
+98335,Yes Sir,"Bally,Kolkata",3.5
+98668,The Leela's kitchen,Mangaluru,3.9
+98801,CAFE HOUSE and ICE CREAM,"Kothrud,Pune",3.9
+98817,Chennai Rawther,"Annanagar,Chennai",4.1
+99209,Green Banana Restaurant,"Saravanampatti,Coimbatore",4.2
+99290,Mahesh Pav Bhaji,"Piplod,Surat",3.5
+99358,Lucky Restaurant,Ujjain,3.1
+99487,Babu Jhatka,"Rajouri Garden,Delhi",--
+99522,Baskin Robbins,Tirupati,3.9
+99901,Double Tea Cafe,"Kondhwa,Pune",3.6
+100080,Santa Fantasea,"Ganeshguri,Guwahati",--
+100615,"Niyaaz, Tilakwadi",Belgaum,3.8
+100801,Volga Restaurant,"Panampilly Nagar,Kochi",3.9
+100833,FoodPaco,"Laxmi Nagar,Delhi",--
+101087,Bunny Burger(Sukhdev Nagar),Panipat,--
+101131,New Patiala shahi chaap corner,Panipat,3.5
+101274,Dosa Lover,Panipat,2.8
+101407,Santushti - Shakes & More,Gondal,3.8
+101471,Bachan's Vaishnu Dhaba,Patiala,3.5
+101704,Hari Kiran Dhaba,Anantapur,3.7
+101749,Chawal Chicken,Ambala,--
+102037,Dosa Planet,Adityapur,3.9
+102158,Rolling Panda,Bareilly,4.0
+102568,Madrasi fried chicken,Raipur,3.8
+102751,Dawar restaurant,"New Palasia,Indore",3.4
+103119,Behrouz Biryani,"Urapakkam,Chennai",4.1
+103342,Cake Eggless - Live Cake,"Vadiwadi,Vadodara",--
+103560,Tasty Hut's Afghani Soya,Amritsar,3.9
+103605,The Red Dragon,Patiala,3.7
+103910,BIB - English Breakfast in the box,"Gachibowli,Hyderabad",4.1
+104140,Bombay Special Pav Bhaji Bahu Plaza Wale,Jammu,3.3
+104481,Thanco's Natural Ice Cream,Adityapur,4.5
+104545,Shri Krishna Misthan Bhandar Mandir Shri Longawali  Devi Ji,Amritsar,4.5
+104567,Starbucks Coffee,"Malviya Nagar,Delhi",4.0
+104627,Sri Krishna Sweets,Madurai,4.4
+104769,Tite Da Dhaba,"Rajouri Garden,Delhi",4.1
+104873,Deccan Elite Multi Cuisine restaurant,"Attapur,Hyderabad",4.1
+105160,Gurukripa restaurant,Udaipur,3.6
+105212,Burger & Fast Food Cafe,"Chukkuwala,Dehradun",2.7
+105224,Tandoor Xchange,"Hathibarkala,Dehradun",3.3
+105480,Pizza Inn,"Dwarka,Delhi",3.9
+105853,Abu Baba Pizza Corner,"Athwa,Surat",4.4
+106198,WTF! Tapri,Jhansi,4.0
+106523,Fill In Fast Food And Chinese,Gondal,4.0
+106575,Paapi Paet,Kanpur,3.9
+106776,Kamat Non Veg,"Wagholi,Pune",3.4
+106782,KMS Hakkim Kalyana Biriyani,Thanjavur,4.1
+107926,Odeya Veg Restaurant,Manipal,4.0
+107954,Hotel City Inn,Kakinada,3.6
+107957,Adyar Bakey Pvt Ltd,"ECR-Kottivakkam,Chennai",--
+108036,The Red Box,"HSR,Bangalore",3.6
+108313,SVS Salem Thattu Vadai Set,"Porur,Chennai",4.5
+109279,BakeOFun,Raipur,4.0
+109482,Mocha,"Gandhinagar,Ahmedabad",3.9
+109607,Bissmilla Restaurant,"Urapakkam,Chennai",3.4
+109980,Aditya's Restaurant,"Indirapuram,Delhi",3.0
+110078,Smoodies & Juices: Yours Fruitfully,"BTM,Bangalore",4.2
+110210,Rolls and Rolls,Ranchi,4.0
+110840,Rakesh Chicken Biryani,Kanpur,3.5
+111046,Toostee's Cakes And Bakes,"Ganeshguri,Guwahati",--
+111507,Vaidehi Bar & Restaurant,"Vashi,Mumbai",4.3
+111582,Shri Ambika Savaji Hotel,Hubli,3.3
+111898,Raju Chinese Food (Tagore Garden),"Rajouri Garden,Delhi",3.5
+111933,Baguette Salads,"Gachibowli,Hyderabad",3.6
+112349,D-Lite Frankie,"Kukatpally,Hyderabad",3.8
+112366,New welcome tea & fast foods,"Governorpet,Vijayawada",--
+112501,Cafe : Plot 15,"Jadavpur,Kolkata",4.1
+112893,Mad Momos,"Kondhwa,Pune",3.8
+113145,UBQ by Barbeque Nation,Manipal,4.1
+114052,Dawat - The Treat (model town),Panipat,--
+114563,Hotel Taj,Ooty,3.9
+115523,Saini Dhaba,"Greater Mohali,Chandigarh",3.8
+115571,The pizza express,Madurai,3.8
+115730,Biryani Khazana,"Indiranagar,Bangalore",3.8
+115831,Rajwadi,"Marathahalli,Bangalore",3.8
+115924,Hotel Diner's Park,"Ramanathapuram,Coimbatore",--
+116920,Aesthetics Nutrition,Bhopal,4.1
+117615,Sulthan Veedu,"Aluva,Kochi",3.9
+117737,Hotel Zero Degree,Tirunelveli,4.0
+117774,Biriyani House veg non veg,"Baner,Pune",3.0
+118074,Barcenos Pizza,"Himayath Nagar,Hyderabad",3.4
+118299,Palki,"Indiranagar,Bangalore",4.1
+118308,Abhiruchi Restaurant,Kakinada,3.9
+118400,Neo Politan Pizza,Valsad,--
+118613,homely,"CV Raman Nagar,Bangalore",4.3
+119118,Fill My Tummy,"Narhe,Pune",--
+119444,Bhabha Dining Hall,Gondal,3.7
+119500,Hotel pong view,Dharamshala,--
+119892,Good Bakers,Gorakhpur,--
+120003,Supraja The Ultimate,Solapur,--
+120154,"Cakes,Downtown Mall","Rajarhat,Kolkata",4.4
+120164,7th Heaven - Cake Shop,"Dharampeth,Nagpur",--
+120813,Mum's Kitchen,"Wakad,Pune",--
+121344,Flower Drum,"Karappakam,Chennai",3.9
+121474,The Red Box,"Urapakkam,Chennai",3.8
+121552,Spice Pure Veg Restaurant,Nanded,3.3
+121843,Gopinath The Grand,Karnal,--
+122100,The Taste Factory!,"Mayur Vihar,Delhi",--
+123398,Singapore Restaurant,"Mogappair,Chennai",4.1
+123663,Arab India Food Court,"Vyttila,Kochi",--
+123889,Frosty Crumble,"Central Bangalore,Bangalore",4.5
+124481,Wok Hei Chinese cuisine,Kakinada,3.8
+124558,The Tasty Spoon Food Centre,Jhansi,3.4
+124726,Baskin Robbins,"Nanakramguda,Hyderabad",3.9
+124804,Marhaba Takeaway,Thiruvananthapuram,4.3
+125018,pizzato brothers,"Kirti Nagar,Delhi",--
+125691,Chill N Thrills,Vizianagaram,--
+126008,Shawarma kingdom,"Punjabi Bagh,Delhi",--
+126281,UBQ by Barbeque Nation,Kanpur,3.9
+126530,Anshu Cafe,Gorakhpur,3.7
+126626,Mahalaxmi Bhajipav And Pulav Center (Sbr),"Vastrapur,Ahmedabad",4.2
+127065,Eatoz,"Marathahalli,Bangalore",3.8
+127181,Bite [ Prem  Nagar ],Bareilly,3.8
+127328,Azad Hind Golawala,Gondal,3.8
+127413,Mocha Sky,"Wardha Road,Nagpur",--
+127696,Sankalp Restaurant,Mehsana,4.2
+127933,Hotel Bhushan,"Airoli,Mumbai",--
+128155,UBQ by Barbeque Nation,"Dwarka Nagar,Vizag",3.8
+128240,Pizza Bite,Sonipat,--
+128740,Cakes and Grace,Rohtak,--
+128868,Gujrati Bhojnalay,Khandwa,--
+128913,Gouri Inn - Royal Regal Pure Veg Restaurant,Amravati,--
+129007,JJ Recipe Corner,Dindigul,4.3
+129540,Sharief Bhai,"Kammanahalli/Kalyan Nagar,Bangalore",4.1
+129758,Delhi Delight,Haridwar,3.4
+129968,Al Mehfooz,"Mayur Vihar,Delhi",--
+130908,7th Heaven,Khammam,3.8
+130940,Laziz Pizza,Akola,2.5
+131006,Hotel Samrat,"Hadapsar,Pune",3.3
+131088,Food Corner North Indian,Varanasi,--
+131831,Qizo,"South Chd,Chandigarh",--
+131929,Shree Raj Hans Rajasthani Thali,Raipur,3.9
+132229,Dejavu,Shillong,4.5
+132497,Shubh Diya Sweets,Shahjahanpur,3.7
+132712,The Pizza Place,"HSR,Bangalore",4.0
+132823,Kava The Cafe,Dewas,--
+133257,Pizza Corner,Belgaum,4.1
+133479,Morya Sweets & Bakers,Latur,--
+133698,Sharma Sweets & Restaurant,"Vijay Nagar,Indore",4.2
+133735,Arsh Khan Biryani Center,Bilaspur,--
+133893,BBQ Bro's,"KK Nagar,Chennai",3.9
+133901,Mishmash,"Bopal,Ahmedabad",--
+134012,Hotel Impala,Kollam,4.0
+134552,Amdavadi Tawa Fry,"Piplod,Surat",4.3
+134592,New Royal Darbar Hotel,"Yelahanka,Bangalore",4.3
+135583,Sweet Truth - Cake and Desserts,"Padur,Chennai",4.2
+135629,JCC ( Jain Chat Corner),Muzaffarnagar,4.1
+135778,Cookie Man,"Whitefield,Bangalore",4.3
+136301,KS Bakers,"Kothapet & Dilsukhnagar,Hyderabad",4.0
+136427,Simply South,"Bhosari,Pune",3.7
+136532,Lassi Shop,"Kukatpally,Hyderabad",3.8
+136560,Kohli Sweets ( bhadson),Patiala,--
+136783,Pizza Hub,Alappuzha,4.0
+137371,Domino's Pizza,Kollam,4.5
+137377,Pizza Hut,South-goa,3.7
+137507,Midas Touch,"Marathahalli,Bangalore",--
+137673,B.Bicha Reddy Sweets,"Kompally,Hyderabad",4.0
+138021,Pizza Day,"Uttam Nagar,Delhi",3.4
+138230,Winni Cakes,"Gomti Nagar,Lucknow",3.4
+138486,Bikanervala.,"Zirakpur,Chandigarh",3.8
+138584,Yatai,"Ganeshguri,Guwahati",3.8
+139043,Chaat Puchka,Hubli,3.9
+139278,The Maggi Center (old),Gondal,3.8
+139626,Pizza Paradise,Bhopal,4.0
+139864,Raj Sweets and Snackes (Sindhi),Adityapur,3.7
+139882,Pa Pa Pav (Paper Cake Town),Panipat,2.7
+139884,The Pizzolives,Panipat,4.0
+140417,New Ramesh Mithai,"Athwa,Surat",--
+140803,The Fusion Pizza,"GOTA,Ahmedabad",3.9
+140873,Shri Purana Rajpoot Hotel,Morena,3.2
+140881,McDonald's,Thrissur,4.3
+140941,Pizza Street,"Dwarka,Delhi",--
+141215,Biryani Lovers,"Greater Mohali,Chandigarh",2.8
+141698,Arabian grills,"Perambur,Chennai",3.6
+141824,Goli Vadapv Center,Barshi,4.3
+141829,Sheetal Food Mall,Barshi,3.8
+142135,Grihini,"Behala,Kolkata",3.8
+142186,Tandy's Chicken,Bulandshahr,--
+142398,Thoda Aur,"Koramangala,Bangalore",--
+142779,China bowl,"Vasant Kunj,Delhi",4.0
+143311,Bawarchii,Bikaner,--
+143398,Bikaner Sweets Corner,"Greenfields_FBD,Gurgaon",4.0
+143540,Pizza Unique,"Ashiyana,Lucknow",3.5
+143632,Shri sundha Mateshwari Bhojnalay,Nanded,3.7
+144033,Gowri Gajandand Sweets,"Marathahalli,Bangalore",4.3
+144417,Pizza Day,"Dwarka Nagar,Vizag",4.0
+144998,Larelappa Restaurant,Ratlam,3.8
+145020,Hotel Balaji Central,Ratlam,--
+145721,The baklava box,"Salt Lake,Kolkata",4.0
+145747,Agent Jack's Bar,"Vijay Nagar,Indore",--
+145776,Biryani Lazeez,Patna,2.6
+145789,Barfi Box,"Magarpatta,Pune",--
+145888,Sugran Swayampakghar,"Bibwewadi,Pune",4.4
+146102,7 sea's Restaurant,Karimnagar,3.3
+146139,Celebrity Bakery,Haldwani,3.5
+146227,KKFC,Adoni,3.8
+146871,Pune 27 chinese corner,"Sangvi,Pune",--
+147026,Sai Sukanda,Bhilai,--
+147036,The Red Box,"MVP Colony,Vizag",3.9
+147163,South indian coffee house,"Old Palasia,Indore",--
+147210,Waffles Town,Moradabad,--
+147365,Dildar Sindh Dhaba,"Hazratganj,Lucknow",--
+147671,Checkers Cafe,Ratlam,--
+147881,Bamboo Lagoon,Bikaner,--
+148096,Kolkata Famous Katiroll,Tumakuru,4.2
+148469,Kake Di Hatti (Vijay Nagar),"GTB Nagar,Delhi",3.5
+148884,Biryanis and More,"Dwarka Nagar,Vizag",4.0
+149152,Sree Ariya Bhavan,Thanjavur,4.0
+149272,Food Burst Cafe,"Virar,Mumbai",--
+149677,Apsara Ice Creams,"Kharadi,Pune",4.2
+149753,Double Roti,"Ramapuram,Chennai",4.4
+149971,Aman Dhaba,Bhilai,3.8
+150504,Milky Way Express,Erode,--
+151239,The Shake Maker,"Akota,Vadodara",--
+151371,Royal Calcutta,"Kadubeesanahalli,Bangalore",4.5
+151604,Aakash Hotel,Siliguri,3.0
+151661,Bharat Mewad Ice Cream,Chhindwara,--
+152195,Delhi Darbar Chicken Corner,"Uttam Nagar,Delhi",--
+152275,Ashwarya snacks,"Shivaji Nagar,Pune",--
+152309,Sairaj Roll House,"Baner,Pune",--
+152554,Mandarin Oak- The Heavenly Chinese,"Dwarka,Delhi",3.8
+152897,Mohit Hotel,Sikar,3.3
+153543,Peppers Restaurant,Mussoorie,--
+153687,Sharma Vegetarian Dhaba,Yamuna-nagar,3.8
+153730,Sree Venkateswara Pure Veg,"Madhapur,Hyderabad",3.7
+154142,The Singla's Restaurant & party lounge,Yamuna-nagar,--
+154329,Maradiya Fastfood & Chinese,Morbi,4.4
+154502,Mithoo Seth,Central-goa,3.8
+154555,Sat Guru Vada Pav,Jodhpur,4.3
+154823,Shiv Live Ice Cream,Anand,--
+155588,Slurpy Shakes,"Jayanagar,Bangalore",4.3
+155890,Bindras's Coffee House,Mussoorie,--
+155949,Hotel Prashanth,Mahbubnagar,3.8
+156086,The Good Bowl,"Gandhinagar,Ahmedabad",4.2
+156108,The Caramel Bakery & Fried Chicken Court,Ongole,3.8
+156124,The Good Bowl,"Ashok Vihar,Delhi",4.0
+156156,The Good Bowl,"Ambattur,Chennai",3.9
+156190,Moonlight Premium,Cuttack,3.7
+156280,Hotel Shere Punjab,Saharanpur,4.0
+156322,Aathurar Biriyani,Kumbakonam,4.2
+156605,Galli Belly,"Indiranagar,Bangalore",--
+156967,Hotel Shalimar,Budaun,2.7
+157037,Chintu Juice Bar,Moga,--
+157155,Quality inn VIHA Annalakshmi Restaurant,Kumbakonam,4.0
+157607,House of Parathas,Shillong,3.8
+157868,The Snacks Cafe,Mandya,--
+157939,Dada Boudi Biryani,Medinipur,3.9
+157978,Goddy's,"Nungambakkam,Chennai",4.0
+157997,Toping Twist,"HSR,Bangalore",4.4
+158162,Mahakal Chat Corner,"South Tukoganj,Indore",3.8
+158293,Madhi Ni Khamni,"Athwa,Surat",4.1
+158458,New York Waffles & Dinges,"Kachiguda,Hyderabad",3.1
+158641,Danny'S Coffee Bar,"Ghatlodia,Ahmedabad",3.5
+159313,Baisakhi by Holiday Village,"Kanakapura Road,Bangalore",--
+159328,The Bake House,"Mysore South,Mysore",4.1
+159395,Dragon momos,"Greater Kailash 2,Delhi",--
+159471,Sagar Sandwich,"Navrangpura,Ahmedabad",--
+159674,Creme Shakes,Bhubaneswar,4.3
+159833,Hotel Rasheed,Markapur,--
+159854,Sai Fast Food,Jamnagar,--
+160145,Spicy Kitchen,Bhandara,--
+160378,Royal Samrat,"Bhosari,Pune",--
+160450,Dimple Fusion Tadka,Bhavnagar,4.0
+160606,The Kati Roll Shop,Salem,3.8
+160624,Bakes My Cake,Bikaner,--
+160813,PIZZA PARTY,"Raj Nagar,Noida",--
+160888,Crown,"Howrah,Kolkata",4.2
+162009,Shree Sadguru Punjabi Dhaba,Bhavnagar,4.1
+162186,Bawarchi Briyani House,"Saravanampatti,Coimbatore",2.9
+162317,Hero Sandwiches,"Baner,Pune",--
+162606,Della Italia,"Sadar,Nagpur",--
+162640,Cakes Man,Varanasi,4.2
+162943,new chinese hut,"Rohini,Delhi",3.5
+163060,Village Punjabi Dhaba,"Malviya Nagar,Delhi",--
+163403,Jagdambe Shudh Vaishano Bhojanalaya,Bhiwani,3.6
+163756,Bhookemon,Bikaner,4.1
+163809,Tandoor and curry hut,Patna,3.3
+163815,Satyam Sundaram Bakery,"Indira Nagar,Lucknow",--
+164202,Al-Noor Biryani Centre,"East Chd,Chandigarh",3.9
+164236,Sanjana's Kitchen,"Ameerpet,Hyderabad",3.2
+164439,Rajashthani Sweet & Bakers,Sitapur,4.1
+164566,Satvaras,"GOTA,Ahmedabad",--
+165136,Pizza Land,"Vadiwadi,Vadodara",4.5
+165277,Little Box,"Salt Lake,Kolkata",4.5
+165532,Hotel Surabhi Grand,Adilabad,3.7
+165689,Sharma Bombay Pav Bhaji,Hoshiarpur,--
+166041,Kshitij Restaurant & Banquet,"Naranpura,Ahmedabad",4.2
+166051,Pune Sandwich Company,"Viman Nagar,Pune",--
+167009,The Cake Walk Bakery,Pudukkottai,4.0
+167226,Das Hotel And Restaurant,"Garia,Kolkata",3.4
+167252,Blossoms,"Hatibagan,Kolkata",4.0
+167274,CFC,Kanchrapara,4.0
+167432,Minerva Ice Cream,Adilabad,4.0
+167490,Agrawal Ever Fresh,Dewas,--
+167523,Modish,"Garia,Kolkata",4.0
+168183,Cool Cafe,Bhatkal,4.1
+168281,New Punjabi Virsa Shudh Vaishnu Dhaba,Sangrur,--
+168585,Jai Bhavani Tiffins,"Kothapet & Dilsukhnagar,Hyderabad",4.1
+168630,President Hotel,Surendranagar-dudhrej,4.3
+169025,LunchBox - Meals and Thalis,"Chinar Park,Kolkata",4.2
+169032,Oven Story Pizza,"Piplod,Surat",4.0
+169033,Firangi Bake,"Piplod,Surat",4.5
+169083,Blessing Hot Puffs,Madurai,3.8
+169866,Domino's Pizza,Darbhanga,3.8
+169885,Crew & Bakes,Panipat,3.7
+170182,Domino's Pizza,Purnea,4.1
+170223,William John's Pizza,Jamnagar,4.0
+170464,The Good Bowl,"Magarpatta,Pune",4.0
+171010,Nutridish,Noida-1,4.2
+171024,Mithas,"Wakad,Pune",4.4
+171063,Villagio,"OMR Navalur,Chennai",3.9
+171131,Maa Tara Hotel,"Electronic City,Bangalore",3.9
+171632,Domino's Pizza,Khanna,--
+171664,Suruchi Bakery & Sweets,Rourkela,3.8
+172079,New Taj Restaurant,Tumakuru,3.6
+172357,Shere Punjab Mutton & Chicken,"Sector-14,Gurgaon",--
+172359,Pizza Family,"Uttam Nagar,Delhi",--
+172390,Sweet bites the cake shop,Navsari,4.0
+172501,URBAN SIGDI,Bhiwadi,3.4
+172580,Cakes & Bakes,Durgapur,3.9
+172710,vadilal ice cream parlor ganganagar road,Hanumangarh,--
+172820,Rajadhani Ruchulu,"Kukatpally,Hyderabad",3.0
+172925,Midnight Fancy Omlet Center,"Piplod,Surat",--
+173047,Shubham Restaurant,Korba,4.1
+173549,Naresh Sweets -Super Market,Rae-bareli,3.8
+173800,Nigar Momos,Gwalior,3.9
+173999,Taco Bell,"Kothapet & Dilsukhnagar,Hyderabad",3.8
+174261,Starvin' Marvin,Noida-1,3.5
+174497,The breakfast,"Ruby Area,Kolkata",4.1
+174509,Tamilnadu Restaurant,"Hinjewadi,Pune",4.3
+175104,Tasty Vadapav And Frenkie,Anand,4.2
+175194,Vyankis Eating Co.,"Narhe,Pune",--
+176033,The Shahi Kitchen By Hotel Saad,"Central Kolkata,Kolkata",--
+176041,Nasar Idiyappa Paya Unavagam,Thanjavur,4.0
+176076,Tea Time-MVP colony,"MVP Colony,Vizag",4.4
+176297,Chawla Chicken,Rewari,3.5
+176391,Taste N Twist,Buldana,--
+176778,Jay Bajrang Vijay Vadapav Center,"Naranpura,Ahmedabad",--
+176883,Vishwa Lunch Home,"Vashi,Mumbai",4.2
+177302,Ghar Jaisa 3.0,Faizabad,3.6
+177407,Prink Punjabi Chinese Food,Anand,4.0
+177459,Divya's Zesty Aroma,"Magarpatta,Pune",4.1
+177917,Gangour,"Nandanvan,Nagpur",4.0
+178235,Bombay Chopati IceCream & Cold Drink,Bharuch,--
+178508,Kaka Halwai Sweet Centre,"Shivaji Nagar,Pune",--
+179088,Madhurama Sweet Food Points,Faizabad,2.7
+179121,Drinks Aadda,Amravati,4.0
+179435,Galouti,"Ruby Area,Kolkata",3.7
+179437,Bismilla Vaniyambadi Biriyani,"Indiranagar,Bangalore",--
+179486,Wandercrust,"Frazer Town,Bangalore",--
+180300,Pizza Hub Xpress,Gonda,3.4
+180993,Helapuri Restaurant,Vizianagaram,3.4
+181093,Gharana- The Veg House,"Alipore,Kolkata",4.0
+181518,Veer Ji Malai Chaap Wala,"Ashiyana,Lucknow",3.4
+181562,Suman Restaurant,Habra,3.9
+181564,Ramo Sweets,Meerut,3.7
+181722,Rupa Restaurant Bombay Best Pav Bhaji,Daman,4.0
+181947,Royal fast food,"Kothapet & Dilsukhnagar,Hyderabad",3.9
+182587,Khushboo Fast Food,"Dugri,Ludhiana",--
+183008,HOTEL PALMYRA Grand Suite,Tirunelveli,3.6
+183244,Juba Cafe,"Geddalahalli,Bangalore",--
+183554,Shivam Restaaurant,Bhandara,3.2
+183758,Dream Bakers,Faridkot,3.7
+184428,Veg Treat Restaurant - Hotel Ajanta Palace,Ratlam,--
+184527,Mad Over Donuts,"Yelahanka,Bangalore",4.0
+184860,Pizza Brown,Rohtak,--
+185197,Rao's Food Plazaa,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",3.8
+185412,All Thafiq(Kudai Biriyani),Thanjavur,3.4
+185566,Arora Rasoi,Hapur,3.8
+185671,Cozy Restaurant,Mehsana,4.3
+185696,B2Y Food Junction,Hoshiarpur,--
+185763,Faasos - Wraps & Rolls,"Mysore South,Mysore",4.0
+186155,The Biryani Life,"Powai,Mumbai",4.4
+186171,Shahi Biryani & Khichda,"Athwa,Surat",--
+186440,Aditya Food Corner,Modinagar,--
+186666,Strawbees The Cake Shop,"CV Raman Nagar,Bangalore",--
+186980,Eat Street- the fast food cafeteria,Vidisha,--
+187216,Nagpal's Kitchen,Modinagar,--
+187228,Biryani House,Bettiah,3.3
+187849,Zero Pizza,Nabadwip,3.0
+187922,Shubham Restaurant,Nagda,--
+188145,Burger Buddies,"Gachibowli,Hyderabad",--
+188269,Mumbai Toasty Sandwich Co.,"Mulund,Mumbai",--
+188477,Babu Ice Creams,Nellore,4.1
+189504,Tina's Cafe,"Mysore North,Mysore",4.2
+190269,King Palace,Suryapet,3.4
+190391,Al Baik - Juna Bazar,Aurangabad,4.1
+191386,Khwaza Biriyani,Berhampur,3.7
+191415,Istanbul-Authentic Doner Kebab,"Jubilee Hills,Hyderabad",4.0
+191504,The Biryani Life,"Ambattur,Chennai",3.3
+191550,The Biryani Life,"Padur,Chennai",3.6
+191792,Roll Addiction,"Mayur Vihar,Delhi",--
+191930,Laxmi Ganthiya Rath- Naranpura,"Ghatlodia,Ahmedabad",4.4
+192072,Moghal Empire,"Howrah,Kolkata",4.0
+192259,McCafe by McDonald's,"Kothrud,Pune",--
+192895,Amsavalli Bhavan,Karaikkudi,3.5
+193526,Faasos - Wraps & Rolls,"Adajan,Surat",4.2
+193678,Cafe Chocolicious,"Urapakkam,Chennai",--
+193772,Food Villa,Bhagalpur,3.8
+194159,Burger King,"South Kolkata,Kolkata",4.3
+194423,McCafe by McDonald's,"Chandkheda,Ahmedabad",--
+194704,New Madhur Sweets & Restaurant,Basti,2.9
+194805,creamery thick shake zone,"Miyapur,Hyderabad",--
+194892,Punjabi Rasoi,Meerut,3.9
+194995,Sood Sweet Shop,Barnala,--
+195014,Atithi Rasoi-Hotel Yash Inn,Mirzapur,--
+195106,Relish Restaurant and takeaway,Tezpur,3.8
+195205,Food Book,"Indira Nagar,Lucknow",--
+195976,Satya Sai,Berhampur,3.8
+195984,Tibet Momo,"Annanagar,Chennai",4.1
+196101,Salwa Multicuisine Restaurant,"Banjara Hills,Hyderabad",3.8
+196228,Beyond Flavours,"Gachibowli,Hyderabad",3.6
+196267,Coffee House Classic,Uluberia,--
+196377,Paranthe Wali Gali Online,Jodhpur,2.8
+196392,SHAKE N SCORE,"T Nagar,Chennai",3.5
+196740,Diamond Hotel & Restaurant,Raiganj,3.1
+197375,Bismillah Tea Time,Srikakulam,4.1
+197407,Grill Masters,Fatehabad,3.2
+197594,The Port Lounge / Hotel East Coast,Haldia,3.8
+197688,The Twenty Handmade Chocolates,"Marathahalli,Bangalore",--
+198208,Famous Jigarthanda,Sivakasi,4.6
+198774,U.S Pizza Cafe,Shahjahanpur,4.0
+198977,Shagun Dhaba,Ropar,4.2
+199105,Shri Dauji's Chatpataa,Firozabad,3.7
+199280,Karuvppilai Restaurant,Ramanathapuram,3.7
+199394,Madurai Sri Muniyandi Vilas,Thiruvallur,3.9
+199724,Jai Shree Durga South Indian Corner,"Rajouri Garden,Delhi",4.2
+200258,Apna Adda Cafe,"Adajan,Surat",--
+200900,Rajbhog Sweets,Buxar,--
+201131,Kripa Sagar Pure Veg Restaurant,"Scruz Bandra East,Mumbai",3.5
+201181,My Kind Of Food,Amritsar,3.8
+201439,Samrat Family Dhaba,Meerut,3.6
+201463,Amrutha Food Ex,Tanuku,4.1
+201517,Sri Venkateswara Fast  Foods,Tanuku,3.6
+201937,Cake Hub,Balaghat,--
+203354,KALAVAI SADAM & TIFFIN(Home Made),Namakkal,4.3
+203540,Sant Naan Point,Jagraon,4.4
+203542,Modern Refreshment,Moga,3.5
+203846,Oliver Wraps,Bikaner,--
+204465,Classic Fries and Burger,"Koregaon Park,Pune",--
+204618,Pizza Street,"West Chd,Chandigarh",3.9
+204960,Provenance Deli and Desserts,"Bandra West,Mumbai",4.6
+205228,WEERJI DILLI SOYA CHAAP,"Salt Lake,Kolkata",3.7
+205400,Roll Shop,"OMR Perungudi,Chennai",2.5
+205985,King's Shawarma,"Bhosari,Pune",4.0
+206068,yummys burger,"Madipakkam,Chennai",3.9
+206367,Arcot Fathima Biriyani,"T Nagar,Chennai",--
+206495,Upadhyay Bhojanalay,Bhind,--
+206865,COSTA'S Cake Shop,Kundapura,4.1
+206958,Hotel Birundhavan Pure Veg,Thoothukudi,4.3
+207190,Sharma Foods,Sawai-madhopur,--
+207384,Coffee House,Lalitpur,--
+207579,Karur Biriyani Centre,Karur,3.9
+207721,Slay Coffee,"Indirapuram,Delhi",4.2
+208057,Suaashi Restaurant,"Sangvi,Pune",--
+208339,Hotel Seva Mess,Dhule,3.4
+208487,The Old Kalika Hotel [Since 1964],Azamgarh,2.8
+208811,My Little China,"Geddalahalli,Bangalore",3.8
+209445,Dukhi Sweets & Restaurant,Biharsharif,3.2
+209725,Rachna Chat Centre,Bhopal,--
+209854,Sinora Food Corner,Bagdogra,3.7
+209937,Chaap Raja,"Laxmi Nagar,Delhi",3.9
+210044,Mosaic Kitchen,"Piplod,Surat",--
+210140,Telugu Bojanam,"Kukatpally,Hyderabad",3.5
+210461,Hangout,"Paltan Bazaar,Guwahati",--
+210568,The Greedy Panda,"Baner,Pune",--
+210690,Tawa Restaurant Sector 19,"South Chd,Chandigarh",3.6
+211098,srinivasa snacks center,Lonavala,4.3
+211164,Sri Omi's Kichidi House,"Ameerpet,Hyderabad",3.8
+211192,La Pino'z Pizza,"BTM,Bangalore",4.0
+211356,Sweet Truth - Cake and Desserts,Tirupati,3.8
+212132,Rama's kitchen,Udaipur,--
+213630,Pizza time,Sikar,3.0
+214347,Laung Te Lachii - Tandoor & Curries,"Malviya Nagar,Delhi",4.2
+214826,69 Baker Street,Bikaner,--
+215440,LunchBox - Meals and Thalis,"South Mohali,Chandigarh",4.1
+215816,Grill Inn,Bhagalpur,3.9
+216223,URU Brewpark,"JP Nagar,Bangalore",4.1
+216457,Ruchi Vindu,"N A D,Vizag",--
+216525,The Spoonful Cafe,"Vijay Nagar,Indore",3.8
+216876,Jamshedpur chats and golgappa,"HSR,Bangalore",4.1
+217651,Friends Lunch Home,Ratnagiri,3.3
+217681,Hindustan Non-Veg Conner,Fatehpur,3.8
+217723,Epar Bangla Multi Cuisine Restaurant,Habra,3.6
+217736,Kitchen Club,Nagaon,--
+217783,Mandi Croods,"Gajuwaka,Vizag",3.6
+218408,Shabana's Bakery & Cafe,"Dharampeth,Nagpur",--
+218642,Behrouz Biryani,"Dwarka Nagar,Vizag",3.6
+218938,Lotan Ji Chole Wale,"Laxmi Nagar,Delhi",3.4
+219030,Tulip''s,Nagaon,--
+219109,RDBC Restaurant (Rajasthani Restaurant),Bharuch,--
+219382,Bikaner vaishno Bhojnalya,Suratgarh,3.0
+219664,All Baked,"Chukkuwala,Dehradun",--
+219909,Nanumal Bhojraj Sweets,"Swargate,Pune",--
+220157,Kwality Walls Frozen Dessert and Ice Cream Shop,"Sadar,Nagpur",4.5
+221141,Ck's Bakery Ram Nagar,"Gandhipuram,Coimbatore",4.0
+221267,"WTF- ""Food Truck""",Sivasagar,--
+221838,Simply Chats,"Basaveshwaranagar,Bangalore",3.5
+222071,M/S K/K Restaurant,Tezpur,--
+222805,Shital Palace,Bharuch,3.5
+222881,Bakers Valley Cake House,Nizamabad,4.0
+223099,The Hash Box,Guntur,3.6
+223184,Firangi Bake,"Kadubeesanahalli,Bangalore",4.2
+223693,Badal Mistanna Bhandar,Tinsukia,3.8
+223867,chicano restaurant,"Frazer Town,Bangalore",--
+223878,desi punjabi dhaba,"NSP,Delhi",--
+224349,Nawabi Zaika,"Kothrud,Pune",3.8
+225791,H Ramesh Biryani & Curry Point,"Governorpet,Vijayawada",2.7
+225914,Jain Bhojnalaya,Guna,3.3
+226273,Nirula's,"Mayur Vihar,Delhi",4.2
+226305,Jai Sai Bakers Pratap Nagar,Jodhpur,3.7
+227930,Swad Fish House,"Bibwewadi,Pune",4.1
+228072,Jenny's Brownies,"Bandra West,Mumbai",4.3
+228308,Kekiz Cake Shop,"Himayath Nagar,Hyderabad",3.5
+228438,Sugarcane Wala,"Manikonda,Hyderabad",4.6
+228539,Shakti Fafda Center,Navsari,--
+228659,Just Burger Off,"Indiranagar,Bangalore",--
+228683,Cafe Cues and Cushions,"Wakad,Pune",4.1
+228778,Pind Of Punjab,"Athwa,Surat",3.8
+228782,Khao Pio,Sangrur,3.3
+228824,Burger Worger,Jodhpur,4.0
+228931,FreshMenu,"Rajouri Garden,Delhi",4.0
+229268,F fish (Pure homemade food),North-goa,4.0
+229723,Faasos - Wraps & Rolls,"Hazratganj,Lucknow",4.1
+229732,Hocco Eatery,"Navrangpura,Ahmedabad",4.2
+230026,Aahar Restaurant,Raichur,2.8
+230242,Foodoholic,Patna,3.9
+230445,CIA Chinese in Ahmedabad,"Paldi & Ambawadi,Ahmedabad",--
+230823,Hotel Fish Land,Chikmagalur,--
+231016,Cake Concepts,"Electronic City,Bangalore",3.6
+231677,Yum Yum Restaurant & Caterers,"Bally,Kolkata",3.8
+231917,Gomoti,Silchar,4.0
+231920,South Corner,Silchar,3.6
+232186,Cake O'Clock by Garima,"Bavdhan,Pune",--
+232577,Lo! - Low Carb and Keto Foods,"Kharkhana & Trimulgherry,Hyderabad",4.3
+232602,Chetty's Corner,"Majestic,Bangalore",3.7
+233035,Chhichhore Tandoor,"Rohini,Delhi",--
+233536,Shri ayyanar hotel (pure veg),Thoothukudi,3.7
+233798,The Thick Shake Factory,"Electronic City,Bangalore",4.3
+234030,Na 1 Lazziz Ice Cream,Navsari,--
+234066,Wok On Fire,Anand,4.1
+234331,Diverse Cuisines,"Salt Lake,Kolkata",--
+234572,Bs Lucky Dhabha,Ropar,4.0
+234602,NFC (Moge Wale),Jagraon,3.2
+234639,Five Star Chicken,"Basaveshwaranagar,Bangalore",4.0
+234703,BOSS Burger,"Indiranagar,Bangalore",4.2
+234800,Wenger Bakers,Bokaro,3.6
+234955,Veer Ji Punjabi Dhabha,"Old Gurgaon (Zone 6),Gurgaon",--
+234982,Shamitha Gowdru Militry Hotel,Tumakuru,3.8
+235291,Oven Story Pizza,"Arumbakkam,Chennai",4.0
+235738,Hotel Ranjeet,Bhopal,3.6
+236307,The Belgian Waffle Co.,Jorhat,4.2
+236573,99 Pancakes,Kanpur,4.3
+237248,Dew Drops,Bhopal,--
+237286,Grand Bawarchi Family Restaurant,Karimnagar,3.1
+237562,New Delhi Biryani Hut,Ranchi,3.5
+237978,New lajawab chicken corner,Phagwara,3.9
+238074,Kayamkulam Cafe,"Hadapsar,Pune",--
+238165,The Pasta Land,"Padur,Chennai",4.2
+238422,BOSS,"Behala,Kolkata",--
+238560,The Dessert Zone,"Electronic City,Bangalore",3.9
+238565,The Dessert Zone,"Indiranagar,Bangalore",4.4
+238634,Swaad Anusar,"South Mohali,Chandigarh",4.0
+238748,Ganga Restaurant,Karaikkudi,3.5
+238760,Dawat Chicken Darbar,Latur,3.2
+239007,Simply Corn,"Central Kolkata,Kolkata",4.4
+239391,Satkar Hotel and Restaurant,Sri-ganganagar,3.8
+239607,SUPERMAN MOMOS,"Magarpatta,Pune",3.1
+240345,Brownie Heaven,Trichy,--
+240579,Chhabra Ji Punjabi Dhaba,Kashipur,3.3
+240921,The Chicken Company,"Vanasthalipuram,Hyderabad",--
+240964,Let's Order Chinese,"Kothrud,Pune",--
+241027,Namaste,"HSR,Bangalore",4.0
+241067,Get Noods,"Vijay Nagar,Indore",--
+241788,Khichdi Express,"Shivaji Nagar,Pune",4.2
+242352,The Good Bowl,"NIT_FBD,Gurgaon",3.9
+243025,After Dark,"Vastrapur,Ahmedabad",3.3
+243486,Haka,"Behala,Kolkata",4.4
+243565,Danish Restaurant,"Burrabazar,Kolkata",4.0
+243834,Pishu's,"Bandra West,Mumbai",4.3
+243875,Chinese Daily,"Greater Kailash 2,Delhi",4.1
+243959,Mr. Krisper,Sangrur,4.2
+243990,McDonald's,Kollam,4.3
+244218,AB Food Paradise,"OMR Perungudi,Chennai",3.5
+244240,Lorian cafe & fast food,Noida-1,4.0
+244516,Amritsari Kulcha Hub,Firozpur,3.5
+244706,Smart Snacks,Bikaner,--
+244999,Chaat Chowk,"Vasant Kunj,Delhi",3.9
+245159,Mumbai Maja Maja,"Porur,Chennai",--
+245409,WoW Cane,Pondicherry,--
+245456,The Side Dish Company,"Peelamedu,Coimbatore",4.3
+245459,NEW  INDIA  RESTAURANT,"Fort Colaba,Mumbai",3.6
+245576,MANGAMMA GARI RUCHULU,"Nizampet & Pragathi Nagar,Hyderabad",--
+245789,radisa124,"N A D,Vizag",--
+245907,THALI ( BAGICHA FOOD SERVICES ),"Greater Mohali,Chandigarh",--
+246351,WRAP IT - Eat Yummmm!,"Gajuwaka,Vizag",4.1
+246437,BEIJING WOK,Kannur,4.0
+246535,Manoj Fast Food (Kakadeo),Kanpur,3.8
+246560,Cygnett Park Meghna,Bongaigaon,--
+246588,Juice Shop,"Mahadevpura,Bangalore",3.7
+247717,Paradise Biryani,"South Kolkata,Kolkata",4.0
+247723,Food Castle,Bareilly,--
+247726,RICHY'S,"Nagavara & Hennur,Bangalore",--
+247900,Crossroads- EM Bypass,"Ruby Area,Kolkata",--
+248253,GAVRAN TADKA,"Mulund,Mumbai",--
+248961,Wow! Momo,"PCMC,Pune",4.0
+249166,PARATHA INN,"Lajpat Nagar,Delhi",--
+249186,FEN BREEZE RESTAURANT,"Medavakkam,Chennai",3.4
+249225,Chennai Express,Halol,--
+249244,THE HIDE OUT CAFE,Dharamshala,--
+249311,Breakfast Express,"Marathahalli,Bangalore",4.4
+249448,House of Hyderabad,"Baner,Pune",4.0
+249456,Raj Bhog Thali,Neemuch,--
+249988,Qfc,"Dumdum,Kolkata",--
+250177,Laziz Restaurant,Arrah,2.3
+250383,Hotel Southern Star,Hassan,--
+250663,JAM JAM HOTEL,Guna,--
+250763,AL-BEK,"Mahadevpura,Bangalore",3.8
+251476,KFC,"Mylapore,Chennai",4.0
+251689,Dindigul Thalappakatti,"Padur,Chennai",3.9
+251932,Lahorian da Dhaba and Fast Food,Bathinda,--
+252164,Pizza city,"Ashiyana,Lucknow",--
+252256,AMBUR HOT DUM BIRIYANI,"Kadubeesanahalli,Bangalore",--
+252435,The Royal Biriyani Factory,Thiruvananthapuram,--
+252490,Shefali's Kitchen,"Arekere,Bangalore",4.1
+252729,VIJAYAWADA VARI BHAVANI MESS,Chittoor,2.8
+252935,Bangali	Kitchen,"Santoshpur,Kolkata",3.5
+252981,Chaiholic,Rohtak,3.6
+253210,Behrouz Biryani,"Fort Colaba,Mumbai",4.3
+253728,McDonald's,Faridabad,4.0
+253781,McDonald's,Panipat,3.8
+254764,KARACHI BAKERY VANASTHALIPURAM,"Vanasthalipuram,Hyderabad",4.1
+254809,EAZIE FOOD,Puri,4.0
+255319,CAFE BUBBLES,"Frazer Town,Bangalore",--
+255435,Pizza Hut,Silchar,3.9
+255526,Belgian Waffle Factory,"Kukatpally,Hyderabad",4.1
+256179,ASHKINGS SODA & DOSA HOUSE,"Hadapsar,Pune",--
+256746,The Daily Bowl,"Indiranagar,Bangalore",4.0
+256906,BAKERS CHEST,"Porur,Chennai",4.6
+256957,Shanmukha Restaurant,"Jayanagar,Bangalore",4.2
+257486,Chaimosa,Imphal,4.0
+257792,VIRUDHUNAGAR SAMAYAL,Virudhunagar,3.7
+258131,Chicken Delight,Vidisha,3.4
+258223,Honey House,Asansol,--
+258253,TastyLeaf Millets Food,Tirupati,3.5
+258356,Frankie Zone,"Athwa,Surat",--
+258868,Lakshmi Mess,"Hopes,Coimbatore",--
+258958,SIMPLY SOUTH(TASTE OF KERLA),Raipur,--
+259192,Baskin Robbins,Sri-ganganagar,--
+259310,The Sugarr & Spice _Bandhgora,Bolpur,3.1
+259376,Hello Home (Veg),"PCMC,Pune",--
+259808,Chopra's Fast Food,Alwar,3.4
+259936,One way restaurant,"Sarafa,Indore",3.5
+260198,Italian Mojo Pizza,"sohna road,Gurgaon",4.2
+260222,Ice cream mansion,"Gachibowli,Hyderabad",--
+260449,Wow Combos,"Naktala,Kolkata",3.9
+260471,Rajpurohit Since 1957,Satara,3.7
+260626,Chicking,Muvattupuzha,3.8
+260777,Cafe Coffee Day,Nellore,3.8
+260931,Oven Story Pizza,"East Chd,Chandigarh",4.2
+260939,Shri pokar restaurant,Jodhpur,3.9
+260989,GUPTA EATING CORNER,"Laxmi Nagar,Delhi",--
+261401,MOPP -  Mad Over Parathas & Pakodas,Bikaner,4.1
+261516,1989 CAFE,"Bibwewadi,Pune",--
+261757,ANNDATA KITCHEN,"Old Gurgaon (Zone 6),Gurgaon",--
+261893,The Beirut Blends,Changanassery,4.0
+262414,Flipped By Cassandra,"Perambur,Chennai",--
+262479,Indulge Ice Cream By Almond House,"Jubilee Hills,Hyderabad",4.6
+262948,Perambur Sri Srinivasa (Bhavan),"Perambur,Chennai",4.4
+263062,HOTEL GURUKRUPA,"Powai,Mumbai",--
+263206,GULF SHAWARMA,"Kukatpally,Hyderabad",3.7
+263361,K's Bistro,"Governorpet,Vijayawada",3.4
+263625,Pure Veg Meals by Lunchbox,"Sangvi,Pune",--
+263627,Pure Veg Meals by Lunchbox,"Baner,Pune",3.9
+263744,Pure Veg Meals by Lunchbox,"Maninagar,Ahmedabad",--
+263828,Pure Veg Meals by Lunchbox,"Basaveshwaranagar,Bangalore",--
+263854,Pure Veg Meals by Lunchbox,"Gomti Nagar,Lucknow",4.0
+263866,Pure Veg Meals by Lunchbox,"Central Kolkata,Kolkata",4.3
+264072,Aasvadana Authentic Sweets,"Banjara Hills,Hyderabad",--
+264230,ABHIRUCHI SWEETS,Bongaigaon,3.9
+264410,Wangs Kitchen,"OMR Perungudi,Chennai",3.8
+264534,DRUNKEN MONKEY,"Alwal,Hyderabad",3.9
+265244,Laziz Pizza,Purnea,3.5
+265782,Bajranji Family Restaurant with Bar,North-goa,2.3
+266057,CHICKEN BIRYANI CORNER,"Raj Nagar,Noida",--
+266497,King Chinese,"Scruz Bandra East,Mumbai",3.5
+266889,Bhagwaan Store,Agra,--
+267278,Pokket Cafe,"Kothrud,Pune",--
+267283,SQUARE SPARROW,North-goa,3.7
+267698,Mr Biriyani,"HSR,Bangalore",4.0
+268808,Hotel Akshaya - High Road,Thrissur,4.3
+270226,Faluza,"Ruby Area,Kolkata",4.1
+271075,RUDRA'S RESTAURANT,Noida-1,--
+272237,EatFit,"HSR,Bangalore",4.2
+272317,The Brooklyn Creamery - Healthy Ice Cream,"Mahindra World City,Chennai",3.5
+272392,Doubletree By Hilton Gurugram Baani Square,"sohna road,Gurgaon",--
+274401,CAKE POINT,Bikaner,--
+274842,Mealful Rolls - Meals in a Roll,"sohna road,Gurgaon",--
+274844,Mealful Rolls - Meals in a Roll,Bikaner,--
+276162,ICE CORNER,"Sanjay Nagar, New BEL Road,Bangalore",3.6
+276892,Food Street,Biharsharif,3.1
+277014,Chakna Unlimited Est 2020,"Sinhgad Road,Pune",--
+277172,Rolls Xpress,Nanded,--
+277266,Hotel Sakthi Bhavan (Since 1983),"Chrompet,Chennai",4.5
+277554,The Mughal Trail,"Malviya Nagar,Delhi",4.1
+277728,RASNA	BUZZ,"South Extension,Delhi",--
+277971,Golpo Bake N Shake,Jalpaiguri,3.8
+278425,Grill Masters,Bahadurgarh,3.7
+279186,Madurai Spl Jigarthanda,"Urapakkam,Chennai",--
+279738,The Empire Juice Shop,"Mysore North,Mysore",4.0
+280061,Mumma's Kitchen,"Raj Nagar,Noida",--
+280758,Dream Catch,Alappuzha,3.0
+281409,Delhi Hotel ( Main Market ),Gondia,--
+282987,Bowls & Biryanis,"Attapur,Hyderabad",3.0
+283095,Mr. Idli Ultimate Food House,Bhopal,3.7
+283330,FIVE STAR CHICKEN,"Perambur,Chennai",--
+283744,Mayfair Bakery,Bhagalpur,3.7
+283813,CHAPTER ONE,Raipur,--
+284041,Hotel Dana Pani,Bettiah,--
+284997,Tiffin Box Express,North-goa,--
+285255,La Seine-The Chocolate Emporium,Sultanpur,--
+286168,Noodle Bar,"Hinjewadi,Pune",--
+286333,Jassi De Parathe,Anand,4.4
+286866,PIZZA HOMEZ,"Laxmi Nagar,Delhi",--
+287320,PaanchPhoron,"Lake Town,Kolkata",--
+287917,Ironhill Cafe,"Manikonda,Hyderabad",4.1
+287924,Kathleen,"Salt Lake,Kolkata",4.4
+288633,Tea Table,"Medavakkam,Chennai",--
+288882,Noodles Affair Fusion Chinese,"Rohini,Delhi",4.2
+289149,KHAATIR,"Malviya Nagar,Delhi",--
+289568,DESI CHAKHNA,"Rajarhat,Kolkata",3.6
+289754,Dilli Ka Swaad,"Rajouri Garden,Delhi",--
+289832,Dessert Studio by Third Wave,"Whitefield,Bangalore",--
+290336,Red Mirchi,"Vasai,Mumbai",4.3
+290669,LUCKY MOMOS,"Malviya Nagar,Delhi",--
+290686,Chaya Maaya,"George Town,Chennai",4.0
+290759,Biryani Blues,"Madhapur,Hyderabad",--
+291356,Arora's Bakery & Confectionery,Rishikesh,3.0
+291358,WRAP & ROLL,"Sector 15_FBD,Gurgaon",--
+291432,Dindigul Thalappakatti,"ECR-Kottivakkam,Chennai",4.0
+291435,Jayka Restaurant,Gorakhpur,3.1
+292012,Magical Black,"Sinhgad Road,Pune",--
+292051,Randhan-A-Bandhan,"Shantinagar,Bangalore",--
+292286,Sony Food Centre,"Hatibagan,Kolkata",--
+292306,Oh Julia Food Truck,"Thrippunithura,Kochi",3.6
+292326,Sood Refreshment & Sweets,Kapurthala,--
+292386,Punjabi Meal Company,Sirsa,--
+292792,Ice Magic,Suryapet,3.8
+292920,THE SANDWICH MAN,"Urapakkam,Chennai",2.8
+293346,Nest - Howard Johnson,"Chinar Park,Kolkata",4.5
+293387,Fuel Headquaters,"Bajaj Nagar,Nagpur",4.0
+293596,Amber's Cake Shop,Gorakhpur,--
+293718,Yo chinese hut (Trunk road gzb),"Raj Nagar,Noida",--
+293732,SLAY Coffee,"Kukatpally,Hyderabad",3.6
+293844,Indian Sandwich Co. -  desi sandwiches reimagined,"Vashi,Mumbai",--
+293932,KooX - Rooftop Asian Grill,"T Nagar,Chennai",3.7
+294026,Kunafa Hub,Kozhikode,4.1
+294278,Cafe Patio-Hotel Binori,"Ghatlodia,Ahmedabad",--
+294336,Biryani Badshah,Faridabad,4.1
+294801,Nirula's,"Chattarpur,Delhi",4.2
+294921,RED CHILLI FAST FOOD,"NIT_FBD,Gurgaon",--
+294965,KK BIRYANI WALA,"Old Gurgaon (Zone 6),Gurgaon",--
+295128,Shree Anandhaas Sweets & Snacks,"Sai Baba Colony,Coimbatore",4.4
+295364,Cake Shop Express Scoopy Spoon,"Basaveshwaranagar,Bangalore",--
+295554,Chai Sutta Baar,Chhindwara,--
+295569,Jayasree Mess,"Begumpet,Hyderabad",3.5
+295598,Natural Ice Cream,"NSP,Delhi",4.4
+295867,Bhukkad breakfast,"Gomti Nagar,Lucknow",--
+296473,IBACO,Central-goa,4.4
+296650,Domino's Pizza,Malda,4.4
+296686,Cafe Krishnankita,"PCMC,Pune",--
+296939,Sai Brindhavan,"Ramanathapuram,Coimbatore",4.6
+297260,PAVITHRA RESTAURANT,Pondicherry,4.1
+297875,Cafe Karma,"Paltan Bazaar,Guwahati",--
+298283,Biryani-e-Khaas,"Dilshad Gardens,Delhi",--
+298409,Hot Box,Halol,2.8
+298441,Chutney India,"sohna road,Gurgaon",3.9
+298550,THE	TWENTY	HANDMADE	CHOCOLATES,"Whitefield,Bangalore",--
+298667,Bake My Cake,Gorakhpur,--
+298875,The Big Bun,Agra,3.6
+299392,HOTEL ROSHAN,"Matunga Wadala,Mumbai",--
+299523,Brijvan,"Jasola,Delhi",3.8
+300016,Gelatica Gelato - Ice Cream & Sorbet The finest,"Kukatpally,Hyderabad",4.2
+300024,FLORALNPASTRIESH,"Annanagar,Chennai",--
+300172,My Bowl,"Kanakapura Road,Bangalore",4.2
+300864,Chai Mantra ( SPL Combos ),Jagraon,--
+300961,Kwality Walls Frozen Dessert and Ice Cream Shop,"Nigdi,Pune",4.6
+301859,AISHWARYA  BIRYANI  HOUSE,"Nigdi,Pune",3.8
+302115,Aubree,"Nagavara & Hennur,Bangalore",4.2
+302229,MOHAN RASOI,"Indirapuram,Delhi",--
+302281,Wraps Kitchen,Kumbakonam,--
+302341,Chinese express point,Sultanpur,--
+304006,Kudla Fish Land,"Rajarajeshwari Nagar,Bangalore",4.3
+304081,Papadum,"Bopal,Ahmedabad",3.8
+304128,ROYAL THALI EXPRESS,Bikaner,--
+304251,Cafe Coffee Day,Bhilai,4.0
+304284,Cafe Coffee Day,"Yeshwanthpur,Bangalore",4.1
+304322,DAKSHIN EXPRESS,"Hadapsar,Pune",3.5
+305151,MASHOOR PUNJABI DHABA,"Sector 15_FBD,Gurgaon",--
+305573,,Raipur,
+305811,Barbeque Nation,"Mulund,Mumbai",3.5
+306114,Burger Star,"South Mohali,Chandigarh",4.2
+306253,Subway,Kapurthala,4.3
+306561,The Food Garage,Mathura,3.5
+306634,Pakka Local,"Gajuwaka,Vizag",--
+306792,VITO'S PIZZERIA,"Hazratganj,Lucknow",3.7
+307128,Baskin Robbins,Kollam,3.9
+307781,Barbeque Nation,Tirupati,3.9
+308044,The Pizza Story,"Central Kolkata,Kolkata",--
+308422,MU,"Ganeshguri,Guwahati",4.1
+308435,Anand Sweets and Savouries,"Kadubeesanahalli,Bangalore",4.5
+309058,CHAWLAS BAKERY,"Indirapuram,Delhi",--
+309192,Punjab De Parathe,"Vastrapur,Ahmedabad",4.0
+309229,The Bengal Club,"Powai,Mumbai",3.4
+309428,Wafflez -The Belgian Chocolate,Bhilai,4.2
+309566,Taste Buds,Noida-1,--
+309934,HAPSHIZ,"Bandra West,Mumbai",--
+310010,LUCKY RESTAURANT,"Sector 15_FBD,Gurgaon",--
+310141,PATIZ  POINT....,"Chukkuwala,Dehradun",--
+310510,Hungrill,Kozhikode,3.4
+310701,Cheers,"Bopal,Ahmedabad",--
+310977,HOT-POT,"GTB Nagar,Delhi",3.4
+311023,Masala Kitchen,"Gomti Nagar,Lucknow",--
+311197,Indian Food Factory,"JP Nagar,Bangalore",--
+311203,Curry On Tikka,"Yelahanka,Bangalore",4.1
+311652,FB CAKES,"Egmore,Chennai",4.4
+311723,Kareem's,Raipur,4.1
+311845,CAKE 'O' CLOCK,Gondia,--
+312202,Crusty Pizza,North-goa,--
+312358,Shanghai Chillies,"Mayur Vihar,Delhi",--
+312434,PIZZA KING,"Bhawar Kuan,Indore",2.6
+312796,TCF - Twinchester Foods,"Kilpauk,Chennai",--
+313244,Parfait Cakes N Bakes,"Mogappair,Chennai",3.1
+313253,The Dabba by Hotel Rajmahal,"Paltan Bazaar,Guwahati",3.6
+313753,Aubree,"Mahadevpura,Bangalore",4.3
+313793,Grill N Cafe,"Chinar Park,Kolkata",--
+313818,Bombay Meri Jaan,Bikaner,3.8
+314300,Tea Lounge,Nadiad,--
+314421,Pizza Buzzer Baghpat Road,Meerut,3.9
+314509,CAFE ETC(EAT TALK CHERISH),"Mulund,Mumbai",--
+314823,Blue pepper by vapour B.E.,"sohna road,Gurgaon",--
+314836,MODERN JUICE,"Annanagar,Chennai",--
+314884,Saz- American Brasserie,"Khan Market,Delhi",--
+314893,STREET DARBAR,"Begumpet,Hyderabad",4.0
+314910,Bites Cafe,"Porur,Chennai",--
+315467,New Jalandhar Restaurant,"Rohini,Delhi",--
+315863,HOME TASTE FOOD,"Rajouri Garden,Delhi",--
+316361,Soy de Asian,"Wagholi,Pune",--
+316401,TANDOOR KITCHEN,"BTM,Bangalore",--
+316564,Barbeque Nation,"Kadugodi,Bangalore",3.8
+316609,CRAZY CRAVINGS,Faridabad,--
+316832,THARAVADU MALABAR BIRYANI,"Mahadevpura,Bangalore",3.0
+316855,THARAVADU MALABAR BIRYANI,"Banashankari,Bangalore",3.5
+317182,SHANE AVADH HOTEL,Faizabad,3.6
+317651,Krispy Kulcha Land,"Baner,Pune",--
+317660,Ruchi Biriyani Corner,Kumarakom,--
+317835,Food Choice,"Kadugodi,Bangalore",--
+318181,The Wok Box,"Vasai,Mumbai",--
+318241,Klassic momo,Thiruvananthapuram,4.2
+318319,FULKA GHAR KA KHANA,"Raj Nagar,Noida",--
+318490,Kebabi,"Kondhwa,Pune",4.0
+318515,Dumont Creamery,"Miyapur,Hyderabad",4.4
+318916,ANNAPURNA RASOI,Noida-1,--
+319041,KILL THE HUNGER,"Santoshpur,Kolkata",--
+319188,Eastern Delights,"Marathahalli,Bangalore",--
+319441,Maharaja berger king,"Jadavpur,Kolkata",--
+319530,Malnad Donne Biriyani MDB,"BTM,Bangalore",3.9
+319675,Bangali Dhaba Restaurant,Purulia,3.4
+319688,The SnackStop(Eswaris Homemade snacks),"Indiranagar,Bangalore",4.3
+320236,C/O Biriyanis,"Marathahalli,Bangalore",--
+320299,Egg Recipes,Morbi,--
+320507,A2B Veg,Nellore,3.9
+320678,TIPSY CAFE,"Central Bangalore,Bangalore",3.3
+320700,Petuk Bangali,"Burrabazar,Kolkata",4.3
+320710,BURGER ZONE,"Sanjay Nagar, New BEL Road,Bangalore",4.3
+320720,SPICY BELLPEPPER,"Ruby Area,Kolkata",--
+320894,Mr. Delicious,Hardoi,3.7
+320970,Kota Kachori And Falahaar,"Electronic City,Bangalore",3.9
+320972,KFC,"Kirti Nagar,Delhi",3.9
+320994,Venkateshwara Cafe,"Chrompet,Chennai",--
+321014,Tea Junction,"Alipore,Kolkata",4.3
+321077,Five star chicken,"Rajarajeshwari Nagar,Bangalore",4.1
+321134,Itminaan Biryani - Dum Pukht,"Pimple Saudagar,Pune",3.5
+321208,The Hungers Point,"Lajpat Nagar,Delhi",--
+322192,Park Plaza Delhi,"Dilshad Gardens,Delhi",--
+322270,Andhra Gunpowder,"Whitefield,Bangalore",3.8
+322467,Super Donuts- An American eatery and bakery,"Lajpat Nagar,Delhi",4.6
+322480,LUCKNOWI CHAI,"Aliganj,Lucknow",3.8
+322717,Koshe Kosha - Nagerbazar,"Lake Town,Kolkata",4.2
+322839,Haldiram's,"Civil Lines,Ludhiana",4.2
+323208,China Street,"Kondhwa,Pune",--
+323331,FRIENDZ BISTRO CAFE,"Old Gurgaon (Zone 6),Gurgaon",3.9
+323501,Kishan Momos,"Rohini,Delhi",--
+323582,KHANA DUMDAAR,"HSR,Bangalore",--
+323673,Cakes and Desserts By WarmOven,"Wakad,Pune",4.1
+324204,LunchBox - Meals and Thalis,"Kankurgachi,Kolkata",4.2
+324206,The Good Bowl,"Burrabazar,Kolkata",4.4
+324535,Shiva Chinese Wok,"Old Palasia,Indore",4.3
+325589,Nadan Pothichoru,"Electronic City,Bangalore",3.9
+325633,Nadan Pothichoru,"Sanjay Nagar, New BEL Road,Bangalore",4.0
+325773,Chicking,Mangaluru,3.8
+325784,ZAIKA RESTAURANT,"Panchkula,Chandigarh",--
+325922,Drinksmith,"Bandra West,Mumbai",--
+326021,SHRI SHYAM FOODS,"Indira Nagar,Lucknow",4.0
+326090,NANDRI SOUTH INDIAN RESTAURANT,"Dharampeth,Nagpur",3.7
+326598,KAKATIYA BIRYANI'S,Guntur,3.4
+326667,6 Ballygunje Place,"Garia,Kolkata",4.4
+326680,6 Ballygunje Place,"Lake Town,Kolkata",4.4
+326961,Raju  palwal  wala,"Old Gurgaon (Zone 6),Gurgaon",4.3
+327024,Munna Bhai IIHM,"Rohini,Delhi",--
+327094,Hunger Heist,Meerut,3.7
+327531,ZWARMA,"George Town,Chennai",3.6
+327708,DESI BIRYANI,"Jayanagar,Bangalore",3.5
+327882,Mitra brothers Fast Food Corner,"Dumdum,Kolkata",--
+327909,Todilicious (By Gopalji),"South Chd,Chandigarh",4.2
+327973,Cafe Pizza Bites,"Viman Nagar,Pune",--
+328523,Pista House Restaurant and Bakery,"Lingampally & Nalagandla,Hyderabad",3.7
+328579,Tasty Corner,Allahabad,--
+328610,burger delight,"Rajarhat,Kolkata",--
+328821,KFC,Palakkad,4.1
+328826,"Chaccha Jaan-Biryani, Kebabs & Curries","Kestopur,Kolkata",3.7
+329282,DESSERT BUDDY,"Zirakpur,Chandigarh",--
+329351,Egg Factory,Morbi,--
+329724,Rambo dhabha,Ropar,--
+329755,ayaan paradise,"Sanjay Nagar, New BEL Road,Bangalore",2.2
+329848,A1 Chips,"Indiranagar,Bangalore",4.4
+329882,HOTEL PANDIAN & SWEETS,Trichy,--
+330027,Sweet Truth - Cake and Desserts,"Lake Town,Kolkata",4.3
+330130,Love Poori Wala,"Rohini,Delhi",4.0
+330155,Haka,"Kammanahalli/Kalyan Nagar,Bangalore",4.1
+330439,Seven Days Cafe,"Kukatpally,Hyderabad",--
+330456,Sounds Cheesy,"Tolichowki,Hyderabad",4.0
+330681,Biryani Palace,Wardha,3.1
+330895,Handi Biryani,Jodhpur,3.1
+331126,Rasoi Jalpan,"Lake Town,Kolkata",--
+331139,The Penny Pancakes,"Gandhinagar,Ahmedabad",--
+331589,FRESH TO HOME,"Poonamallee,Chennai",--
+331908,SNACK BISTRO,"Lajpat Nagar,Delhi",--
+331911,Chicken Shawarma Hub,"Gachibowli,Hyderabad",--
+331987,Sienna Store and Cafe,"South Kolkata,Kolkata",4.4
+332211,Royal chakhna,"Punjabi Bagh,Delhi",--
+332454,MAD FOR BIRYANI,"Indirapuram,Delhi",--
+332457,Chung Wah Express,"Central Bangalore,Bangalore",--
+332559,SAI FOOD CORNER,"Greater Kailash 2,Delhi",--
+332653,DADAMIYA SNACKS CENTER,"Kondhwa,Pune",--
+332759,Barista,"South Mohali,Chandigarh",3.2
+332984,DAD'S SECRET KITCHEN,"Greenfields_FBD,Gurgaon",--
+333331,A+A Foods,"Indirapuram,Delhi",3.9
+333475,Bhojanam,"Vashi,Mumbai",3.9
+333490,YO MARCHE,"Vasant Kunj,Delhi",--
+333597,CRAVING STREET,"Indirapuram,Delhi",--
+333743,Arkos kitchen,"Garia,Kolkata",--
+333794,Pizzastan,Jhansi,--
+334279,SILLICHILLI,"Gomti Nagar,Lucknow",--
+334715,Gilli Chai,"Velachery,Chennai",4.2
+334875,Pearl Tree Hotel & Resorts Pvt Ltd,Purulia,--
+334881,Kshir Sagar,"Vashi,Mumbai",4.3
+334932,Gina's Cakes,"Vashi,Mumbai",--
+334982,POTLI,"sohna road,Gurgaon",3.7
+335100,THE PIZZA RIDER,"Panchkula,Chandigarh",--
+335117,Sharma Bhojnalay (Chacha Ki Chapatiya),Hoshangabad,3.5
+335213,Saukhya Multicuisine Restaurant,"Dwarka Nagar,Vizag",--
+335387,BALLU BAWARCHI,"Chattarpur,Delhi",--
+335388,RAJA BHOJ & CO.,"Chattarpur,Delhi",--
+335450,SWITCH DELI & KITCHEN,"Kalyani Nagar,Pune",3.5
+335573,SLV Chat Bhandar,Eluru,4.0
+335681,Pankaj juice Center,"Matunga Wadala,Mumbai",--
+335808,SADHER BHURIVOJ,"Howrah,Kolkata",3.4
+335856,Frozen Smoothies,"Annanagar,Chennai",4.2
+336165,Master of combos,"Malviya Nagar,Delhi",--
+336520,UNIQUE FAMILY BAR AND RESTAURANT,Central-goa,--
+336579,Cafe Coffee Day,Firozpur,--
+336613,CHICKEN HUNTERZ,"South Mohali,Chandigarh",--
+336636,FREZEN,"Tolichowki,Hyderabad",--
+336828,Onesta,"Rajarajeshwari Nagar,Bangalore",4.0
+337298,Pange's Panipuri,"Kukatpally,Hyderabad",--
+337356,NIC Natural Ice Creams,"Matunga Wadala,Mumbai",4.6
+337628,House of Swad,"Whitefield,Bangalore",--
+337895,Poona Sweets Centre,"Viman Nagar,Pune",3.8
+338011,APNI RASOI,Firozpur,--
+338197,The Food Hub,Ranchi,3.5
+338254,CHILL BEAR,"Madhapur,Hyderabad",--
+338369,Happiness Kitchen,"Central Kolkata,Kolkata",--
+338555,Merwans Cake Stop,"Fort Colaba,Mumbai",4.3
+338714,ALI CHICKEN CORNER,"South Extension,Delhi",--
+339078,Khichdies,"Himayath Nagar,Hyderabad",--
+339143,FLAVOURS OF ANDHRA,"Hinjewadi,Pune",3.5
+339301,AADAMS BIRIYANI,"Urapakkam,Chennai",--
+339318,Marv's Pizza,"Indirapuram,Delhi",3.8
+339438,Cake Corner,"Hazratganj,Lucknow",--
+340019,Hotel Silver Oak,"Wagholi,Pune",4.0
+340195,Trattoria By Toscano,"Mahadevpura,Bangalore",4.2
+340198,Chai Zaika & Fast Food,Singrauli,3.6
+340481,DELIZIOSO,"Madhapur,Hyderabad",--
+340558,Big Wong,"Kirti Nagar,Delhi",4.3
+340752,THE BIRYANI INC,"Mayur Vihar,Delhi",2.8
+340916,Thalaivars Biryani,Bikaner,4.2
+341278,LAKSHMI FOODS,"Tambaram,Chennai",--
+341508,Hotel Bhimas Paradise,Tirupati,3.9
+341555,Roti Curry & Co,"Sanjay Nagar, New BEL Road,Bangalore",4.4
+341606,THE WELCOME DRINKS,"Greater Kailash 2,Delhi",3.4
+342012,Perfect Moments,Rourkela,3.7
+342316,THE LONDON SHAKES,Thoothukudi,4.3
+342332,Taste Of Thali,North-goa,4.4
+342596,Sukh-Dhara's Kitchen,"Vasant Kunj,Delhi",--
+342797,The Liberty Bakery,Valsad,--
+342881,HUKUM,Sirsa,5.0
+343049,Yo Frankie (Pure Veg),"Navrangpura,Ahmedabad",4.0
+343220,Royal Sandwich,"Purasawalkam,Chennai",--
+343338,Curry House,North-goa,4.5
+343410,NOURISHEF - The Taste of Health,"South Kolkata,Kolkata",4.1
+343875,MIRCHI KEBABS,"Greater Kailash 2,Delhi",--
+344088,tandoori daawat,Bikaner,3.6
+344165,Tirunelveli  Parotta Kadai,"Velachery,Chennai",3.8
+344221,NEW ROTI MASALA,"Raj Nagar,Noida",3.0
+344419,MUTTON MAHAL SHAHI KABAB,"Punjabi Bagh,Delhi",--
+344923,Baskin Robbins,"Kondapur,Hyderabad",4.2
+345034,Cig Chinese In Gandhinagar,"Gandhinagar,Ahmedabad",--
+345424,Momo Nation Cafe,Allahabad,3.7
+345499,Cake On Call,"Madhapur,Hyderabad",--
+345533,Shawarma Smack,"Kompally,Hyderabad",3.6
+345557,B.k Pizza Makers,Rudrapur,--
+345594,Junoon restaurant,"Viman Nagar,Pune",--
+345619,Homely Biryani Zone,"Santoshnagar & Saidabad,Hyderabad",--
+345762,URMILA SWEETS,"Bally,Kolkata",4.4
+345796,SIDDHARTH DHABA,"Ashok Vihar,Delhi",4.3
+345895,KIMLING XPS,"Kharadi,Pune",4.1
+345903,KRAZEE KULCHA,"Ruby Area,Kolkata",--
+345916,KUMARI AKKA KADAI,"OMR Perungudi,Chennai",--
+346195,ABDULLAH 16,"Ruby Area,Kolkata",4.2
+346228,TAKE IN 2,"Uttam Nagar,Delhi",--
+346362,Tawarma,Kozhikode,--
+346365,ZENMAI,"Bandra West,Mumbai",--
+346387,V Cafe - Meals By PVR,Noida-1,--
+346402,V Cafe - Meals By PVR,"Lake Town,Kolkata",3.8
+346446,CAFE COLD BREW,"Wakad,Pune",--
+346882,UDUPI TOWER,North-goa,--
+347045,THE BIRYANI EXCHANGE,"Greenfields_FBD,Gurgaon",3.7
+347319,MULTAN BAKERY,"Greater Kailash 2,Delhi",--
+347360,UDUPI CITY,North-goa,4.5
+347391,The Bowl Company,"Vashi,Mumbai",--
+347433,LEEDSS,Salem,--
+347441,THE SANDWICH WORLD (Original),Madurai,4.3
+347948,Shunya The Veg Delight,"Bhayandar,Mumbai",--
+348376,Kwality Walls Frozen Dessert and Ice Cream Shop,"Frazer Town,Bangalore",4.7
+348680,Rasoi Studio,"Raj Nagar,Noida",3.0
+348812,SandoITChi Kojo,"HSR,Bangalore",4.0
+349028,MADRAS CANTEEN,Noida-1,3.2
+349453,Happiness Deli,"Matunga Wadala,Mumbai",--
+349732,FU KING CHINIESE,Faridabad,--
+349967,HOT & SPICY RESTAURANT,"Rohini,Delhi",--
+349997,CHULHA CHOKA,Haridwar,--
+350088,HOTEL SUNSHINE,"Manasarovar,Jaipur",--
+350104,Cake Eggless,"Piplod,Surat",4.4
+350152,Aligarh House by EatFit,"Indiranagar,Bangalore",4.1
+350193,CAPUCINO KATTUR,Trichy,4.4
+350204,CRESCENTA CAKES AND BITES,"Benz Circle and Auto Nagar,Vijayawada",3.3
+350351,ACHAYANS CAFE,"Electronic City,Bangalore",4.1
+350378,Dal Baati & Co.,"Kalyani Nagar,Pune",--
+350661,TASTY TREAT FAST FOOD,"Dilshad Gardens,Delhi",--
+350781,HOTEL KOLHAPUR TADKA,"Baner,Pune",--
+350827,TOPI VAPPA BIRIYANI,"Guindy,Chennai",3.2
+350908,Wok Tok Asia,Adityapur,--
+351061,Angamaly Daba,Kalady,2.8
+351102,Grameen Kulfi,"Vasai,Mumbai",4.5
+351321,The Baker's Touch,"South Extension,Delhi",4.2
+351361,BoxLeaf Biriyani,"Perambur,Chennai",--
+351396,McDonald's,"Kamothe,Mumbai",4.3
+351891,CHAI CIGGIE CAFE,"Howrah,Kolkata",--
+351938,THE WHITE KITCHEN,"Gomti Nagar,Lucknow",--
+352219,Punjabi Chacha Dhaba,"South Campus,Delhi",2.2
+352626,Narang Confectioners,"Lajpat Nagar,Delhi",--
+352721,Chef's Hat,"Powai,Mumbai",--
+353062,ROYAL SANDWICH,"Royapettah,Chennai",4.3
+353279,THE SHAGGYZ KITCHEN,"Gomti Nagar,Lucknow",3.6
+353419,The Maggy Bowl,"Vadapalani,Chennai",--
+353487,Jataayu,"Behala,Kolkata",3.9
+353689,VEERJI MALAI CHAAP WALE,"NSP,Delhi",3.1
+353764,Adarsh Fast Food,"Gomti Nagar,Lucknow",--
+353801,Bao Wow By Enoki,"South Campus,Delhi",--
+353804,MFC Restaurant,Kashipur,4.1
+353887,Riyasat E Tandoor,"Mayur Vihar,Delhi",--
+354045,Deshaj Firangi,Siliguri,3.4
+354361,Swadisht Hyderabadi biriyani,Tumakuru,3.7
+354388,KABULIWALA,"Lake Town,Kolkata",3.9
+354509,Shalinis Salads,"Aundh,Pune",--
+354874,22 STREET KITCHEN,Gwalior,--
+355024,ZAHRA ADC AL FAHAM AND GRILL,Kolar,3.5
+355170,Great Indian Khichdi by EatFit,"Matunga Wadala,Mumbai",3.9
+355171,Home Plate by EatFit,"Matunga Wadala,Mumbai",3.4
+355181,Badmaash,"Central Bangalore,Bangalore",--
+355188,Samosa Party,"Electronic City,Bangalore",4.1
+355227,AMBUR DUM BIRYANI,Chikkaballapur,3.5
+355349,Grameen Kulfi,"Greater Kailash 2,Delhi",4.4
+355663,SWAAD ANUSAAR,"Dumdum,Kolkata",3.4
+355697,Subbaiyya Fast Food,"Coi_Ganapathy,Coimbatore",--
+355712,Inmum Konjam,"Velachery,Chennai",--
+355724,Nawabi Dum Biryani,"Nagavara & Hennur,Bangalore",--
+356091,Get Diety,"Guindy,Chennai",--
+356305,Cafe little Italy,"sohna road,Gurgaon",--
+356624,S R Food Corner,"Gomti Nagar,Lucknow",--
+357012,Sahadeva Reddy's Chaat Chowk,"Kothapet & Dilsukhnagar,Hyderabad",4.1
+357491,The Lord Of Dumplings,"Raj Nagar,Noida",3.0
+357515,UNTIME BRIYANI,"Tambaram,Chennai",--
+357523,Pathirakozhi...Inn,Kottayam,3.8
+357549,"Dale's Eden Cake Shop (Pali Hill, Bandra)","Bandra West,Mumbai",4.4
+357727,STEAM PICKS MOMOS,"Kondapur,Hyderabad",4.4
+357800,Wild Street Fast Food Point,"Hazratganj,Lucknow",--
+358308,DIET DIAL,"Old Palasia,Indore",--
+358350,Chennai To Madrasapattinam Cafe,"ECR-Kottivakkam,Chennai",4.6
+358372,Chef's Roll,Asansol,3.8
+358385,Angaara Restaurant & Caterers,Mughalsarai,--
+358412,Teth Bihari,Varanasi,--
+358436,Cloud Culture,"Chinar Park,Kolkata",4.1
+358654,Jagdish Farsan And Sweets,"Akota,Vadodara",3.9
+358665,Mahak Vada Pav,"Indirapuram,Delhi",4.2
+358899,Kurseong Korner,"Salt Lake,Kolkata",4.0
+359094,Charcoal Chicken,"Sangvi,Pune",--
+359424,Shivam Bhojnalay,"Civil Lines,Ludhiana",--
+359519,Mozzarella,Cuttack,3.8
+359521,Juice Junction,"Central Bangalore,Bangalore",4.3
+359529,Dads kitchen Moms masala,"Nizampet & Pragathi Nagar,Hyderabad",--
+359541,The Shawarma Company,Bhimavaram,3.4
+359916,Food Cycle,"Sector 15_FBD,Gurgaon",--
+360038,Dindigul Thalappakatti,Erode,3.8
+360186,BUTTERFLY BAKERS,Kottarakkara,--
+360255,Cakelers,Alappuzha,4.6
+360545,Hotel Afghan Shamal,"Kondhwa,Pune",--
+360613,Shawarma King,"Dwarka Nagar,Vizag",--
+360745,The Urban Dhaba,"Ashok Vihar,Delhi",3.1
+360838,The Vetki's,"Jadavpur,Kolkata",3.1
+360846,Little Food Daily,"Indira Nagar,Lucknow",3.8
+361614,Prabhu Corner And Parcel Kitchen,"Mulund,Mumbai",--
+361758,RICHIES RESTAURANT,North-goa,3.7
+361804,Ciro's Pizzeria,"Annanagar,Chennai",3.9
+362017,U and Me Food Cafe,"Akota,Vadodara",4.2
+362110,Swaad Punjab Ka,"George Town,Chennai",--
+362562,MEAL BOWL (DOON METRO HOTEL and restaurant),Baddi,--
+362713,Babar Ashirbad biryani,Asansol,--
+363007,Foodies Heaven,Habra,2.3
+363405,Nandavanam Veg Restaurant,"OMR Perungudi,Chennai",4.3
+363470,Shanghai Chillies,"GTB Nagar,Delhi",--
+363474,Dou Chi,"GTB Nagar,Delhi",--
+363671,Big Wong,"Indiranagar,Bangalore",4.3
+363706,Shades Of Shake,"Navrangpura,Ahmedabad",--
+363725,Domino's Pizza,Panipat,4.1
+363820,Dosawala,"Akota,Vadodara",3.4
+363898,Hyderabadi Lazzat 2,"Vishrantwadi,Pune",--
+364024,Khatri Tea Stall,"Hazratganj,Lucknow",--
+364128,Mache Bhate Bangali,Bolpur,4.1
+364346,DJ 11,"Ganeshguri,Guwahati",--
+364781,BURGER PLANET & RESTAURANT,"Aliganj,Lucknow",3.4
+365139,GUPTA JI KE CHOLE KULCHE,"NSP,Delhi",--
+365191,Chahat Fast Food,"Indira Nagar,Lucknow",--
+365272,Curry Company,North-goa,4.6
+365375,Sri Balaji Chat Bandar,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+365474,THE SHAKE FACTORYS,"Madhapur,Hyderabad",2.5
+365588,PIZZA GRAND,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+366037,ROYAL BENNE DOSE,"Whitefield,Bangalore",--
+366159,LUCKNOWI KABABS & BIRYANI,Noida-1,3.7
+366196,Repid Momos,"Ashiyana,Lucknow",--
+366611,CAKE FEST,Thiruvallur,4.1
+366687,Let's Noodles,"Indirapuram,Delhi",3.8
+366917,TAJ  BIRYANI CENTER AN TANDOORI CORNER,"Nandanvan,Nagpur",--
+367253,New Mangalam Sweets And Confectionery,Bareilly,3.1
+367268,Bite Junction,"Rajarhat,Kolkata",--
+367283,Bismillah Hotel (Halal),Imphal,3.0
+367842,Picnic Bakery,Guna,3.4
+367949,JUGNU GRILL FLAME,Ambala,--
+367966,London Waffle Co,"Governorpet,Vijayawada",3.5
+367983,Mumbai Kulfi Proddatur,Proddatur,--
+368098,HUNGER BREAK,"Kothrud,Pune",--
+368930,SPASTA MULTICUISINE FAMILY RESTAURANT,"Kothapet & Dilsukhnagar,Hyderabad",3.1
+369009,Adurs Restaurant,Bhimavaram,2.7
+369011,Pa Grelhado Frango,"Benz Circle and Auto Nagar,Vijayawada",--
+369237,AL Jamrah,"Tolichowki,Hyderabad",3.9
+369304,New Delicious Pizza,Bareilly,--
+369358,Gourmet Ice Cream Cakes by Baskin Robbins,"ECR-Kottivakkam,Chennai",4.8
+369484,PIZZA HAVE INN,Vidisha,4.0
+369495,Chinese Legacy (By Foodooze),Tinsukia,3.4
+369684,FAMOUS FRIED CHICKEN,"Vanasthalipuram,Hyderabad",--
+369726,Asiyayi Indian Premium - AIP,"Aliganj,Lucknow",3.4
+369746,Mad Over Donuts,"Bhosari,Pune",4.0
+369944,Dazy sweets corner,Patna,3.0
+370178,Too Much Punjabi,"Panchkula,Chandigarh",4.2
+370231,Royal Sandwich Neelankarai,"ECR-Kottivakkam,Chennai",3.8
+370617,Lockdown Kitchen,"Rohini,Delhi",--
+370750,DISHOUT Express,Noida-1,3.5
+371149,Break O fast,"Kharadi,Pune",--
+371170,KLG TIFFEN CENTER,Salem,3.5
+371333,The Signature Kitchen,"Koramangala,Bangalore",--
+371838,Mad Over Donuts,"Vadapalani,Chennai",3.9
+371954,vishwa Food and Coffee House,"Hadapsar,Pune",--
+371985,Patisserie The Cake Shop,"Gomti Nagar,Lucknow",--
+372002,Bella Vita Pizzeria Restaurant,Bhopal,3.1
+372104,CRUSH CAFE AND SNACKS,"Vishrantwadi,Pune",--
+372132,Chandra Bhavan,"Madipakkam,Chennai",3.8
+372274,MoonMoon - Juicy Crustwiches,"Dwarka,Delhi",4.1
+372444,New Girish Coldrinks,"Paldi & Ambawadi,Ahmedabad",3.7
+372620,V9 Kakatiya Multi-Cuisine Restaurant,"Nanakramguda,Hyderabad",3.9
+372890,The Urban Dhaba,"Mayur Vihar,Delhi",3.9
+372986,Cafe Coffee Day,"OMR Navalur,Chennai",4.0
+372997,DEVI  BIRYANI AND CHICKEN PAKODI CENTRE,"Benz Circle and Auto Nagar,Vijayawada",2.7
+373236,Unlimited Beef Biriyani,"Vadapalani,Chennai",--
+373323,Sharmachai.com,"Gomti Nagar,Lucknow",3.2
+373575,HOT SPOT Fast Food,"ECR-Kottivakkam,Chennai",--
+373608,HOTEL KARAVALI,"Whitefield,Bangalore",3.8
+373616,Kaati Zone Rolls & Wraps,"Rajarajeshwari Nagar,Bangalore",3.9
+373627,EAT 'N' SLEEP,"Dilshad Gardens,Delhi",4.2
+373636,Slurpy Shakes,"Rajarajeshwari Nagar,Bangalore",4.0
+373651,SPICY CHILLY,"Gajuwaka,Vizag",3.8
+373812,Welcome Bakery,Varanasi,--
+373844,Makhni Brothers,"Gomti Nagar,Lucknow",3.4
+374200,3 Mangos,"Kammanahalli/Kalyan Nagar,Bangalore",3.7
+374283,Spicy Hot Pizza,"Greater Mohali,Chandigarh",--
+374399,Tandoori Brothers,"Sector 15_FBD,Gurgaon",--
+374808,Punjabi Dhaba,"Vadiwadi,Vadodara",4.0
+374820,The Dining Room - Grand Hyatt,Central-goa,3.9
+374938,PUNJABI KITCHEN,North-goa,3.2
+375038,Paratha Envy,"Geddalahalli,Bangalore",4.3
+375294,Lovely Combos,"Urapakkam,Chennai",4.0
+375351,DUNES CAFE,"Garia,Kolkata",--
+375375,THREE MONKEYS FOOD CORNER,Rajapalayam,--
+375379,Coco jaunt 1728,"Tambaram,Chennai",--
+375381,Oven Magic,Vellore,4.0
+375382,Artinci - Indulge Guilt Free!,"Indiranagar,Bangalore",4.5
+375454,PATIL'S FODANI,"Vasai,Mumbai",4.1
+375507,Raj Restaurant,"Garia,Kolkata",4.3
+375942,Kodi Kura Chitti Gaare,"Nanakramguda,Hyderabad",4.0
+376358,DOMINICS PIZZA,"South Chd,Chandigarh",--
+376383,NUTRIPOT,Bikaner,3.6
+376403,BROWN SUGAR,"Indirapuram,Delhi",--
+376531,Tandoori Pride,"sohna road,Gurgaon",--
+376625,Biryani Pot - Budget restaurant,Pondicherry,3.7
+376627,ANS PRIDE FLAVOURS RESTAURANT,Pudukkottai,3.6
+376645,firewood briyani,"Arumbakkam,Chennai",--
+376697,Big Bowl Company,"Whitefield,Bangalore",3.3
+376716,Chinese Wok (Wok Express),"Sanjay Nagar, New BEL Road,Bangalore",3.9
+376729,AMAN SHUDH VAISHNO BHOJNALAYA,Kurukshetra,--
+376931,The Urban Dhaba,"Greater Kailash 2,Delhi",3.5
+376938,Hotel Prashant Donne Biryani,"Rajarajeshwari Nagar,Bangalore",3.7
+377230,Amma's Pastries,"Rajarajeshwari Nagar,Bangalore",4.0
+377795,Pizza Hut,"Jubilee Hills,Hyderabad",3.8
+377856,JAI SOUTH INDIAN DOSA CORNER,"Kirti Nagar,Delhi",3.8
+377988,Shawarma Corner,"Tambaram,Chennai",--
+378034,Snackos,Karur,4.0
+378058,MASOLI FAMILY RESTAURANTS,"Magarpatta,Pune",4.3
+378173,A P G D A DOCTORS LOUNGE,Tirupati,3.9
+378196,SRINIVASA ANDHRA CUISINE,"OMR Navalur,Chennai",--
+378558,Dugout Cafe,"Lingampally & Nalagandla,Hyderabad",--
+378566,David Chinese and caterers,"Virar,Mumbai",3.7
+378907,HOTEL SARVAM SRI KRISHNARPANAM,"Porur,Chennai",--
+378974,ALANDUR TASTEE BIRIYANI,"Guindy,Chennai",3.9
+379221,NEW DECCAN KITCHEN,"Kondapur,Hyderabad",--
+379261,Wow Burger,Bhubaneswar,3.7
+379614,KING'S COMBO,"Jadavpur,Kolkata",--
+379751,KFC,Irinjalakuda,4.0
+379977,Wow Chow,"Greater Kailash New,Delhi",--
+380026,Food Safari,Tezpur,--
+380200,SHIV CHOWMIN CORNER,"Raj Nagar,Noida",3.3
+380403,Brothers corner,"Kamothe,Mumbai",--
+380475,Pizza Perfect,"Model Town,Ludhiana",--
+380511,The Smoothie King,Bhimavaram,--
+380609,AB's-Absolute Barbecues,"Banjara Hills,Hyderabad",3.4
+380808,DE MITHAIWALA BABU BHAI,Jodhpur,4.5
+380905,Le-bab,"Gomti Nagar,Lucknow",--
+381301,Mohan Lassi Bhandar,Allahabad,4.7
+381550,Rajasthani Tadka Wala,"BTM,Bangalore",3.8
+381856,ITC Fabelle Chocolates,"Koramangala,Bangalore",4.8
+381914,Lavarjuna Bistro (Mumbai's Favourite),Mathura,--
+382154,KOYLA,"Gomti Nagar,Lucknow",--
+382302,Tasteilla Snacks,"Ghatlodia,Ahmedabad",3.4
+382408,HAPPY BOWL,"Ganeshguri,Guwahati",3.8
+382588,Shanghai Social,"Whitefield,Bangalore",3.9
+382754,Snack House,"Electronic City,Bangalore",4.1
+382823,Akhil Chat,Bhubaneswar,4.3
+382871,CFC ( CRISPY FRIED CHICKEN),Bhilai,--
+382954,TRIO LA PATISSERIE,"Banjara Hills,Hyderabad",--
+383058,Keventers - Milkshakes and Desserts,Noida-1,4.2
+383202,Jaystambh kulfi centre,Amravati,3.8
+383214,Aahar resturent,Buxar,2.5
+383219,Food Costa,Berhampur,--
+383308,Wow Chow,"Salt Lake,Kolkata",--
+383313,Guna Fast food,Thiruvallur,--
+383543,Sandwich & Burger Hut,"Vasant Kunj,Delhi",--
+383865,Meena Chinese Corner,"Bhayandar,Mumbai",--
+383944,AJANTHA HOTEL,Ramanathapuram,--
+384114,Pooja Catterers,Porbandar,4.3
+384211,Hotel Bilal,"Chrompet,Chennai",4.3
+384348,Royal Kitchen Bangalore,"Rajarajeshwari Nagar,Bangalore",--
+384388,Calcutta 23,"Alipore,Kolkata",--
+384496,Make Shake,Faizabad,--
+384645,VADILAL ICE CREAMS,Jhansi,4.3
+384717,,Kaithal,
+384928,continental hubs,"Attapur,Hyderabad",--
+385124,Baskin Robbins,"Sector-14,Gurgaon",--
+385169,Domino's Pizza,Fatehgarh-sahib,4.4
+385196,Durga Shree Samruddhi Grand,"Nagavara & Hennur,Bangalore",--
+385216,DAILY FRESH,"Kukatpally,Hyderabad",--
+385378,AB s-Absolute Barbecues,"Peelamedu,Coimbatore",3.1
+385406,KS Bakers,"Manikonda,Hyderabad",3.7
+385513,CHEFS KNIFE,"BTM,Bangalore",--
+385648,Kwality Walls Frozen Dessert and Ice Cream Shop,Shahjahanpur,4.5
+385704,DINDUKKAL BIRYANI AND FAST FOOD,"T Nagar,Chennai",--
+385823,Anus kitchen,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+385882,Sri ganesh sweets,"JP Nagar,Bangalore",--
+385908,Mad Over Donuts,"Poonamallee,Chennai",3.7
+386077,CAKE TALK,"Medavakkam,Chennai",--
+386393,VAISHNAVI FOODS,"Aliganj,Lucknow",--
+386596,New Surya Sweets and Snacks,"Kadubeesanahalli,Bangalore",--
+386657,Pan Di Tikki,"Mulund,Mumbai",4.0
+386693,"""ROOFTOP"" Restaurant By Hotel Silver suits",Bardhaman,3.6
+386745,Cherry Crush,"NIT_FBD,Gurgaon",--
+386845,Khush Home Bakery,"Dumdum,Kolkata",--
+387301,Flavours Of Andhra,"Kharadi,Pune",4.0
+387316,ThaiChiMo,"Powai,Mumbai",--
+387374,Hunger Window,"Kothrud,Pune",--
+387481,Milk shakes makers,"Madhapur,Hyderabad",--
+387483,Food Funda,Gwalior,--
+387577,Kerala Note Book,"Yelahanka,Bangalore",3.5
+387857,Chillz Foodies Corner,"Mysore North,Mysore",--
+388000,AL HANIYA MULTI CUISINE RESTAURANT,"Purasawalkam,Chennai",--
+388007,Retro Garden,Adityapur,--
+388574,Andhra Recipe,"Kharadi,Pune",--
+388692,Shri Bherunath Mix Icecream,Aurangabad,--
+388720,Asian Critic,"Mulund,Mumbai",3.8
+388859,LE GRILL,"Porur,Chennai",--
+388953,Bistro Grand Plaza,Bikaner,--
+389116,CHAIWALA ONLINE.COM,"East Chd,Chandigarh",--
+389147,Lathas Creations,"Wagholi,Pune",--
+389246,Mahaveer Dairy and Bhojnalya,Satna,3.9
+389472,Jay Bhavani Dum Biryani House,"Bibwewadi,Pune",4.7
+389497,Lucknowi Delicious Food,"Gomti Nagar,Lucknow",--
+389558,DAVANGERE BENNE DOSE,"Koramangala,Bangalore",--
+389681,TBS Pizza Grills,"Kalyani Nagar,Pune",--
+389682,BHAGWAN DAS PRAHLAD DAS NAIVEDYA MISTHAN,Allahabad,3.8
+389706,Burp It Out,"Ganeshguri,Guwahati",--
+389819,Paradise Sweets And Bakers,"Aliganj,Lucknow",--
+390059,NH1 Bowls - Highway To North,"Marathahalli,Bangalore",3.8
+390072,NH1 Bowls - Highway To North,"Malviya Nagar,Delhi",4.0
+390082,NH1 Bowls - Highway To North,Bikaner,4.0
+390113,NH1 Bowls - Highway To North,"Fort Colaba,Mumbai",4.2
+390131,NH1 Bowls - Highway To North,"Bibwewadi,Pune",3.8
+390162,NH1 Bowls - Highway To North,"Bhosari,Pune",3.5
+390244,Chicken Seven Restaurant,Jodhpur,2.7
+390318,FOOD FANTASY,Jodhpur,--
+390409,NAVARAANG FAST FOOD,"Governorpet,Vijayawada",3.3
+390484,PUNJABII CHULHA,"Raj Nagar,Noida",--
+390503,Albaik International,"Bandra West,Mumbai",4.1
+390693,MAJESTY PIZZA,"Greater Mohali,Chandigarh",--
+390839,East Pizza Co,"Kharadi,Pune",3.3
+390936,SHAPPU CURRY,"Panampilly Nagar,Kochi",3.8
+391123,VASANTH HOTEL,"Porur,Chennai",--
+391251,Kitchen Flowers,Bahraich,3.0
+391264,The Cake Art,Karnal,--
+391335,Chef bite,"Ruby Area,Kolkata",--
+391406,Yaa Mohaideen Biryani,"Adyar,Chennai",3.8
+391463,FRIED CHICKEN DESTINATION,"Baner,Pune",4.0
+391485,MEAL GARAGE,Faridabad,4.1
+391502,CHAI SUTTA BAR,"Zirakpur,Chandigarh",--
+391563,MASALA DYNASTY Co.,"Zirakpur,Chandigarh",3.7
+391642,GINNIR HESHEL,"Dumdum,Kolkata",--
+391669,RAMJI BHOJANALAYA,Thiruvananthapuram,4.3
+391693,Hungry Birds (Dum Biryani),"Akota,Vadodara",3.3
+391863,Five Mad Men-NTH Cafeteria,"Rajarhat,Kolkata",--
+391954,Bhagare Misal,"Bavdhan,Pune",4.4
+392029,Go Grill,"Mogappair,Chennai",--
+392279,Gopal bharer canteen,"Dumdum,Kolkata",--
+392657,THE UNCLES CAFE,Ajmer,--
+392752,TAJ RESTAURANT,Erode,4.1
+392789,Moghuls Paradiez,"Nizampet & Pragathi Nagar,Hyderabad",3.8
+392839,Big Bowl Company,"Banashankari,Bangalore",3.8
+393012,Shaan-e-Punjab,"Indiranagar,Bangalore",4.2
+393092,SHAWARMASHI,Kalady,3.5
+393168,CREAMOSO,"Annanagar,Chennai",--
+393178,NIC Natural Ice Creams,Manipal,4.5
+393185,SOUTHIE,"HSR,Bangalore",--
+393298,The Royal - Restaurant and Bar,"Indirapuram,Delhi",--
+393358,K C DAS,"JP Nagar,Bangalore",4.2
+393370,Iyer Idly,"CV Raman Nagar,Bangalore",4.5
+393384,BHOOKH LAGI,"Sangvi,Pune",--
+393387,BHOOKH LAGI,"Narhe,Pune",--
+393427,PIND KANEDA,"Mayur Vihar,Delhi",--
+393589,ABZA VADAPAV & CAFE,Karimnagar,2.8
+393602,The Mad Teapot Cafe,"Hathibarkala,Dehradun",--
+393605,Cream Hut,"Kadugodi,Bangalore",--
+393613,Lassi N Cafe,Bijapur,--
+393754,Souffle Cake Shop,"Virar,Mumbai",--
+393860,Samosa Singh,"Kharadi,Pune",4.0
+393883,BurgerMan,"Karappakam,Chennai",4.2
+393897,PUNJABI DHABA,"Majestic,Bangalore",3.3
+394157,A2B Veg,Karur,4.4
+394184,Mothers Canteen,"Narhe,Pune",4.1
+394372,Shahi Biryani,"Magarpatta,Pune",--
+394693,Om Vihar Restaurant,Patna,--
+394829,Wofl,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+394919,Biryani Mubarak,"Sanjay Nagar, New BEL Road,Bangalore",--
+394985,Junior Kuppanna,"Chrompet,Chennai",4.1
+395209,McDonald's Gourmet Burger Collection,"Annanagar,Chennai",4.2
+395224,McDonald's Gourmet Burger Collection,"Jayanagar,Bangalore",--
+395246,McDonald's Gourmet Burger Collection,"CV Raman Nagar,Bangalore",--
+395279,McDonald's Gourmet Burger Collection,"Mehdipatnam,Hyderabad",4.1
+395347,McDonald's Gourmet Burger Collection,"Jubilee Hills,Hyderabad",4.1
+395391,The Chipotle Style,"Madhapur,Hyderabad",--
+395444,PATRAKAR BATI CHOKHA,"Gomti Nagar,Lucknow",3.4
+395683,Mehk-e-awadh,"Indira Nagar,Lucknow",--
+396068,Sai Restaurant,Etawah,--
+396274,Lalaji Dilli Wale Chaat,"Kothapet & Dilsukhnagar,Hyderabad",2.4
+396501,Mecho,"Garia,Kolkata",--
+396547,VILIYANA,Nagaon,--
+396676,Hotel Prashanth,"Kumaraswamy Layout & Uttarahalli,Bangalore",3.8
+396894,BIRYANI STORY,"Behala,Kolkata",3.5
+396920,THE PLATFORM CAFE,"Burrabazar,Kolkata",--
+396977,Kamli bistro,"Gomti Nagar,Lucknow",--
+397280,ANAND RESTAURANT,"Indiranagar,Bangalore",--
+397496,AAA Food Corner,Bareilly,--
+397567,LE ROLL FACTORIE,"Annanagar,Chennai",--
+397662,SipnBreww Original,Amritsar,--
+397744,Modern Caterers,"NSP,Delhi",4.1
+397762,SURYA PANJABI VAISHNO DHABA,Dharamshala,3.4
+397778,Pizza Hut,"Laxmi Nagar,Delhi",3.4
+397913,Baked By Nini S,"Maninagar,Ahmedabad",--
+397922,Waiterly Family Restaurant,"Kanakapura Road,Bangalore",--
+397945,Gangour Restaurant,"Sadar,Nagpur",3.4
+398063,YOHAN KITCHEN,"Sanjay Nagar, New BEL Road,Bangalore",--
+398091,Bismi Biryani,"Urapakkam,Chennai",--
+398336,YUVARAJ TIFFEN CENTRE,Trichy,--
+398363,Emoi,"South Chd,Chandigarh",--
+398791,MR KOOK.IN,"Jubilee Hills,Hyderabad",--
+398797,ROTI SABZI,"Raj Nagar,Noida",--
+398798,Combo man Combo,"East Chd,Chandigarh",--
+399015,Moti Mahal Delux Tandoori Trail,"Jasola,Delhi",3.5
+399050,Spicy Indian eatery,"Greater Kailash 2,Delhi",--
+399233,Coolcha,Noida-1,4.1
+399312,PASTA GREENS,"KK Nagar,Chennai",3.9
+399412,The Meal Story,"Gomti Nagar,Lucknow",3.7
+399517,Hotel Harmony Vaodara,"Akota,Vadodara",--
+399566,Behrouz Biryani,"Chrompet,Chennai",3.9
+399598,PANDIT SOYA CHAAP,"Panchkula,Chandigarh",--
+399697,Kwality Walls Frozen Dessert and Ice Cream Shop,"Koramangala,Bangalore",4.3
+400014,Dosha Corner,Palakkad,4.5
+400044,Tripy Twirls,Khammam,2.9
+400120,Shawarmaize,"NSP,Delhi",--
+400237,NO MEAT NAAN,Aurangabad,--
+400251,MUSCLEHOLICS,Batala,3.8
+400515,Momo Monk,"Kukatpally,Hyderabad",3.6
+400730,SUNDARA BHAVAN,"Urapakkam,Chennai",4.2
+400744,New Kurkure Kathi Roll,"Malviya Nagar,Delhi",--
+400813,Biryani King,Mirzapur,3.8
+400841,The Grill House,"Suncity & Bandlaguda,Hyderabad",--
+400856,MALABAR FRIED CHICKEN,"Aluva,Kochi",4.0
+401009,Nive's Kitchen,"Karappakam,Chennai",--
+401160,TADKA CAFE,"Shantinagar,Bangalore",--
+401191,Eat out the family restaurants,Gonda,--
+401411,MAYUR BAKERS,Meerut,--
+401435,Oriental Spice,"Central Bangalore,Bangalore",--
+401488,Kanelones Bakery,"Miyapur,Hyderabad",--
+401668,HOUSE OF SANDWICH,"Nandanvan,Nagpur",--
+401904,Mandrian Haus,"Vasai,Mumbai",--
+401914,Shawarma Time,"Kothapet & Dilsukhnagar,Hyderabad",--
+401966,BROWN KITCHEN,"Urapakkam,Chennai",--
+402132,Udupi Gokula Veg,"Battarahalli,Bangalore",4.2
+402165,Shivam Tandoori Special,"Pimple Saudagar,Pune",--
+402285,Vaishno Bhalla house,"Civil Lines,Ludhiana",--
+402324,Desi Videsi,"Hatibagan,Kolkata",--
+402335,Waffle street,"Alwal,Hyderabad",--
+402337,The Cacao Nibs,"NSP,Delhi",3.9
+402348,GND Cafe,"Manikonda,Hyderabad",--
+402748,COOKED WITH CARE,"Pimple Saudagar,Pune",--
+402962,mylapore filter coffee,"Poonamallee,Chennai",3.3
+403023,MAKHAN MAAR KE,"Lajpat Nagar,Delhi",--
+403216,Burger It Up,"Central Bangalore,Bangalore",4.0
+403405,ZAIKA THE FINE DINING RESTAURANT,Aurangabad_bihar,--
+403552,Iceberg Organic Icecreams,Narasaraopet,--
+403605,THE EPICE,"OMR Navalur,Chennai",--
+403690,Hotel Tanisha,"Hinjewadi Phase-3,Pune",4.3
+403832,KFC,Roorkee,3.8
+403917,AMMA BIRIYANI,"Avadi,Chennai",4.2
+403975,Desi tadka,"Ganeshguri,Guwahati",--
+404007,Delight Delicious,"Mehdipatnam,Hyderabad",--
+404063,MARIYA'S PIZZA DAY,Kolar,2.7
+404133,Kapila Resorts,"Kharadi,Pune",--
+404220,Sri balaji foods and snacks,"Vadapalani,Chennai",--
+404242,HR-72 Zaika,"sohna road,Gurgaon",--
+404328,Al Zameer Restaurant,"Civil Lines,Ludhiana",--
+404462,UPPER DUCK - BY CASINO,"Fort Kochi,Kochi",--
+404614,The Big Biryani House,"Kadubeesanahalli,Bangalore",--
+404648,EGGSOMANIA,"Ganeshguri,Guwahati",--
+404740,Zaika Kathi Roll's Momo's & Chinese,"Raj Nagar,Noida",--
+404761,JACK N JILL FOODS,"Arumbakkam,Chennai",3.8
+404813,MAKERS OF THICK SHAKES,"MVP Colony,Vizag",--
+405125,Greenz Raw pressery,"Fort Colaba,Mumbai",--
+405135,Moti Mahal Delux,"Lajpat Nagar,Delhi",3.6
+405216,Crazy 4 Cakes,"Chinar Park,Kolkata",4.2
+405447,Theni sampath mess,Theni,--
+405578,Dreams pizza,"Gomti Nagar,Lucknow",--
+405903,The Thick Shake Factory,"Koramangala,Bangalore",4.5
+405926,QISSA,"Indiranagar,Bangalore",3.9
+406058,Break The Bread-Sandwiches and Burgers,"Himayath Nagar,Hyderabad",--
+406089,Coromandel Kitchen,"Arumbakkam,Chennai",--
+406189,SINGH PIZZA POINT,Baddi,--
+406221,ice aqua family resto bar,"Bhayandar,Mumbai",--
+406486,Vandana Chinese Corner,"Bajaj Nagar,Nagpur",--
+406498,Apna Punjabi Dhaba,Udaipur,3.3
+406578,The Conti Delight,"Mulund,Mumbai",--
+407030,TASTE,"Dwarka,Delhi",--
+407066,Rock N Roll,Aligarh,--
+407087,Salim Bakery and Snacks Corner,"Sadar,Nagpur",--
+407117,Indiana Burgers,"Miyapur,Hyderabad",3.6
+407670,Manoranjan Bakery,Gorakhpur,3.4
+407676,Kayi Bakers And Confectioners,"Akota,Vadodara",--
+407709,GANESH JI CHOLE BHATURE,"Chukkuwala,Dehradun",4.3
+407723,Brufia Bakers,Karunagappaly,4.3
+407769,New Sukhi Sagar,"Basaveshwaranagar,Bangalore",3.9
+407791,Kittannan Biryani point,"Ramanathapuram,Coimbatore",--
+407977,Crazy 4 Cakes,"Rajarhat,Kolkata",4.3
+408017,Bluebird Cafe,"Marathahalli,Bangalore",--
+408171,Hotel Bawarchi Family Restaurant,Nandyal,--
+408172,Madstreet Delights,"Dwarka Nagar,Vizag",4.1
+408188,Jai Ambe Foods And Sweets Farsan,"Vashi,Mumbai",--
+408212,Haldiram's,"Connaught Place,Delhi",4.2
+408226,CHINESE BABA,"Wakad,Pune",--
+408236,Shri Krishna Bhavan Sweets,"Sanjay Nagar, New BEL Road,Bangalore",4.0
+408562,Vaango,"South Kolkata,Kolkata",4.0
+408614,HELLY & CHILLY,Srikakulam,3.1
+408641,Reems,"Banjara Hills,Hyderabad",--
+408828,POP Home Kitchen,"Koramangala,Bangalore",--
+408921,Box Tiffin,"Piplod,Surat",--
+408960,Cafe Marka,"Banjara Hills,Hyderabad",--
+408996,THEENI PANDA,"Ambattur,Chennai",--
+409038,GUMTEE CAFE,"Gomti Nagar,Lucknow",--
+409132,Cheese Crown,"North Mohali,Chandigarh",--
+409179,Pizza Hut Express,"Chinar Park,Kolkata",2.6
+409219,Hot Kati Roll,"Central Kolkata,Kolkata",3.7
+409221,TARINI FOOD POINT,"Chinar Park,Kolkata",--
+409402,PRS CAFE CORNER,"Sanjay Nagar, New BEL Road,Bangalore",--
+409453,Gupshup Pizza House,"Kamothe,Mumbai",--
+409494,Mealful Rolls - Meals in a Roll,"Battarahalli,Bangalore",--
+409560,Madras Meal Company,"Mahadevpura,Bangalore",3.9
+409567,New Star Birayani,"Kammanahalli/Kalyan Nagar,Bangalore",--
+410063,Meat and Eat,"Mogappair,Chennai",4.3
+410156,Starbucks Coffee,"Panampilly Nagar,Kochi",4.2
+410378,BRASSICAS,"Annanagar,Chennai",--
+410403,Rais Roll Corner,Bahraich,3.9
+410444,ORYX,"Porur,Chennai",--
+410464,Bahrainkebabs,"Himayath Nagar,Hyderabad",--
+410482,Xotik Fresh,"Powai,Mumbai",4.0
+410591,Mamagoto,"Gomti Nagar,Lucknow",4.2
+410616,Singla's,"Indirapuram,Delhi",4.0
+410637,Yummy Manchurian Coop,"Padur,Chennai",--
+410714,TENZIN CAFE,"Uttam Nagar,Delhi",--
+410818,HOTEL BRIGHT,Kothamanagalam,--
+410853,TAJ MAHAL BIRIYANI,"Kilpauk,Chennai",--
+411048,Miam Cafe&Bistro,"Salt Lake,Kolkata",--
+411398,Akshrara Sairam Hot Chips,Eluru,--
+411570,DAIRY DON SUPREME SANDWICH & PIZZA,"Dharampeth,Nagpur",--
+411650,UFC(Unique fried chicken),Habra,3.7
+411795,Biryani 1 Kilo,Lonavala,--
+411803,Sher - e - Punjab,"sohna road,Gurgaon",--
+411930,REDDY CHAT,"Lingampally & Nalagandla,Hyderabad",4.1
+412278,Bombay Brasserie,"HSR,Bangalore",4.1
+412360,Kekiz - The Cake Shop  Ganga Nagar,"R.T. Nagar,Bangalore",--
+412731,Shakahari Rasoi,"Mayur Vihar,Delhi",--
+412798,Punjabi By Nature,"Jasola,Delhi",--
+412813,THE LASSI POINT,"CV Raman Nagar,Bangalore",--
+412827,SHANTHI SAGAR,"Kadubeesanahalli,Bangalore",4.0
+412884,TOPI VAPPA BIRIYANI,Salem,3.9
+412915,Burgerlicious,"Bandra West,Mumbai",--
+412942,The momo panda,"Baner,Pune",4.1
+412949,Noodle  paaji,Yamuna-nagar,--
+412974,Rolls n Grills,"South Extension,Delhi",3.0
+413106,Tandoor-E-Hind,"Chinar Park,Kolkata",--
+413264,Hotel Elite,"Kammanahalli/Kalyan Nagar,Bangalore",--
+413269,Ande Ke Funde,"Kadubeesanahalli,Bangalore",--
+413335,Sewai Luscious,"Aliganj,Lucknow",--
+413602,London Yard Pizza,"GOTA,Ahmedabad",3.3
+413613,Delhi Punjabi Dhaba,Thiruvananthapuram,3.6
+413627,Om Foods,"Airoli,Mumbai",3.4
+413638,CakeZone,"Basaveshwaranagar,Bangalore",4.0
+413775,Om Ganesh fruit juice Center,"Banashankari,Bangalore",--
+413854,KV BIRIYANI,"JP Nagar,Bangalore",--
+414023,Domino's Pizza,"Paltan Bazaar,Guwahati",4.2
+414036,KhaO Kaka,"Kukatpally,Hyderabad",--
+414090,The Desi-Sthan,"Madhapur,Hyderabad",3.2
+414101,Samosa hut,"Nandanvan,Nagpur",--
+414166,Apna Dhaba Part 2,"Dwarka,Delhi",--
+414211,Jonny Fast Food,"Thakurpukur,Kolkata",--
+414237,MADRAS CHAT AND SANDWICH CORNER,"Perambur,Chennai",--
+414487,Navrang Ice Cream Parlour,"Chandkheda,Ahmedabad",--
+414500,Hotel Sri Raghavendra,"Vanasthalipuram,Hyderabad",3.8
+414618,The Spice Of Foodies,"Bandra West,Mumbai",--
+414668,Food tasty spot,Nellore,--
+414717,RISHI MESS,"Ramanathapuram,Coimbatore",3.6
+414745,AMBUR BIRIYANI HOUSE,"BTM,Bangalore",--
+414930,Food Buddyz,"Alipore,Kolkata",--
+414949,Tibb's Frankie,"Mulund,Mumbai",4.0
+415240,Wah Mathura,Mathura,--
+415373,UBQ BY Barbeque Nation,"Kanakapura Road,Bangalore",4.1
+415388,H Dragon Chinese Center,"Kothrud,Pune",--
+415632,Curry and Koyla Company,Noida-1,4.1
+415642,Murthal Paranthawala,"Chukkuwala,Dehradun",3.8
+415826,The Hungry Filler,"Kothapet & Dilsukhnagar,Hyderabad",--
+415859,Noories Multi Cusine Kitchen,"Frazer Town,Bangalore",--
+415877,Village Hut foods,"Kadugodi,Bangalore",--
+415979,Hamiz laziz foods,"Rajouri Garden,Delhi",4.0
+415983,The Hunger Killer,North-goa,4.1
+416196,Monginis,Akola,--
+416213,Tandoor and Tikka,"Bhayandar,Mumbai",--
+416227,Baskin Robbins,"Athwa,Surat",4.2
+416367,Veg Tadka,"Kharkhana & Trimulgherry,Hyderabad",--
+416805,MR MOMO,"Kadubeesanahalli,Bangalore",4.2
+417009,Indore Street,"Vijay Nagar,Indore",3.2
+417068,Kappa Stories,Thiruvananthapuram,4.3
+417083,Bawarchi food court,Nalgonda,--
+417184,Snap Kitchen by Hotel Sadbhav Villa,"Adajan,Surat",--
+417265,Absolute Momo Cafe,"Arekere,Bangalore",--
+417276,KARIUM SORUM,"Urapakkam,Chennai",--
+417332,The Darjeeling Mail,Jorhat,3.7
+417413,Guru Gopal Tifin Corner,Kanchrapara,--
+417490,Anna Dosa South indian Food,"Indirapuram,Delhi",3.5
+417512,Cakezz Studio,"NSP,Delhi",4.5
+417713,INCHI,Noida-1,--
+417721,Ritwika s Kitchen,Agartala,3.4
+417738,Real Bengal Sweets,"Baner,Pune",3.5
+417808,WOKY TOKY,Bikaner,--
+418022,De Dhakkaa Kolhapuri Misal,"Narhe,Pune",--
+418031,Balaji Chat,Himmatnagar,--
+418046,Food Bug,"Dwarka,Delhi",--
+418308,La Pinoz Pizza,Kanpur,3.9
+418384,Cake Studio,Durgapur,--
+418392,SKFC,"Kukatpally,Hyderabad",--
+418585,Chicken Khurana,"Rohini,Delhi",--
+418681,Boti Bati,"Aliganj,Lucknow",--
+418840,SRI BALAJI BIRIYANI ADDA,"Rajarajeshwari Nagar,Bangalore",--
+418853,The sensation,"Laxmi Nagar,Delhi",--
+418921,ARS BHAVAN,"Madipakkam,Chennai",4.0
+418934,Two Spoons,"Rajouri Garden,Delhi",--
+419300,The Table Talk,Cooch-behar,3.2
+419356,Shawarma 83,Adityapur,--
+419460,OMAKASE,"Mogappair,Chennai",4.0
+419472,Delectable Delights By Sayaji,"Vijay Nagar,Indore",--
+419579,Veg and non veg Udupi grand,"Mahadevpura,Bangalore",--
+419645,BBQ MECHANIC,"Arumbakkam,Chennai",--
+419765,MOMO MONK,"Pimple Saudagar,Pune",4.4
+419766,ZION MULTI CAFE,"Adyar,Chennai",--
+419772,CHAI SUTTA BAR DILSUKHNAGAR,"Kothapet & Dilsukhnagar,Hyderabad",--
+419831,STAR GRILL's,"Alwal,Hyderabad",--
+419905,SHREE GANESH SNACKS CENTER,"Hinjewadi,Pune",--
+420075,Flavor Time,Thiruvananthapuram,4.3
+420410,NAWAB RESTAURANT,Mayiladuthurai,3.8
+420462,LunchBox - Meals and Thalis,Salem,4.0
+420731,The Bean Cafe and Pizza house,"PCMC,Pune",--
+420799,Chicke N Eggs,Budaun,--
+421023,Mr kababs,"Rohini,Delhi",--
+421154,Kailash pavbhaji,Nellore,--
+421227,TAL ENTERPRISES,"Laxmi Nagar,Delhi",--
+421336,Artiste Handcrafted Ice Cream,"Khan Market,Delhi",--
+421392,Matka Biryani Chef,Faridabad,--
+421411,D RECIPE,Uluberia,3.8
+421605,K2 MARRIYOTTS,"Howrah,Kolkata",--
+421646,Sab Kuch Veg,Faridabad,--
+421698,24 Carats Mithai Magic,"Adajan,Surat",4.7
+421727,M J CHICKEN AND SNACKS,"Yelahanka,Bangalore",--
+421803,STAR ANNAPURNA RESTAURANT,"Dwarka Nagar,Vizag",4.0
+421910,Taste Of Hyderabad,North-goa,--
+421923,KOLKATA SPRING ROLLS/MUGALI PARATHA ROLL,"Vijay Nagar,Indore",2.5
+422012,Elegant cuisine house,"South Extension,Delhi",--
+422096,Rasoi Punjab,"Bhosari,Pune",2.9
+422387,hotel Shetty Palace,Dhar,4.3
+422570,Taj Darbar,"Mysore North,Mysore",3.4
+423220,NYSF Burgers,"Koramangala,Bangalore",--
+423244,HOTEL RAIYAN,Koppal,--
+423304,The Golden Thali,"Whitefield,Bangalore",--
+423317,The Golden Thali,"BTM,Bangalore",--
+423462,Kolkata Pantry,"Ruby Area,Kolkata",--
+423712,Aminia - Joka,"Thakurpukur,Kolkata",4.1
+423881,Tsar A Casual Diner,"Laxmi Nagar,Delhi",3.9
+423908,offroad motorcycle n coffee,"Santoshpur,Kolkata",--
+423984,A S Pizza Street,"Greenfields_FBD,Gurgaon",--
+424024,LONDON DAIRY,"Salt Lake,Kolkata",--
+424106,The Coffee Club,"Porur,Chennai",--
+424207,Sri Udupi Food Hub,"Whitefield,Bangalore",3.9
+424284,Biryani Cravings,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",3.5
+424291,CAKE N HEAVEN,"Santoshnagar & Saidabad,Hyderabad",--
+424302,MAKIZUSHI,"Viman Nagar,Pune",4.4
+424540,BigBites,"Bhosari,Pune",4.4
+424652,Ramji Chole Bhature Center,"HSR,Bangalore",3.4
+424833,BLUE SPARROW CAFE,Bikaner,--
+425001,MASTEA,"Lake Town,Kolkata",--
+425128,THE FOODLERZZ,Firozpur,--
+425144,Ms Dhamaka Food Factory,"Scruz Bandra East,Mumbai",--
+425273,AMRUTAM,"Sitabuldi,Nagpur",--
+425288,Quarter Biryani,"Egmore,Chennai",4.1
+425301,Shawarma Hut,Madurai,--
+425309,Cake Imperial,Jodhpur,1.9
+425658,Tibb's Frankie,Lonavala,4.1
+425762,99 EATS,"Gajuwaka,Vizag",3.8
+426030,Hotel New Food Inn,Tumakuru,--
+426062,The Bengal Brickhouse,"Alipore,Kolkata",--
+426201,YO FOODS,"Greater Mohali,Chandigarh",--
+426233,PIZZA PUB,Khammam,3.8
+426535,Pizzaria,"Ashok Vihar,Delhi",--
+426555,KITCHEN GARDEN,"Laxmi Nagar,Delhi",--
+426596,CHOLAN MESS,"Porur,Chennai",3.9
+426637,Rishi Markanda Fast Food,Khanna,--
+426659,THE CREAM WAY,"East Chd,Chandigarh",--
+426857,Town Hall,"Ganeshguri,Guwahati",--
+426861,Gerlic The Food Hub,"Dumdum,Kolkata",--
+426939,The Central Cafe And Restaurant,Jhansi,--
+426976,Amigoo Bistro bar,"Indiranagar,Bangalore",--
+427054,Balaji Kulfi Faluda,"Governorpet,Vijayawada",--
+427206,White Walkerrs Bar And Kitchen,"Kumaraswamy Layout & Uttarahalli,Bangalore",--
+427227,Hotel Crystal,"Hadapsar,Pune",--
+427267,MYTHOLog Biryani,"BTM,Bangalore",4.0
+427294,MASGOOF,"Porur,Chennai",--
+427341,Green Olive Pizza,Aurangabad,--
+427358,House of Sandwich,Aurangabad,--
+427390,KHATAI KITCHEN,"Vasant Kunj,Delhi",--
+427408,Chings Chinese,Udaipur,--
+427564,WILD ORCHID RESTAURANT,Dumka,3.0
+427606,MUNNA PUNJABI RASOI,Abohar,--
+427692,Kwality Walls Frozen Dessert and Ice Cream Shop,"Kamothe,Mumbai",4.4
+427758,Gupta Resturant,Gorakhpur,2.9
+427919,Cupcake Bliss Cakes & Desserts,Bhubaneswar,4.3
+428043,Hyperscoop Icy junction,"JP Nagar,Bangalore",--
+428052,Pizza Italia,Haldwani,--
+428104,Indian Zayka- Veg Non veg Restaurant,Ujjain,3.8
+428150,Mirchi Sweets,Trichy,3.7
+428255,HAJI NADEEM SHAHI SHEERMAAL,"Old Delhi,Delhi",--
+428351,Ocean Grill,"Salt Lake,Kolkata",--
+428525,Kailash Parbat Sweets,"Fort Colaba,Mumbai",4.6
+428630,Luscious Cakes,"Ashok Vihar,Delhi",--
+428638,RAJWADA CAFE N  RESTAURANT,Faizabad,--
+428643,Banglore Iyengar Bakery,"Pimple Saudagar,Pune",--
+428644,Hotel vasanthabhavan,"Adyar,Chennai",3.9
+428649,HUDAKITCHEN,"Magarpatta,Pune",--
+428682,Relax Corner Fast Food,"Villivakkam,Chennai",--
+428789,The J's Pizza,"Sangvi,Pune",--
+428838,Food Mohalla,Dahod,3.5
+428864,ARABIA MANDI,Pondicherry,3.0
+428868,Suprabhat chart and juice,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",3.6
+428904,51 Street,Basti,3.7
+429116,"Brijwasi Sweets, The Original Linking road","Bandra West,Mumbai",--
+429251,Madras Military Hotel,"Royapettah,Chennai",3.7
+429379,Mummas Kitchen,"Chattarpur,Delhi",--
+429458,BRAVIA FRIED CHICKEN BFC,Chalakkudy,--
+429465,Wood bury,"Indirapuram,Delhi",--
+429497,Chakna,"BTM,Bangalore",4.1
+429619,Akshara royal Andhra food,"HSR,Bangalore",3.8
+429653,AMUL ICECREAM PARLOUR,"Medavakkam,Chennai",--
+429698,INDORI POHA & DIET POHA,"Baner,Pune",--
+429726,BASANT DHABA,Bikaner,3.4
+429877,MODERN KHICHDI,"Vashi,Mumbai",--
+429895,RK Restaurant,Udaipur,--
+430116,MOMOMIA,Salem,3.7
+430147,Food series,"Kamothe,Mumbai",--
+430205,LA CAFE TRIA,"Dharampeth,Nagpur",--
+430246,Stikstof Ice-Cream Cafe,"Gajuwaka,Vizag",3.2
+430285,Jai Hind Lunch Home,"Bandra West,Mumbai",4.3
+430324,Meraki by Shivam,"Sadar,Nagpur",--
+430336,COUNTRY PIZZAS AND SHAKES,"Benz Circle and Auto Nagar,Vijayawada",--
+430489,Tandooriwala,Kurnool,3.1
+430971,Spicy Food Plaza(Halal),Shillong,3.4
+431127,Ajay's take away food,"Akota,Vadodara",--
+431129,MADRAS SWEETS AND BAKES,"Tambaram,Chennai",--
+431354,THL-THE Hungry Lions,Rewa,--
+431387,AAI'S Only Fish,Dhar,--
+431510,Krishna cafe & Restaurant,Jhalawar,--
+431579,BFC'BURGERS AND FRIED CHICKEN,"Gajuwaka,Vizag",--
+431632,Hotel Kumar HI-Life,Kendujhar,3.8
+431646,Banta Since 1986 Special Choley Kulcha,"Rohini,Delhi",3.5
+431732,The Regal Kitchen,"sohna road,Gurgaon",--
+431772,Pizza Slice,Shahjahanpur,--
+431800,build your own parantha,"Dilshad Gardens,Delhi",--
+431899,California Burrito,"Kukatpally,Hyderabad",4.6
+432118,SWAMI LUNCH AND DINNER,"Vashi,Mumbai",--
+432134,Wokway,"South Extension,Delhi",4.0
+432145,Egg Magic,"Adajan,Surat",4.0
+432320,Maharaja Noodle & Burrito Bowl,"Rajarajeshwari Nagar,Bangalore",--
+432506,Culcatta Rolls Chinese Center,"Dharampeth,Nagpur",2.5
+432565,MEGHDUTH BIRYANIS,"Jayanagar,Bangalore",3.9
+432582,Sadda Punjab,"Adajan,Surat",--
+433118,D'LAZEEZ HOTEL & RESTUARANT,Madhubani,--
+433255,adda newtown,"Rajarhat,Kolkata",--
+433440,Wheres My Burger,"Bopal,Ahmedabad",--
+433465,FILLY BURGERS,Kunnamkullam,--
+433479,AZUKI - Soulful Asian Experience,"South Extension,Delhi",4.2
+433496,JACK MILLAR CAFE,"Adyar,Chennai",--
+433770,Great Indian Khichdi by EatFit,"Gachibowli,Hyderabad",4.1
+434191,Velvet Restaurant and Lounge,Bharabanki,--
+434507,LOGO food point,"Dwarka,Delhi",--
+434522,LASSI DE BISTRO,"Kukatpally,Hyderabad",--
+434529,Narsobawadi Dairy And Organic,"Bibwewadi,Pune",--
+434536,Beenaji Snacks & Cafe,Alwar,--
+434886,F4U FOODFORU LAKETOWN,"Lake Town,Kolkata",--
+434947,JustBBQ Restro,Diu,3.4
+434964,Chopsticks and Bowl,"Laxmi Nagar,Delhi",--
+434968,The Food Jail,"Governorpet,Vijayawada",--
+435008,The Ultimate Bhukkhad Dhaba,Patna,3.9
+435143,Swati's kitchen,"Airoli,Mumbai",--
+435308,Pintu Dhaba,Pilibhit,--
+435337,Absolute Grill Restaurant,Salem,3.9
+435412,Shriya,"Egmore,Chennai",--
+435582,Picado International Food,Abohar,--
+435683,The Biryani Life,Amritsar,3.3
+435782,Zayka Moradabadi Chicken biryani,Kashipur,--
+435833,Neo's Chinese,"Kothrud,Pune",3.6
+435844,Gowdas Nati Cafe,"BTM,Bangalore",4.0
+435853,Honest,"Bopal,Ahmedabad",4.2
+435949,THE SPICE ROUTE,"Dumdum,Kolkata",4.3
+435999,Rainbow Foods,Hinganghat,--
+436092,AK Delicious Bites,Dimapur,3.7
+436177,BIKANER SWEETS & RESTAURANT,"Old Gurgaon (Zone 6),Gurgaon",3.4
+436192,Mr. BAKES,Virudhunagar,3.7
+436353,Cake & Spice,"Chinar Park,Kolkata",--
+436357,KITCHEN KREATIONS,"Banjara Hills,Hyderabad",--
+436365,THINDI EXPRESS - CHINESE,"Mysore South,Mysore",--
+436460,Nice Pizza Point,"Laxmi Nagar,Delhi",--
+436493,ANKITA HOME KITCHEN,Habra,--
+436531,Southern Flavours,"Himayath Nagar,Hyderabad",3.6
+436631,Ammu by Chef Amninder Sandhu,"Bandra West,Mumbai",4.0
+436822,The Cake Frosting,"Viman Nagar,Pune",--
+437001,Kafenio,"HSR,Bangalore",--
+437024,NEXTMEAL,"Kalamassery,Kochi",3.2
+437122,Roasted & Kebab company,Sikar,3.4
+437449,Hotel Gavran Tadka,"Narhe,Pune",--
+437497,COVAI ANGANAN BIRIYANI HOUSE,"Race Course,Coimbatore",4.0
+437521,KNIGHT RIDERS,"Magarpatta,Pune",--
+437570,Big Mishra Pedha,"Bibwewadi,Pune",--
+437727,Tirupati Kheeru,"Ghatlodia,Ahmedabad",--
+437759,MUDDAPAPPU AVAKAI,"Benz Circle and Auto Nagar,Vijayawada",--
+438113,Hotel Milan,Belgaum,--
+438121,Oregano Pizza Hub,"Dharampeth,Nagpur",--
+438285,TASTE OF PUNJAB,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+438313,Mad Momos,"Koramangala,Bangalore",3.9
+438386,HEALTHY CLUB,"Gajuwaka,Vizag",3.8
+438398,Purple Box,"Yelahanka,Bangalore",3.7
+438448,Siyaram's Famous Amritsari Kulche,"Chattarpur,Delhi",--
+438463,Kusum Valley Restaurant,Narsinghpur,3.7
+438467,FOOD PLUS,"Ambattur,Chennai",--
+438514,Tamang's Frozen Momo,"Dumdum,Kolkata",--
+438527,Bake Angels,"Jasola,Delhi",--
+438530,Golicious Mumbai Vada Pav,"R.T. Nagar,Bangalore",4.0
+438879,Chaayos Chai+Snacks=Relax,"Dwarka,Delhi",4.3
+438939,THALIS CORNER,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+438944,BIRYANI & FREE SPRITE,"Powai,Mumbai",--
+439004,Pepperoni Restaurant,Balangir,3.7
+439089,Hotel Dakshin,"Dwarka Nagar,Vizag",--
+439613,MANPASAND CHINESE AND FAST FOOD,"Vasai,Mumbai",--
+439651,THE NAWAB BIRYANI WALA,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+439703,North Indian Trail,"Kothrud,Pune",4.1
+439739,Pizza Hut,"Alipore,Kolkata",3.9
+439780,MH 12 Pav Bhaji,Akola,--
+439801,Subhub,"sohna road,Gurgaon",4.1
+439905,Pizza belz,Kanpur,--
+440147,Home Plate by EatFit,"Banashankari,Bangalore",3.7
+440164,Home Plate by EatFit,"Kharkhana & Trimulgherry,Hyderabad",3.9
+440563,delicious  fast food,"Tolichowki,Hyderabad",--
+440591,Hotel Andacell,"Pimple Saudagar,Pune",--
+440733,Biryani swad,"Viman Nagar,Pune",--
+440809,BONBONNIERE PATISSEIRE AND BAKERY,"Koregaon Park,Pune",4.0
+440843,Cibo,"sohna road,Gurgaon",--
+441289,FARMERS FRUIT,"Matunga Wadala,Mumbai",--
+441583,PAALAKURAPAPPU NAATUKODIPULUSU,"Vanasthalipuram,Hyderabad",--
+441873,Sk's Biryani House,"Wakad,Pune",--
+441962,Bakery by Nature's Basket,"Mulund,Mumbai",--
+442080,Pizza  cafe Point,"Chattarpur,Delhi",--
+442103,Eat N Pack Restaurant,Kottayam,3.1
+442179,New Lassi Corner,"Electronic City,Bangalore",--
+442198,The Mitro Cafe,Burhanpur,--
+442257,Zi GANG,"Annanagar,Chennai",--
+442272,EMOI- ARTISANAL ICE CREAMS & GELATO,Faridabad,4.9
+442293,Currynest India,"Avadi,Chennai",2.9
+442353,ONE BITE  - Etawah,Etawah,--
+442410,Cheesy Bites,Pathankot,3.3
+442428,K's Cafe,"Raj Nagar,Noida",--
+442607,Haja Biriyani,Chidambaram,4.3
+442674,Chung's,"Sanjay Nagar, New BEL Road,Bangalore",--
+443005,Cheese Please Smoke And Grill,Nanded,--
+443057,Pista House Bakery,"Santoshnagar & Saidabad,Hyderabad",3.9
+443149,UDUPI GOKULA,"Sadar,Nagpur",4.2
+443159,Brijwasi Food Parlour,Mathura,--
+443274,Amber's Kitchen,"Burrabazar,Kolkata",--
+443283,Malnad Nati Style,"Kanakapura Road,Bangalore",--
+443289,DA PIZZA CAFE,Shikohabad,--
+443347,Rahees Bhai Ke Prasidh Momos,Orai,--
+443396,PIND KANEDA,"Uttam Nagar,Delhi",--
+443466,Aman Shudh Bhojanalya,Meerut,3.1
+443469,IDLI HOUSE,"Benz Circle and Auto Nagar,Vijayawada",--
+443590,Zaffrann by Bros Kitchen 7 LLP,"Vasant Kunj,Delhi",--
+443783,Delhi 6 Chandni Chowk,"CV Raman Nagar,Bangalore",3.8
+443842,F2 flavours,"Bandra West,Mumbai",--
+444080,THE CAFE,"Saravanampatti,Coimbatore",--
+444176,Harikrupa Chula Dhosa,Visnagar,--
+444334,BEEF ZONE,"OMR Perungudi,Chennai",4.3
+444338,Birthday Cakes,Allahabad,--
+444358,Eagle Chinese Food,"Vadiwadi,Vadodara",--
+444448,Manwa biryani cafe,Bhandara,--
+444524,HOTEL HUM NIGHT,Srivilliputhur,3.8
+444756,Mendys Pizza,"Banjara Hills,Hyderabad",--
+444797,chaat Adda,Patna,3.2
+444831,Delicious Fast Food Point,Farrukhabad,--
+444919,CRISPO CAKE JUICE,"Electronic City,Bangalore",--
+444926,Friday Release - Chinese & North Indian,Siliguri,3.7
+445122,The Original Milkshake & Food,Agra,--
+445176,Matka village,"Rajouri Garden,Delhi",--
+445321,Hasty Tasty,"GTB Nagar,Delhi",3.8
+445348,Kake De Paranthe,"Manikonda,Hyderabad",--
+445411,Fast n Fresh food court,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+445475,Tea Time,"Begumpet,Hyderabad",--
+445537,The Madras Cafe,"Viman Nagar,Pune",--
+445673,Naidu gari Kunda Biryani,"Governorpet,Vijayawada",3.8
+445699,Sai Charann Dhaba - 2,"Attapur,Hyderabad",3.8
+445783,A ONE MURADABADI CHICKEN BIRYANI,"Chattarpur,Delhi",--
+445986,Dosa House,"Aliganj,Lucknow",--
+446140,EARLY AGE HANDI,"Laxmi Nagar,Delhi",--
+446218,Dolphin Curries,"Miyapur,Hyderabad",--
+446260,Wow! Chicken,"Porur,Chennai",3.6
+446274,Pizza Therapy,"Rajarajeshwari Nagar,Bangalore",3.9
+446284,Mission Momo,Bikaner,--
+446316,lit lounge,"Kammanahalli/Kalyan Nagar,Bangalore",--
+446380,Balle Balle Yaara Da Adda,"Gomti Nagar,Lucknow",--
+446395,Burgers & more,Kannauj,--
+446410,King's Restro & Cafe,"Chinar Park,Kolkata",--
+446423,Hotel Madhuban Garden Resto & Bar,"Hinjewadi,Pune",--
+446568,Dairy Day Ice Creams,"JP Nagar,Bangalore",4.8
+446710,Paratha Box by EatFit,"Kompally,Hyderabad",4.0
+446881,DHAB KING VEG NON VEG CHINESE,"NSP,Delhi",--
+446952,Birthday Cakes,"Santoshnagar & Saidabad,Hyderabad",3.5
+446980,HABITEATS,Tirupati,--
+446983,The Tea Planet  Kachiguda,"Himayath Nagar,Hyderabad",3.0
+447002,Chickeera,"Kirti Nagar,Delhi",3.7
+447114,pizza park,"OMR Navalur,Chennai",3.3
+447124,Oh My! Momo,"HSR,Bangalore",4.3
+447125,ROYALISTO RESTAURANT,"Bhosari,Pune",--
+447134,SAINDIA RESOURCES PRIVATE LIMITED,Bijnor,--
+447173,Shree Radhey Fastfood,"Athwa,Surat",--
+447196,SWANANYA FOODS,"Bavdhan,Pune",--
+447318,The Arabian Restaurant,"Ameerpet,Hyderabad",2.8
+447385,Butter Chicken Junction,"Civil Lines,Ludhiana",--
+447493,CAKES SUPER,Allahabad,3.8
+447636,Bhaat Machh.com,"Indirapuram,Delhi",--
+447691,Mio Amore - The Cake Shop,Raniganj,4.3
+447884,MUTTON POINT,"Dilshad Gardens,Delhi",--
+447941,HOTEL  AARAMBHA,"R.T. Nagar,Bangalore",--
+448065,SnackEat,"Hinjewadi,Pune",--
+448084,Steamy Street,"Hinjewadi,Pune",--
+448088,BADA SAABS PUNERI EATERY,"Viman Nagar,Pune",--
+448318,Taste of Champaran,Bikaner,4.2
+448339,THE ROYAL PIZZA,Bathinda,3.2
+448348,Lai lai,"Electronic City,Bangalore",--
+448495,THE TASTE OF PIZZA,"Sadar,Nagpur",--
+448679,DINE HILL9,"Attapur,Hyderabad",--
+448721,NIC Natural Ice Creams,"Kompally,Hyderabad",4.3
+448896,INDIANS CHICKEN BIRYANI POINT,"R.T. Nagar,Bangalore",--
+448951,Next Door Kitchen,"Chandkheda,Ahmedabad",--
+449028,Pizza Hut,Jamshedpur,3.5
+449151,Fit Kitchen,"Matunga Wadala,Mumbai",--
+449156,BURGER EMBASSY,"North Mohali,Chandigarh",--
+449157,Devi patan foods,"Aminabad,Lucknow",--
+449250,AARTHI HOTEL,Kovilpatti,3.8
+449336,The Brooklyn Creamery - Healthy Ice Cream,"BTM,Bangalore",4.7
+449389,KORMA KING,"Dwarka,Delhi",--
+449399,Meals 101,"Governorpet,Vijayawada",3.7
+449545,Punjabi Affaire,"Bhawar Kuan,Indore",--
+449641,Free house snacks and biryani,"Kharkhana & Trimulgherry,Hyderabad",--
+449689,DR SHAWARMA,"ECR-Kottivakkam,Chennai",--
+449693,KALYANI'S KITCHEN,"Ambattur,Chennai",--
+449790,Spicy Cafe,Hoshiarpur,--
+450052,Mutton Keema corner,"Annanagar,Chennai",--
+450067,The special Cheeseyest Pizza,"Rohini,Delhi",--
+450117,Shree Avantika Gruh Udhyog,Dhoraji,--
+450185,Ghee and Turmeric,Noida-1,4.1
+450243,Faasos - Wraps & Rolls,Bhilai,4.0
+450413,Cafe Biryani Corner,"Mysore South,Mysore",--
+450499,Kareem's (Chinar Park),"Chinar Park,Kolkata",4.0
+450534,SUMUkHA HOME MADE FOODS,"Banashankari,Bangalore",4.0
+450535,Yummy Cakes,Pondicherry,--
+450633,BOOPATHY UNAVAGAM,Salem,4.2
+450846,Hotel Rajyog Garden,"Wakad,Pune",--
+450934,NEW AL-KHAIR HOTEL,"Nagavara & Hennur,Bangalore",--
+450940,MANNAT RESTAURANT,"Banjara Hills,Hyderabad",4.0
+450941,The Golden dragon,"Ashok Vihar,Delhi",--
+450957,Burger Bun,Lalitpur,--
+451034,Mamsahara,"Kharkhana & Trimulgherry,Hyderabad",3.8
+451054,MOM ' S KITCHEN,Sagar,--
+451075,Albin Bakers & Restaurant,Alappuzha,--
+451127,rs sudhir fast food,Phagwara,--
+451180,Bhoj Khalifa,"Salt Lake,Kolkata",--
+451249,HOTEL MADHUBAN PURE VEG,Sangli,--
+451351,Sai Raj Paratha,"Piplod,Surat",--
+451395,Wood fire pizza,Malout,2.8
+451414,HUNGER VILLAGE,"Malviya Nagar,Delhi",--
+451422,Cake Creation The Cake Shop and Cafe,"Bibwewadi,Pune",--
+451647,MADURAI FAMOUS JIGARTHANDA,"Porur,Chennai",4.3
+451725,S.F.C MOMOS AND FAST FOOD,Bhopal,--
+451844,Riverah Pizza House,Siddipet,--
+451854,New Bahar Grand Restaurant,"Vanasthalipuram,Hyderabad",--
+451958,ALL HEAVEN'S BAKERY,"Old Delhi,Delhi",--
+451962,NTS Steak 'N Snack,"Coi_Ganapathy,Coimbatore",--
+451966,MR.KING,"Tambaram,Chennai",--
+452068,FACE CAKE (THE PASTRY HUB),"Sanjay Nagar, New BEL Road,Bangalore",--
+452096,Pizza Hut,"Aliganj,Lucknow",3.7
+452183,Guptaji chole bhatoore waale,Orai,--
+452312,Ministry Of Bhatura,Bikaner,3.9
+452320,Caffe Crema,"Ruby Area,Kolkata",--
+452335,Kake Di Hatti - Since 1942,"South Kolkata,Kolkata",4.0
+452544,Paaji De Parathe,"Navrangpura,Ahmedabad",--
+452667,MR.SHAKES,"Benz Circle and Auto Nagar,Vijayawada",--
+452706,Lassi N shakes,Nizamabad,--
+452959,Shetakari Dhaba Vashi,"Vashi,Mumbai",--
+452964,TASTY FRUIT JUICE,"Benz Circle and Auto Nagar,Vijayawada",--
+453040,Thakkar Moti Harji Mithaiwala,"Athwa,Surat",--
+453120,THE GRILL HOUSE,"Attapur,Hyderabad",--
+453200,Kesariya Bhog,Rewari,--
+453346,Food Planet Restaurant,"Mehdipatnam,Hyderabad",--
+453349,Tandoori Trail,"Aliganj,Lucknow",3.9
+453458,Tasty&Delicious Veg Food,"Greater Mohali,Chandigarh",--
+453602,Chinese Time,"Hinjewadi,Pune",--
+453687,Biryani  Bucket,"Chattarpur,Delhi",--
+453708,ALOVA,"Electronic City,Bangalore",--
+453710,KARAIKUDI BALA CHETTINAD HOTEL,"Medavakkam,Chennai",--
+453720,Golden Bakery & Gujjar Patties,Modinagar,--
+454099,The Tim Cafe,"Ameerpet,Hyderabad",2.5
+454102,Royal Biryani and Chinese,"Nigdi,Pune",--
+454218,Homely Food,"Magarpatta,Pune",3.7
+454341,RICE JUNCTION / CHINTHAMANI FOODS CHENNAI PRIVATE,"T Nagar,Chennai",--
+454493,Mistry of Tandoor,Noida-1,3.7
+454506,Mehek Biryani,"Kukatpally,Hyderabad",4.0
+454565,AI Turki Mandi House,Mancherial,3.5
+454612,TUMPA FAST FOOD CENTER,"Garia,Kolkata",--
+454669,BAKER CAFE,"R.T. Nagar,Bangalore",--
+454705,Puliyogare Palace,"HSR,Bangalore",4.0
+454753,Spice Roots,"Bavdhan,Pune",--
+454804,EAT N TALK,"Nagavara & Hennur,Bangalore",--
+454843,Mumbasa Cafe,"Vijay Nagar,Indore",--
+454864,KERALA CHEF,"Mahadevpura,Bangalore",2.6
+454907,Dam Good Family Restaurant,Sonipat,--
+455034,cakes city,"Aliganj,Lucknow",3.4
+455112,Mr Burger Hut,Amritsar,--
+455118,mai marathi faimely restaurent,"Manish Nagar,Nagpur",--
+455131,HYDERBADI CHAI,"Kumaraswamy Layout & Uttarahalli,Bangalore",--
+455234,STARTER JUNCTION,"Bhawar Kuan,Indore",--
+455235,Urban Bites,Barnala,--
+455267,Ovee Lunch Home,"Vishrantwadi,Pune",--
+455331,Blue Tokai Coffee Roasters,Noida-1,4.3
+455391,Lazeez Biryani wala,Bikaner,--
+455715,Buy 1 Get 1 Free Biryani,"Magarpatta,Pune",--
+456049,ButterMelt,"Arekere,Bangalore",--
+456093,NEST RESTAURANT,"Electronic City,Bangalore",4.2
+456141,Alfa Food Zone,Morbi,3.8
+456258,Pinch Of Spice,Gondal,--
+456270,The Favourite Biryani,Bikaner,3.8
+456281,The Biryani Mahal,Patna,2.3
+456352,Pandit G Kachori Wale,"South Chd,Chandigarh",4.3
+456360,MOMORIES,Habra,--
+456381,champa ka mutton,"Indirapuram,Delhi",--
+456399,chaap wale,"Indirapuram,Delhi",--
+456418,Pizza Machine,Allahabad,--
+456454,Amarillo Cafe & Restaurant,"Hathibarkala,Dehradun",--
+456499,The Hot Drive,"Raj Nagar,Noida",--
+456531,DWARKA FALOODA AND ICE CREAM,Solapur,4.2
+456575,DERAWAL SODA FOUNTAIN AND REWDI GAJJACK,"GTB Nagar,Delhi",--
+456643,Big Shot Pizzeria,"Pimple Saudagar,Pune",--
+456669,MAK Green Garden,"Electronic City,Bangalore",--
+456794,NONI RAMISH NATARAJ RESTAURANT,"Dumdum,Kolkata",--
+456915,ARADHYA CHINESE FAST FOOD CENTER,"Kothapet & Dilsukhnagar,Hyderabad",--
+456950,Monika Ice Cream,Valsad,--
+457034,Tawa Restaurant,"OMR Navalur,Chennai",--
+457158,TONIC REST-O-BAR,"Scruz Bandra East,Mumbai",--
+457219,Sattvic Food Corner,"Viman Nagar,Pune",--
+457233,M Factory,"Wakad,Pune",--
+457244,New Apna Family Restaurant,Varanasi,3.4
+457298,Hanvi's Heritage Hub,"ECR-Kottivakkam,Chennai",--
+457849,SHAWARMA BITES,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+457933,Destiny Xpress,Bareilly,--
+458059,New Haji Biryani,Durgapur,3.6
+458181,Sukhi Chicken & Fish Corner,"South Chd,Chandigarh",--
+458563,AARYAN'S KARAIGUDI RESTAURANT,"KK Nagar,Chennai",--
+458627,AL-Ghori Khanne Khaas,"Vijay Nagar,Indore",--
+458658,SHRI KRISHNABHOG RESTAURANT,Barwani,4.3
+458732,Hotel Somnath,Bhawanipatna,3.3
+458870,Srijan's kitchen,"Chinar Park,Kolkata",--
+458896,Tasty Bites,"Bhawar Kuan,Indore",--
+458904,BANGALEER  BHURIBHOJ,"Behala,Kolkata",4.1
+459162,TOT,Mansa,--
+459361,Mainlane 2 Chinese And Punjabi,"Chandkheda,Ahmedabad",--
+459565,Curries & Tikkas,"Malviya Nagar,Delhi",--
+459608,Pizza jukebox,"Villivakkam,Chennai",--
+459626,Mad Over Burgers,"Mulund,Mumbai",3.8
+459672,Rocky's Mumbai Veg & Non Veg Restaurant,Budaun,3.8
+459684,Cake of Paradise,"Matunga Wadala,Mumbai",--
+459901,Food Hub,Basirhat,--
+459918,Houssey,"South Mohali,Chandigarh",--
+460098,ALL FOOD 69,"Rajarhat,Kolkata",--
+460228,Jayjagnath Fast food's,"CV Raman Nagar,Bangalore",--
+460432,HyderabadiWingStop,"Vanasthalipuram,Hyderabad",3.1
+460474,American burger,"Electronic City,Bangalore",--
+460526,Midnight Cravings,"Behala,Kolkata",--
+460574,Cafe Retro,Kolhapur,--
+460611,Mini Spice,"Matunga Wadala,Mumbai",--
+460641,Masala hut,"Benz Circle and Auto Nagar,Vijayawada",4.0
+460905,Hotel Indrayani,"Vashi,Mumbai",--
+460912,SALAM BIRYANI,"George Town,Chennai",--
+460937,Idli Bar,"Hathibarkala,Dehradun",--
+460949,Kartik Juice and Shake Corner,"Dharampeth,Nagpur",--
+460955,KODAVA MANE,"Sanjay Nagar, New BEL Road,Bangalore",--
+461152,R R BIRYANI POINT,"Kukatpally,Hyderabad",--
+461162,Al baike,Varanasi,--
+461338,Momos Den,"Greater Kailash 2,Delhi",--
+461341,The Chaat Street,Haridwar,--
+461352,Jain Restaurant,"Civil Lines,Ludhiana",--
+461362,R.B Sweets & Bakery,Karimnagar,4.1
+461427,Sethi's,Yamuna-nagar,--
+461470,AARYA TIFFIN SERVICE,"Kamothe,Mumbai",--
+461535,Atmosphere restaurant,"Rajarajeshwari Nagar,Bangalore",3.4
+461549,Chinese Corner By Pal Sahab,"Raj Nagar,Noida",3.4
+461634,"Shero Home - Sambar, Poriyal & Rasam","Porur,Chennai",--
+461806,SNACK HUB,"Kothapet & Dilsukhnagar,Hyderabad",--
+462046,Urban Singh,Jodhpur,--
+462111,Ambe Paratha House,"Vijay Nagar,Indore",--
+462188,QUALITY FOODS,"Dwarka Nagar,Vizag",--
+462232,ROYAL BIRYANI,Kurukshetra,--
+462235,Deshna foods,"ECR-Kottivakkam,Chennai",--
+462300,HOTEL LAZIZ NONVEG,Baran,3.5
+462315,9 Tea's Cafe,"Bhayandar,Mumbai",--
+462328,Baba Foods,"Chukkuwala,Dehradun",--
+462613,AMRITSARI DAABA,Shahjahanpur,--
+462788,NANDA Kachori Dosa,Allahabad,2.3
+462890,Apna Express Biryani,"Pimple Saudagar,Pune",--
+462931,The Spice World,"Behala,Kolkata",--
+462943,Bangarpet chats,"Central Bangalore,Bangalore",4.3
+462958,Ghar Ki Rasoi,"New Palasia,Indore",--
+463414,Food Mania,"Ghatlodia,Ahmedabad",--
+463464,Yum Yum Chinese,Noida-1,3.9
+463675,Jain Shree Dal Bafla,"Old Palasia,Indore",--
+463795,ARABIANCORNER,"Gachibowli,Hyderabad",--
+463887,BakerSmith,"Peelamedu,Coimbatore",--
+463903,Lucky an fast food centre,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+464012,Desi Dhaba North Indian Food,"Koramangala,Bangalore",--
+464047,Swara's Cake Mania,"Nigdi,Pune",--
+464242,Paradise Biryani,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",3.5
+464300,Passion Fruit,Kozhikode,4.4
+464334,Art Of Dum,"Indiranagar,Bangalore",4.3
+464365,THE TASTE MAKER,"Kirti Nagar,Delhi",--
+464480,coregrills,"Kukatpally,Hyderabad",--
+464701,NH1 Bowls - Highway To North,"Kothapet & Dilsukhnagar,Hyderabad",3.9
+464751,Udupi Kai Ruchi,"JP Nagar,Bangalore",4.3
+464830,Bowl Soul,"HSR,Bangalore",--
+464849,Bowl Soul,"Malviya Nagar,Delhi",--
+465080,Roti and Naan Co.,Noida-1,--
+465317,It's Just Wings,"Malviya Nagar,Delhi",3.8
+465326,It's Just Wings,Bhubaneswar,3.9
+465402,MGK S ROBOTRESTAURANT,Guntur,3.5
+465460,PALAMURU RUCHULU,"Madhapur,Hyderabad",--
+465484,SARDAR JI DI KITCHEN,"BRS Nagar,Ludhiana",--
+465568,MOMOPOLY,"PCMC,Pune",--
+465690,Biriyani Darbar,"Basaveshwaranagar,Bangalore",--
+465710,Holiday Inn,Saharsa,3.9
+465772,Yelneer Katte,"Rajarajeshwari Nagar,Bangalore",--
+465873,AMRITSAR STREET,Firozpur,--
+466028,Lion Bites Pure Veg,"North Mohali,Chandigarh",--
+466188,Kake Da Hotel,"GTB Nagar,Delhi",3.8
+466368,Santorini Street Cafe,"Hathibarkala,Dehradun",--
+466441,Gowdru mane Biyrani,"Kumaraswamy Layout & Uttarahalli,Bangalore",--
+466776,Chicago pizza,Raipur,3.2
+466809,BISTRO 57,Faridabad,--
+466850,Red Chillies Chinese Corner,"Manasarovar,Jaipur",--
+466993,THE JUICE BOX,"Chrompet,Chennai",4.7
+467148,Saladify,"Raj Nagar,Noida",--
+467183,BURGER MINES,"Bavdhan,Pune",--
+467463,Gajanand Pauva House,"Maninagar,Ahmedabad",4.0
+467775,Kathi Rolls Wale,"Rohini,Delhi",--
+467819,FLAVOURS OF PARATHA,"Malviya Nagar,Delhi",--
+467857,Burger Fusion,"Wakad,Pune",--
+468021,YAZH'S KITCHEN,"Perumbakkam,Chennai",4.2
+468040,ROYAL BAWARCHI,"Vanasthalipuram,Hyderabad",--
+468045,Shree Deepsagar Juice & Cold Drinks,Morbi,--
+468047,SHREE GAURAV'S PARADISE BAKER'S RESTAURANT,Jabalpur,--
+468134,Bhava's Mulbagal Dosa,"Rajarajeshwari Nagar,Bangalore",4.3
+468140,Cool point,"Koramangala,Bangalore",--
+468274,Grand Bawarchi Family Restaurant,Patna,--
+468421,The Oregano Cafe,"Laxmi Nagar,Delhi",--
+468601,Butter Chicken Babe,"Jasola,Delhi",--
+468617,Vaishnav's 99,"Gachibowli,Hyderabad",--
+468620,CHINESE 24*7,"Wakad,Pune",3.0
+468673,Al Arooz Hot and Cool,Kozhikode,3.8
+468822,The Verandah,"Salt Lake,Kolkata",--
+468870,HOTEL PRARTHANA,Kolhapur,3.5
+469032,BABA BEVERAGES AND RESTRO,Siwan,--
+469072,Rolls goal,Bikaner,--
+469284,SoChina,"Aliganj,Lucknow",--
+469562,MOMO MAGIC CAFE,"Ganeshguri,Guwahati",--
+469877,The South Indian Kitchen,Pondicherry,4.2
+469878,HOTEL MAYUR CASTLE,Mathura,--
+470054,Bisco tea,"Bhawar Kuan,Indore",--
+470234,Cafe Durga,"Wakad,Pune",3.5
+470252,Moon Chinese Center,"Bally,Kolkata",--
+470431,PUNJABI ANGAAN RESTAURANT,"Electronic City,Bangalore",--
+470482,MOM'S CAFE,"Arekere,Bangalore",--
+470518,SNACKSWIND,Kapurthala,--
+470557,Cafe caramel,"Bhosari,Pune",--
+470738,Punjabi Food Point,Bardhaman,--
+470761,Oh ! Calcutta,"South Chd,Chandigarh",--
+470790,Sodabottleopenerwala,"Jadavpur,Kolkata",--
+470940,The Momo Co.,"Velachery,Chennai",3.9
+471016,SIMPLY FOODS,"Rajarajeshwari Nagar,Bangalore",--
+471077,Om sai roll and Chinese center,"Wardha Road,Nagpur",--
+471171,MS CHAAP CORNER (DHARAMPETH)SIDVIX FOOD AND BEVERA,"Dharampeth,Nagpur",2.8
+471233,Come N Eat,Basti,3.8
+471387,Wadia s,Barnala,--
+471390,PICK & EAT,Udaipur,--
+471433,Tiny House,"Vijay Nagar,Indore",--
+471456,Cafe Da Al Forno,"Viman Nagar,Pune",--
+471677,WOW!INDIAN,Bathinda,--
+471730,Hotel Alba Premier,"Vastrapur,Ahmedabad",--
+471732,Fouzi Chikan Center,Dhoraji,--
+471745,MH37 Cafe Restaurant,Washim,3.7
+471824,Macarons Cafe,Gondal,--
+471851,Cafe Brewing Italiana,"Shivaji Nagar,Pune",--
+471907,JAI MATA DI BAKERS,"Old Gurgaon (Zone 6),Gurgaon",--
+472096,Simply Samosa,Guntur,3.3
+472229,Totco India,"Velachery,Chennai",--
+472231,Waffle Palace,"Vasant Kunj,Delhi",--
+472370,Cafe 99 Restaurant,Dehri,3.4
+472556,Hotel Surabhi,Mandya,--
+472635,Chopstick Chinese Fast Food and Indian Food,"Koregaon Park,Pune",--
+472702,Cafetone,Amritsar,4.3
+472746,Atti Square,"Madipakkam,Chennai",4.0
+472879,Shree Snacks & Cafe,"Bibwewadi,Pune",--
+472892,RBJ FOOD,"Ganeshguri,Guwahati",--
+472933,Thennatu Karee Kuzhambu Kadai,"Chrompet,Chennai",3.8
+472988,The Barbeque,Balasore,3.5
+473074,Mimi's Chocolate Workshop,"Nungambakkam,Chennai",--
+473359,R K Chinese Corner,Udaipur,3.0
+473521,MN's Kitchen,"Uttam Nagar,Delhi",--
+473849,KFG Chicken point,Lakhimpur,--
+473871,Dairy Don Ice Cream & Pav Bhaji Center,Kopargaon,--
+474184,Fruitose,"Madipakkam,Chennai",--
+474296,BHARAT HINDU HOTEL Shop No. 26,Bokaro,3.6
+474437,Chapathi & Parota,"Governorpet,Vijayawada",--
+474499,MUTHA's KITCHEN,Chitradurga,4.1
+474510,Cafe Pizzera,Bareilly,--
+474550,Afsana Italian Cafe,"Rajarhat,Kolkata",--
+474604,Pankaj Chinese Centre,"Dharampeth,Nagpur",--
+474628,rolls king,"Ashok Vihar,Delhi",--
+474749,Royal Palace,"Vishrantwadi,Pune",--
+474764,Kishan Yummy Cake Shop,Noida-1,--
+474961,M13,"Ganeshguri,Guwahati",--
+475125,Firangi Bake,Thiruvananthapuram,3.8
+475172,Santosh Fast Food & Beverage,"New Palasia,Indore",--
+475249,Yummy In My Tummy,"Chukkuwala,Dehradun",--
+475416,Pizza Factory,Baran,--
+475591,KING'S RESTAURANT,"Raj Nagar,Noida",--
+475653,Dk Coffee And Juice Bar,"Ghatlodia,Ahmedabad",--
+475764,ROCK N ROLL,Dhule,--
+475891,DOUBLE MOON CAFE,"Central Bangalore,Bangalore",--
+475971,Kitchen75,"NSP,Delhi",--
+476004,The China Box,"Mysore North,Mysore",--
+476080,SHAKES FACTORY,"Benz Circle and Auto Nagar,Vijayawada",4.1
+476279,THAWAL CAFE,"Kharadi,Pune",--
+476366,REFRESH JUICE BAR,Karur,--
+476367,BHARAT CHANA BHANDAR,"Vasai,Mumbai",--
+476524,Brewbee,"Saravanampatti,Coimbatore",4.2
+476575,Hotel Maheshwari,Satara,--
+476588,Egg roll point,Bathinda,--
+476620,Prince Tandoor & Chinese,"Nigdi,Pune",--
+476811,CAFE 9,"Governorpet,Vijayawada",--
+477150,SHIV SHANKER SWEETS,Jind,--
+477190,A1 fast food,"Banjara Hills,Hyderabad",--
+477199,TAB and TUB Homemade Caters,"Madipakkam,Chennai",--
+477319,Paul's Pastrieats,"Alwal,Hyderabad",--
+477368,BBQ Kebab Grill,"Manasarovar,Jaipur",--
+477376,Anshika Food Hub,Solan,--
+477507,Hotel Navartna,Chengannur,4.1
+477508,Vadiraja Adigas Fresh Bakers,"Kanakapura Road,Bangalore",--
+477567,Vijaynath pav bhaji,Ballari,--
+477594,Shah Ji Sweets,Raipur,--
+477689,PAAJI DA DHABA,"Kharadi,Pune",--
+477725,Kulhad chai wala,Bikaner,--
+477736,Raj Chinese,"Virar,Mumbai",3.9
+477840,The Gold Haven,"Kharadi,Pune",--
+477925,Bake Ur Day,"Chattarpur,Delhi",--
+478034,ROTI AUR BOTI XPRESS,"South Campus,Delhi",--
+478127,Daddu ki Dukan,"Vijay Nagar,Indore",--
+478222,Foodies Kitchen,Golaghat,3.8
+478228,CHICKEN KUKDUKU,Bhopal,3.9
+478244,Malvan Seafoods,"Manish Nagar,Nagpur",--
+478329,House of Biryani,"Panchkula,Chandigarh",--
+478646,HOTEL LAKSHMI,Chidambaram,--
+478724,Hotel Meluha,Begusarai,--
+478903,Veg Gulati,Gondal,--
+479041,MAESTRO CAFE,Bikaner,--
+479196,Hasty tasty,Giridih,3.2
+479222,Mr Foodie,"OMR Navalur,Chennai",3.0
+479301,Creamy World,Kishangarh,--
+479346,Hot pizza express,"Chinar Park,Kolkata",--
+479415,KD's Junction,"Bibwewadi,Pune",--
+479443,Spice bowl,"Governorpet,Vijayawada",--
+479605,Makkhanwala,"Shivaji Nagar,Pune",--
+479648,Rajugari Logili,"Dwarka Nagar,Vizag",--
+479774,Silver Spoon Food (Amritsar Wale),"Dwarka,Delhi",--
+479846,Kovai Alankar Vilas,"T Nagar,Chennai",4.2
+479970,Chawla Chicken Social,"Rohini,Delhi",--
+480212,Sharma Hotel,"Old Gurgaon (Zone 6),Gurgaon",--
+480244,Thali Experiment by JIVITVA,"Hinjewadi,Pune",4.0
+480455,The Mousse Coupe,"Shivaji Nagar,Pune",--
+480509,Punav Bakers,"sohna road,Gurgaon",--
+480516,SHILMOHOR FOOD CORNER,"Jadavpur,Kolkata",--
+480634,Babaji's Bakes N Juice,Central-goa,3.8
+480735,Chandrika Grand,Bhimavaram,3.7
+480808,Non Veg Thali Wala,Gorakhpur,--
+480852,The Sandwich House,"Malviya Nagar,Delhi",--
+480882,Kitchen Stories,"Medavakkam,Chennai",3.8
+480894,China Town Momos,"Dugri,Ludhiana",--
+480940,Shawarma crime,"KK Nagar,Chennai",--
+481076,Emelia's Eatery,"Howrah,Kolkata",--
+481095,Mughlai Dastarkhwan,"Nampally,Hyderabad",--
+481249,Swad Junction,Purnea,--
+481360,DARUN99,"Rajarhat,Kolkata",--
+481520,Mamagoto,Central-goa,4.3
+481627,Mahalaxmi Restaurant and Dining Hall,Bhavnagar,--
+481651,ARABIAN BABA,Changanassery,3.5
+481716,Sai Maya Bhojnalaya,"Nandanvan,Nagpur",--
+481763,World of desserts,Kolhapur,--
+481822,Peppy Parathas & Rolls By Chai Point,"Arekere,Bangalore",--
+482190,ONLY BREADS,"Central Bangalore,Bangalore",--
+482192,Charitha foods,"Banjara Hills,Hyderabad",--
+482206,Lake star Chinese kitchen & decotion,"Santoshnagar & Saidabad,Hyderabad",--
+482276,Matka The Pot  Kitchen,Chandrapur,3.4
+482282,MERI BIRYANI ME RAITA MAT FAILA,"Vashi,Mumbai",--
+482332,RUTHVIK KATI ROLL,"Nagavara & Hennur,Bangalore",--
+482371,Night Bites,"Ganeshguri,Guwahati",--
+482424,Tiffintable.Com,"Athwa,Surat",4.3
+482746,Aniyayees Kitchen,"Jubilee Hills,Hyderabad",--
+482862,PARTHA STREET,"Mayur Vihar,Delhi",2.9
+482948,The burger story,"Rajarhat,Kolkata",--
+482971,Mumbai Zaika - Raiya Road,Gondal,4.0
+482975,Calorie House,"Naranpura,Ahmedabad",--
+483094,Monginis Chatterjeehat  Grandma s Confectione,"Howrah,Kolkata",3.8
+483131,Express By ABs,"Kompally,Hyderabad",2.7
+483133,PAN CAKE KINGDOM,"Gomti Nagar,Lucknow",--
+483254,Sri Gayatri Bhavan,"Kothapet & Dilsukhnagar,Hyderabad",--
+483275,FOODIES BURGER AND MORE,"Lajpat Nagar,Delhi",--
+483320,Animar hnsheal,"Garia,Kolkata",--
+483414,Deccans chef shawarma,"Madhapur,Hyderabad",--
+483538,The London Shakes,Aligarh,3.8
+483601,Desi Firangi,Kanpur,--
+483668,Maggi Hut,"Manish Nagar,Nagpur",--
+483730,Ram Sai Tiffins,"Benz Circle and Auto Nagar,Vijayawada",4.1
+483740,Arabian juices and salads,"Mehdipatnam,Hyderabad",--
+483865,Surya's Kitchen,Bhimavaram,3.8
+484019,MAIFEEL CAFE,"Sadar,Nagpur",--
+484032,Dadi Ki Rasoi,Gorakhpur,--
+484092,Shero Home Food - Andhra,"Villivakkam,Chennai",--
+484113,Desi Chulha,Gorakhpur,--
+484171,SAILEELA KITCHEN,"Bibwewadi,Pune",--
+484179,Mangal Murti Dhaba,"Chandkheda,Ahmedabad",--
+484261,Sky Grill At Radha Residency,Satna,--
+484350,HAPPY COW - Thickshakes & More,"Bandra West,Mumbai",--
+484392,Jag's Cafe and Restaurant,"Governorpet,Vijayawada",--
+484840,BITE AND BURST CH16,"Guindy,Chennai",--
+485244,CakeZone,"Vashi,Mumbai",4.3
+485332,Hungry Kya,"Kukatpally,Hyderabad",--
+485367,Kjo's,"Koramangala,Bangalore",--
+485555,Advit Paratha and Roll hoase,"Pimple Saudagar,Pune",--
+485582,PIZZA MAHAL,"Jadavpur,Kolkata",3.7
+485857,117 degrees food court,"Jubilee Hills,Hyderabad",--
+485876,Madras House Eatery,"Royapettah,Chennai",4.0
+485917,HOT 2 SHOT PIZZA,"Greater Mohali,Chandigarh",3.9
+486019,Daily Dose Cafe,"GTB Nagar,Delhi",--
+486091,THE EATERIA,"South Extension,Delhi",--
+486118,Inidhes Restaurant,"Velachery,Chennai",4.0
+486156,THE DREAM SHAWARMA & GRILL,"Ambattur,Chennai",--
+486159,Luft Restaurant,"Viman Nagar,Pune",--
+486195,Hotel Egale Executive,"PCMC,Pune",--
+486214,Hi 5 Lalaji,Chalisgaon,--
+486300,Honey bunny,"Vasai,Mumbai",--
+486439,CP 24 Kitchen  Bar By Maharani,"Connaught Place,Delhi",--
+486523,Siva sri puttu Kadai,Madurai,--
+486574,Grill n Fries,"Attapur,Hyderabad",--
+486714,78 VASNAT KUNJ FOODIE JUNCTION,Sultanpur,--
+486838,Nutrifrsh,"Kamothe,Mumbai",--
+486859,Hotel The Rivera,Gondal,--
+486941,The Carl's Kitchen,"Porur,Chennai",--
+486959,Chalotra Fast Food,Yamuna-nagar,--
+487068,Bhukkad Mafia,Gondal,4.1
+487162,Sarkar Dhaba Combo King,"Rajarhat,Kolkata",3.4
+487371,Wrap 99,Hoshiarpur,--
+487376,B DINER,Barnala,--
+487467,Biryani World,"JP Nagar,Bangalore",--
+487642,PATALA BHIRAVILO,Srikakulam,--
+487692,Mr. Chaiwala,Bhopal,--
+487950,Modern Fast Food,"Abids & Koti,Hyderabad",--
+487978,THE DREAM CREAMERY,Patiala,4.1
+488488,Shri Gokul Dairy Farm,"Vastrapur,Ahmedabad",--
+488528,QUALITY FOOD PURE VEG,"Manish Nagar,Nagpur",--
+488533,VENKAESHWARA HOTEL,"Yelahanka,Bangalore",--
+488539,AARYAS KITCHEN,"Dharampeth,Nagpur",--
+488636,THE QUALITY KITCHEN,"Jasola,Delhi",--
+488652,Radha Krishna Fast Food,"Garia,Kolkata",--
+488698,ARABIAN SHAWARMA HUB,"Banjara Hills,Hyderabad",--
+488800,CRISPY BITE,Barnala,--
+488888,Subh food. Services,Bhopal,4.8
+488960,Tinku's,"New Palasia,Indore",3.9
+488991,The Pizza Slice,"Banjara Hills,Hyderabad",--
+489013,Chung fa,Jorhat,2.7
+489250,The Momo Co.,"Gachibowli,Hyderabad",3.6
+489330,The Sardar Saab Cafe,"South Extension,Delhi",--
+489336,Havmor Ice Cream,Patiala,--
+489425,Hambaa Shakes and Cream Lounge,"Dumdum,Kolkata",--
+489573,PIZZA SIZZLIN,"Dugri,Ludhiana",3.5
+489598,Ramdev Khana Khazana,Raipur,--
+489796,The Ratna Cafe,Gopalganj,--
+489869,Kitchen Spices,Nanded,--
+489905,Fat Tiger,"Vastrapur,Ahmedabad",3.7
+489934,THALI WORLD,"Wardha Road,Nagpur",--
+489961,THE BABAR BIRYANI,"Chinar Park,Kolkata",--
+490019,One Bite,Bhusawal,3.7
+490225,Fooodict,Hubli,--
+490279,CAKE BUZZ,"Coi_Ganapathy,Coimbatore",--
+490366,Food Scouts,Sirsa,4.5
+490423,New Sri Balaji Bhavan,"Karappakam,Chennai",--
+490449,Momo Junction,"Howrah,Kolkata",--
+490467,MADRAS COFFEE HOUSE,"Vadapalani,Chennai",4.4
+490619,Mahesh Kitchen,"Pimple Saudagar,Pune",--
+490628,Urban Tapri,"Chattarpur,Delhi",--
+490664,Smile Chinese & Punjabi,"Chandkheda,Ahmedabad",--
+490814,MK De Mashoor Chole Bhature,"GTB Nagar,Delhi",2.0
+490842,Hello Biryani,Kanchrapara,--
+490881,Zaika Multicuisine Restaurant,Baddi,--
+490918,RIDAAN KITCHEN,"Himayath Nagar,Hyderabad",3.1
+490931,TCF,Jodhpur,--
+491034,Shiv Shakti Dabeli,"Vadiwadi,Vadodara",--
+491049,Jenny's Brownies,Kakinada,3.9
+491110,UNDERPASS SNACKS,"Manish Nagar,Nagpur",--
+491195,Hotel Sattvo,Sangli,--
+491211,Rasoi E Punjab,Gondal,--
+491270,Ruchi Red Velvet Bakery,Eluru,--
+491451,Ekla Cholo Restaurant,"Dumdum,Kolkata",--
+491589,Pawar Coconut Water And Sugar Cane Juice,"Magarpatta,Pune",--
+491885,JUST Try Juice Shop,"Mogappair,Chennai",--
+492004,CHICKEN DESI STYLE,Hapur,--
+492028,HEAVEN ON WHEELS,Cuttack,--
+492064,Swap,"N A D,Vizag",4.3
+492103,The Red Chilli,Patna,--
+492142,Gatox Naturals,Tirupati,--
+492166,Sony Family Restaurant & Arabian Mandi(Take Away),Siddipet,4.0
+492290,Minhor Cake Ghar,"Kothapet & Dilsukhnagar,Hyderabad",--
+492306,Murg E Laziz,Jhansi,--
+492315,Moolchand Paratha Express,"Indirapuram,Delhi",--
+492365,Aaha Dosai,Tirupur,--
+492502,Shivam Restaurant,"Narhe,Pune",--
+492611,Dish Nation,"Alwal,Hyderabad",--
+492626,Lalan Top,"BRS Nagar,Ludhiana",--
+492699,The Shanghai station,"Koramangala,Bangalore",--
+492731,Pizza Hut,"Dilshad Gardens,Delhi",3.1
+492742,cafe aroma beans,Bikaner,--
+493077,knight hunger,"NSP,Delhi",--
+493198,TULJA BHAVANI  SUGARCANE JUICE POINT @ FEC,"Manikonda,Hyderabad",--
+493279,Chinese Combo,"Magarpatta,Pune",--
+493337,Durga Dosa Corner,"Old Gurgaon (Zone 6),Gurgaon",--
+493343,Simple Bite,"Viman Nagar,Pune",--
+493366,Food Connect,Karaikkudi,--
+493485,Swad Signal,"HSR,Bangalore",4.1
+493671,CHAAT BAZZAR,Mayiladuthurai,--
+493700,Food Bus of India,"GTB Nagar,Delhi",4.3
+493763,Chicken Box,"Zirakpur,Chandigarh",2.8
+493764,RUM PUM THUMP,"Mulund,Mumbai",--
+493792,Tibet Kitchen,Ambikapur,4.6
+493898,Lanke's Kitchen,"Kamothe,Mumbai",--
+493943,Flamin' Burgers,"N A D,Vizag",3.9
+493998,Nala Pakam,"Madhapur,Hyderabad",--
+494064,Red Panda Chinese,"Shivaji Nagar,Pune",--
+494258,Rabdi King,"Old Gurgaon (Zone 6),Gurgaon",--
+494290,Vachi Food Castle and Beverage,Bhopal,--
+494307,Faltu Rabdi Center,Bikaner,--
+494381,SINGH BROTHER RESORTS,Fatehgarh-sahib,--
+494430,FRIEND'S ADDA,"Central Bangalore,Bangalore",--
+494657,MISHRA SWEETS CORNER,"Raj Nagar,Noida",--
+494779,Global Bakes N Cake,"Indirapuram,Delhi",--
+494952,Biryani Station,"Rohini,Delhi",--
+494969,Vishwa Biryani,"Bhosari,Pune",--
+494992,Misal Darbar-South Bopal,"Bopal,Ahmedabad",--
+495157,Food 4 Foodies,"Lake Town,Kolkata",--
+495244,Kali Mirch,"Panchkula,Chandigarh",3.4
+495284,SARAVANA RESTRANT INDIAN&CHINES,Madurai,--
+495286,Puff House,"Adajan,Surat",--
+495366,Pizza Story - The indian Pizza,"Hazratganj,Lucknow",--
+495370,Cake Burst,"Alambagh,Lucknow",--
+495410,Old Paratha King,"Civil Lines,Ludhiana",--
+495445,TIME TRAVEL CAFENEA,"Perumbakkam,Chennai",--
+495507,MY SWEET DREAM  SANDWICH,Betul,--
+495550,Pizza Talkies,"Bbd,Lucknow",--
+495594,The IceCream Zone,"Indiranagar,Bangalore",4.7
+495641,Tasty Plus Hotel,"Bhosari,Pune",--
+495756,MAST PARATHE FUSION,"Behala,Kolkata",--
+495760,DVG Benne Dosa,Raichur,3.9
+495801,SR TEA TIFFIN CENTRE,Tenkasi,--
+495917,MARHABA RESTAURANT,Ramanathapuram,4.0
+495991,CHOSEN BIRYANI,"Kothrud,Pune",--
+495992,Tandoor Hut,Gaya,--
+496007,MADHAV BAKERY,"Indirapuram,Delhi",--
+496012,Maa Dosa Delight,"Kharkhana & Trimulgherry,Hyderabad",--
+496132,Mahi Juice,"Maninagar,Ahmedabad",--
+496154,Santusti Bhojanam,"Porur,Chennai",4.4
+496338,SATRAM BAKERY,Rohtak,--
+496471,Sai Saagar,"Electronic City,Bangalore",4.2
+496484,Super Chix,"NSP,Delhi",--
+496527,Fruitmall,"Aundh,Pune",--
+496570,Kolkata Roll Chinese Chaska 56 Dukan,"New Palasia,Indore",3.6
+496590,Ambika Family Restaurant,Faridabad,3.6
+496655,The Cafe Coffee Culture,"Viman Nagar,Pune",--
+496722,Momi'S Kitchen,"Adajan,Surat",--
+496824,McCafe by McDonald's,Vellore,--
+496844,Swaad Ek Parampara,"Bbd,Lucknow",--
+496851,Happy Momo Co.,Bikaner,--
+496937,GANGARAM MISTIWALA,"Lake Town,Kolkata",--
+497008,KBM Home Foods,"Governorpet,Vijayawada",--
+497158,MALABAR COCO,"Indirapuram,Delhi",3.8
+497196,The Momoz,Jodhpur,--
+497271,Scooptopia Ice Creams,Suryapet,--
+497565,Raita Fastfood,Balasore,--
+497768,Shri Balaji Chaat Bhandar,Rohtak,--
+497781,House of Wok,"Powai,Mumbai",--
+497783,Camdin Patisserie and Boulangerie,"Kirti Nagar,Delhi",--
+497820,Biryani & Free Masala Chas,"Magarpatta,Pune",--
+497929,Spices Eleven Multi Cuisine Restaurant,"Madhapur,Hyderabad",--
+498042,MOGAPPAIR FOOD CORNER,"Mogappair,Chennai",--
+498299,BUJJI HEALTHY FOOD CONCEPTS,"Kukatpally,Hyderabad",--
+498300,HOTEL HAJI INAYAT ULLAH,"Aminabad,Lucknow",3.9
+498394,Star biryani center,"Central Kolkata,Kolkata",--
+498440,WOW PIZZZA,Balasore,3.5
+498454,Floc For The Love Of Cake & Cafe,Bahadurgarh,--
+498498,Toro,"Malviya Nagar,Delhi",--
+498796,Snacks-O-Bar,"Vijay Nagar,Indore",--
+498822,Second wife restaurant,Jahanabad,4.1
+498915,De Bakkeriz,"Behala,Kolkata",--
+498952,SHRI GOKUL FAST FOOD AND DHABA,Muzaffarnagar,--
+499031,Dinesh sandwich,"Vashi,Mumbai",--
+499103,Mutta Chutney,Pondicherry,4.1
+499161,Slurpy Shakes,"Governorpet,Vijayawada",4.3
+499324,The Health Bowl,"Kothapet & Dilsukhnagar,Hyderabad",--
+499344,pizza point,"Medavakkam,Chennai",--
+499488,RR TIFFINS,Ramagundam,--
+499621,Shake&snacks.in,"Malviya Nagar,Delhi",--
+499679,Delhi roll club,"Bbd,Lucknow",--
+499682,Tony Cold Drink,"Laxmi Nagar,Delhi",--
+499987,Bread Box,"Governorpet,Vijayawada",3.7
+499988,Guru Snacks,Belgaum,--
+500011,Royal's Caters Food,"Aliganj,Lucknow",--
+500076,Mini Tiffin Bhavan,"Adyar,Chennai",--
+500145,The Mexican Tapas Bar - Gourmet Cloud Kitchen,Anand,--
+500412,Choudhary Chaap Corner,"Sector 15_FBD,Gurgaon",--
+500519,New Bajarangi Family Restaurant & Bar,North-goa,--
+500594,Shri Maruti Fast Food,Hubli,--
+500706,YOUR'S LOVER PIZZA,"Raj Nagar,Noida",--
+500735,Karan Ka Dhabha,Mehsana,--
+500765,Tuhin Bhojanalaya,Bagdogra,--
+500791,Desi Chinese,"Raj Nagar,Noida",--
+500931,Shekhar Non veg point,"Hazratganj,Lucknow",--
+500979,Chai Crush,Jabalpur,--
+501357,Binod Chinese,"Behala,Kolkata",--
+501458,The Momo Panda,"Wakad,Pune",4.3
+501598,BREAKFAST HOUR,"Aliganj,Lucknow",--
+501783,Food Feast Cafe,"Mahindra World City,Chennai",--
+501805,PIZZA BITE,"Powai,Mumbai",--
+501872,PIZZA COMPANY,"Powai,Mumbai",--
+502008,Tasty's,Jorhat,--
+502045,Monday Monkey's (m),Nellore,--
+502150,Mehfil Biryani by Zakir Khan,"Raj Nagar,Noida",3.5
+502185,THENIR VIDUTHI,"Velachery,Chennai",3.6
+502304,Sati Misthan Bhandar,Haldwani,--
+502328,Red chilli,Gokak,--
+502409,Cake Dilim,"Kadubeesanahalli,Bangalore",--
+502489,Manisha Bhel Panipuri Snacks Centre,"Kothrud,Pune",--
+502522,LA TRIO PIZZA,Bhusawal,--
+502567,BLR Fusion Kitchen,"HSR,Bangalore",--
+502655,HUNGERS HUB,"Governorpet,Vijayawada",--
+502818,Moms Kitchen,Budaun,--
+502956,Veggy Pizzaz,"Powai,Mumbai",--
+502961,My Bbq Saga,"Adajan,Surat",--
+503261,PUNJABI SWAG,"Dilshad Gardens,Delhi",--
+503301,Whyte Dairy Cafe - Milkshakes and desserts,"Mysore South,Mysore",4.6
+503313,KHANA KHAZANA,"Dilshad Gardens,Delhi",3.5
+503443,cafe 16,"Raj Nagar,Noida",--
+503471,HOT SPICY,"Kestopur,Kolkata",--
+503493,ND Cafe And Restro,Chandrapur,--
+503573,kelvin scale shakes,"Kadubeesanahalli,Bangalore",--
+503597,Zaika veg restaurant,Kannauj,--
+503673,KOLKATA KING ROLLS,"BTM,Bangalore",--
+503699,bhai kada biryani,Kumbakonam,--
+503718,King Baadshah Biryani,"Karappakam,Chennai",--
+503743,Milcalone icecreams,"Iyyapanthangal,Chennai",--
+503960,Eagle Boys Pizzeria & Cafe,"Pimple Saudagar,Pune",3.7
+503981,kebab chop,"Perambur,Chennai",--
+503983,Mehfil Biryani by Zakir Khan,"Rohini,Delhi",2.6
+504000,The Momo's Point,"Electronic City,Bangalore",--
+504159,paradise fusion,Bhopal,--
+504202,SANGAMESHWAR HOTEL,"Hadapsar,Pune",--
+504215,Champaran Meat,"Dwarka,Delhi",--
+504414,Awadh Biryanis,"Hadapsar,Pune",--
+504415,Maggie's Movement,"Whitefield,Bangalore",--
+504603,Punjabi Rasoi,"Rajouri Garden,Delhi",4.1
+504657,My Cafe,"Chukkuwala,Dehradun",--
+504722,Grill Boy,Phagwara,--
+504748,Andhra Gunpowder,"Kadubeesanahalli,Bangalore",4.1
+504766,Shiva S Food,"Akota,Vadodara",--
+504860,pizza n burger house,"Bibwewadi,Pune",--
+504896,Shobha's Kitchen,"Baner,Pune",--
+505048,WOW NOODLES JUNCTION,"Rajarhat,Kolkata",--
+505064,Mom Made Khana,Bokaro,4.3
+505118,Fit O F9,"sohna road,Gurgaon",--
+505182,Pizza Hut,"Maninagar,Ahmedabad",4.0
+505312,Elite foodies,"Mogappair,Chennai",3.8
+505526,MBA In Khichdi,"Attapur,Hyderabad",--
+505581,Burger Bhai,"Rohini,Delhi",--
+505603,Kebabs In Roll,"Bally,Kolkata",3.8
+505618,Zam Zam Biryani,Jagdalpur,--
+505648,GREEN SKY - THE ROOFTOP FAIMLY  RESTORENT,Banda,3.5
+505819,Hungama Biryani,"BTM,Bangalore",--
+505896,222 BACKYARD,"Dharampeth,Nagpur",--
+505973,Momo Monk,"Kadubeesanahalli,Bangalore",--
+506088,Flavours Bite,Raghunathpur,3.8
+506254,THE WOK MASTER,"Swargate,Pune",--
+506723,Bomb Momos,Noida-1,--
+506751,Food Courtyard,"Rohini,Delhi",--
+506760,Jenny's Brownies,"Manikonda,Hyderabad",--
+506836,Kesar Sweets,"Hathibarkala,Dehradun",--
+507078,GOLDEN BOWL BY HOTEL SS GRAND,"Aliganj,Lucknow",--
+507128,Gurdas Chicken Kinara,"Rohini,Delhi",--
+507162,The Dessert Zone,Varanasi,4.3
+507330,Nukkad Cafe And Restro,"Piplod,Surat",--
+507401,Lassi Corner,"Miyapur,Hyderabad",4.0
+507405,Bhavani Fast Food,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+507640,Juice Bunk,"Kukatpally,Hyderabad",--
+507809,Moms meals,Thrissur,--
+507817,Theni Cake Point,Theni,--
+507847,P .U.STEAMED FOOD MOMO HEALTHY .S . TASTY FOOD,"Kondhwa,Pune",--
+507903,AL- Arabian nights,"Ambattur,Chennai",--
+507945,Home Plate by EatFit,"Shivaji Nagar,Pune",3.7
+507969,The Burger Bro,Thanjavur,--
+508084,Midnight Tiffins,"Yeshwanthpur,Bangalore",--
+508169,Marc Brown Cake Shop & Bakery,Central-goa,--
+508187,Diler The Dhaba,Udaipur,--
+508247,M R PAKAVAN VALA,"Science City,Ahmedabad",--
+508349,Mehfil Biryani by Zakir Khan,"Greater Kailash 2,Delhi",3.4
+508448,TEST OF BEST,"Hinjewadi,Pune",--
+508464,China Belly By Wow! Momo,"Rajarhat,Kolkata",3.5
+508500,HOTEL AARA,Tirupur,--
+508557,GOLD STAR BAKERY,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+508689,SEONA,"Santoshpur,Kolkata",--
+508777,Fruits & Nuts,Varanasi,--
+509072,Baskin Robbins,"Khan Market,Delhi",--
+509087,Indie Republic,"Nanakramguda,Hyderabad",4.0
+509116,Delicious Center,"Hathibarkala,Dehradun",--
+509212,Food King,Dibrugarh,--
+509230,Drive In Dig In Foods,Bhavnagar,--
+509648,Delhi Grill,"Dharampeth,Nagpur",--
+509748,Concu,"Gachibowli,Hyderabad",4.2
+509934,Paratha Magic,"Viman Nagar,Pune",--
+509945,PARASRITI  BHOUJANALAY AND  FAST FOOD,Patna,--
+509973,Panchforon,"Garia,Kolkata",4.1
+510028,HAPPY HAKKA NOODLE,"South Chd,Chandigarh",--
+510097,Al Zahra Hyderabadi Biryani @99,"R.T. Nagar,Bangalore",1.8
+510345,The magic spice,"Magarpatta,Pune",--
+510441,CHILLOUT RESTRAUNT,"BTM,Bangalore",--
+510454,Pizza Zone,"Begumpet,Hyderabad",--
+510499,The Twister & More,"Vastrapur,Ahmedabad",--
+510541,Let s Smooch,"Koramangala,Bangalore",--
+510557,La Pino'z Pizza,"South Chd,Chandigarh",3.7
+510571,Mast chicken biryani house,"Yelahanka,Bangalore",--
+510581,Only Fresh Only Fruit- Icecreams,"Indiranagar,Bangalore",--
+510597,Jenny's Brownies,"HSR,Bangalore",4.8
+510707,Papa's Farm Fresh,"Mayur Vihar,Delhi",--
+510745,Canadian Sweet Corn,"Madhapur,Hyderabad",--
+510773,Chinese CLASSIC,"Mahadevpura,Bangalore",3.7
+510802,Oonu Ready,"Koramangala,Bangalore",--
+510894,WRAPS N MORE,"Tolichowki,Hyderabad",--
+511022,Alwar Biryani And Bowl,"Pimple Saudagar,Pune",--
+511055,Balaji Poli Bhaji Kendra,"Wakad,Pune",--
+511127,PINKEY SWEETS,"Ruby Area,Kolkata",--
+511186,Chinesh Bowl,"Magarpatta,Pune",--
+511220,Golden Bites,"Majestic,Bangalore",--
+511254,2 Brothers Food Sparks,"Zirakpur,Chandigarh",--
+511301,Le Arabia COMBOS,"JP Nagar,Bangalore",--
+511380,A BAKER'S CABANE,Varanasi,--
+511393,Bakingo,Rohtak,4.5
+511502,Empire Biryani & Caterers,"Villivakkam,Chennai",3.7
+511615,Hindu Bakers,Ajmer,--
+511639,Mothers Recipe,"Viman Nagar,Pune",--
+511690,Slurp Factory,"Marathahalli,Bangalore",--
+512008,CAKE STUDIO,Amritsar,--
+512052,Cake slice,"Laxmi Nagar,Delhi",--
+512446,"Oki Poki - Sushi, Dimsums & More","Kadubeesanahalli,Bangalore",--
+512479,Narayan Uppahar,"Himayath Nagar,Hyderabad",--
+512729,GRILL THEORY & A1 HOTEL,Aruppukottai,--
+512812,Shamaran home food,"Vadapalani,Chennai",--
+512852,New York Waffles & Dinges,"Arekere,Bangalore",4.8
+513115,Ruchir s Kitchen,"Porur,Chennai",--
+513270,Pizzaria.com,"Magarpatta,Pune",--
+513368,Pastas By Pizza Hut,"Kadubeesanahalli,Bangalore",3.8
+513396,NIGHT FOOD BIRYANI & KEBABS,"Vanasthalipuram,Hyderabad",--
+513474,ANKUR RESTAURANT,Haldwani,--
+513512,Cook 25,"Laxmi Nagar,Delhi",--
+513544,Miami waffles & Jawbreakers,Siliguri,4.6
+513734,The Garnet by Eat-A-Lot,"Magarpatta,Pune",--
+514062,24 Seven Tawa & Tandoor,"Rajouri Garden,Delhi",3.4
+514220,Chicken Caravan (Sec 13-17),Panipat,--
+514310,Amma Restaurant,"Dwarka Nagar,Vizag",--
+514377,Kebab N Curry,"Rohini,Delhi",--
+514390,Cafe Coffee Day,Kolar,--
+514493,King Of Spicy,"Chinar Park,Kolkata",--
+514511,Shawarma Street,"Raj Nagar,Noida",--
+514766,SOUTH KITCHEN,Sambalpur,--
+514836,New China Town,"Baner,Pune",--
+514966,Magical Khandeshi Spice,"Sinhgad Road,Pune",--
+514973,Hot Lee Chinese,"Koramangala,Bangalore",4.0
+515113,Bangerpet chats,Hassan,--
+515179,House Of Candy,"Rajouri Garden,Delhi",--
+515184,Italiano Pizza,Patna,3.5
+515209,Club Martini,"Vijay Nagar,Indore",--
+515327,Jamna's Sandwich & Coffee Shop,"PCMC,Pune",--
+515376,Jhankar Restaurant,"New Palasia,Indore",2.9
+515521,Green Chilli,Jorhat,--
+515552,Green Chilli,"Manasarovar,Jaipur",--
+515745,SHREE BHERUNATH FAST FOOD,Bhilwara,--
+515784,Ten Cafe,"PCMC,Pune",--
+515806,Ik Tea Cafeteria,"Old Delhi,Delhi",--
+515848,ThaliVa UP 16,Noida-1,--
+515909,MEET UR CHIC,"R.T. Nagar,Bangalore",--
+516064,Mr.Delicious,Mahbubnagar,--
+516072,Dalchini,"Aliganj,Lucknow",--
+516118,Nepali Momos,"Wakad,Pune",--
+516159,Food Corner,"Chattarpur,Delhi",4.1
+516248,Maharaja Restaurant and Cafe,Patna,--
+516275,BON VIVANT RESTAURANT,Gangtok,--
+516372,Chinese-52,"Bandra West,Mumbai",--
+516483,KINGS CHINESE SPECIALIST,"Dharampeth,Nagpur",--
+516492,Trimurti,"Narhe,Pune",--
+516684,GetAWhey - Healthy Ice creams.,"Banjara Hills,Hyderabad",--
+516693,Yummy Foods,"Kharadi,Pune",--
+516722,KOVAI SREE ANNAPOORNA TIFFINS,"Dwarka Nagar,Vizag",--
+516907,FOOD FUSION PIZZA,"Rajarhat,Kolkata",--
+516961,VAISHNAVI CLARKS INN,Deoghar,--
+517348,Amudhu Karuppatti Coffee,"Urapakkam,Chennai",--
+517379,Sohan's Garam Masala,"Raj Nagar,Noida",--
+517645,HOT & FASTO OM RUDHRA FAST FOOD,Salem,--
+517646,AL RAHIM BRIYANI & MARRIAGE CATERING SERVICE,Cuddalore,3.5
+517662,Biryani Darbar,Golaghat,3.7
+517690,Love maggi junction,Mathura,--
+517836,Great Indian thali,"Kumaraswamy Layout & Uttarahalli,Bangalore",--
+517876,Panda Momo,"Koramangala,Bangalore",4.3
+517911,DAILY BITES,"Alipore,Kolkata",--
+518064,Papa Louie's Pizza,"Bopal,Ahmedabad",--
+518158,CHICK BLAST,Tirupati,--
+518302,ROLLING PIN,Kottayam,--
+518525,Two Broke Guys,"Central Kolkata,Kolkata",--
+518548,BIRYANI  WALE,Adityapur,2.4
+518576,Krispp,"Kothapet & Dilsukhnagar,Hyderabad",--
+518613,The Waffle Hut,Pondicherry,--
+518624,Sri Sai Durga Food Center & Biryani Point,Nizamabad,3.4
+518788,Hotel Rau,"Warje,Pune",--
+518903,ASLIROLL,"Himayath Nagar,Hyderabad",--
+518940,Biryani Junction,"Kothrud,Pune",--
+518953,Kaka's Kitchen,"Greater Mohali,Chandigarh",--
+519109,TML- All Day Kitchen and Bar,"Bavdhan,Pune",--
+519118,JACK N LERRY CAFE,"Bibwewadi,Pune",--
+519125,SHAWARMA HOLIC,"Benz Circle and Auto Nagar,Vijayawada",--
+519171,Elite Kitchen,"Gachibowli,Hyderabad",4.3
+519172,Harji Vaishno Dhaba,"Uttam Nagar,Delhi",--
+519375,Just Bake,"Kammanahalli/Kalyan Nagar,Bangalore",--
+519387,FIVE STAR CHICKEN,Chidambaram,--
+519432,Chennai Kulfi,"Medavakkam,Chennai",--
+519515,Canteen Central by Eatfit,"Arekere,Bangalore",--
+519561,Ambur Bismillah Biryani,"R.T. Nagar,Bangalore",--
+519598,Cake on way,"Kirti Nagar,Delhi",--
+519632,JUSTBAKE-cakes & desserts,"Nanakramguda,Hyderabad",--
+519641,SRI ANDHRA PULAV.COM,"Ameerpet,Hyderabad",3.9
+519759,Yellow Munchies,"Gomti Nagar,Lucknow",--
+519961,YA SHEIKH CAFE,"Himayath Nagar,Hyderabad",--
+520003,Sunset Desire,"Gomti Nagar,Lucknow",--
+520019,Irish pastries,"Battarahalli,Bangalore",--
+521071,BUBBLES BURGERS & CAFE,Nagercoil,--
+521077,BIA BRISHTI,"Salt Lake,Kolkata",--
+521117,Domino's Pizza,Hoshiarpur,--
+521236,TREATS OF DESSERT  EAT HEALTHY,"Indirapuram,Delhi",--
+521245,Chinese Court,"Wakad,Pune",--
+521418,Thickshake Zone,"Ameerpet,Hyderabad",--
+521423,FUSSION RESTAURANT,Patna,--
+521742,Royal Bawarchi,"Nizampet & Pragathi Nagar,Hyderabad",--
+521871,MAXXSAN ENTERPRISES,"Madipakkam,Chennai",--
+521913,Tummy Junction,"Greater Mohali,Chandigarh",--
+522084,Desi Dera,Gondal,--
+522109,Belly Fire Extinguisher,Gondal,--
+522185,THE BACKBENCHERS CAFE & FAMILY RESTAURANT,Shahjahanpur,2.8
+522293,Cafe Insta,Patna,4.3
+522305,FUNKY FRIED CHICKEN,"Zirakpur,Chandigarh",--
+522366,Shahi Darbar,Cuttack,--
+522439,CAKE HOME BY RAJPAL,Jodhpur,--
+522491,Zwarma - Sanjaynagar,"Sanjay Nagar, New BEL Road,Bangalore",--
+522503,ROMS PIZZA,Hapur,3.8
+522574,Chicken By Punjab,"Dilshad Gardens,Delhi",--
+522607,GRILL N CHILL,Cherthala,4.0
+522714,The mini Punjab hub,Mansa,--
+522730,Shivtej Mocktail House,Ratnagiri,--
+522777,LUCKY FOOD COURT,"Miyapur,Hyderabad",--
+522788,Sher a Punjaab Legendry Since 1979,"Laxmi Nagar,Delhi",--
+522835,New Punjabi Jhataka Chicken Biryani,Rudrapur,--
+522856,Bombay Kulfi,"Velachery,Chennai",4.5
+522859,Janta Chicken House,"Dilshad Gardens,Delhi",--
+522905,Babblu's Duct Out,Namakkal,--
+522931,Doon Bakers,"OMR Navalur,Chennai",4.5
+522967,CHAKUM CHUKUM,"Chinar Park,Kolkata",--
+522986,FnP Cakes N More,"Dilshad Gardens,Delhi",--
+523059,Hotel Karaikudi chettinadu,"Poonamallee,Chennai",3.5
+523075,Chai waale,"Madipakkam,Chennai",4.5
+523130,Artiste - Handcrafted Ice cream,"Chattarpur,Delhi",--
+523161,HOMIES CAFE RESTAURANT,Guna,--
+523197,DILLI WALE,"Laxmi Nagar,Delhi",--
+523231,Rosaiah Dosa center,Kadapa,3.6
+523487,Anjali cream 'n' nuts Sairam foods,Tadepalligudem,3.3
+523526,Lucky Fast Food,"Chandkheda,Ahmedabad",--
+523599,The Mexican Food On Wheels,Valsad,--
+523855,AHA BIRYANI PLAZA,"Kukatpally,Hyderabad",--
+523955,HARI'S KITCHEN,"Jadavpur,Kolkata",--
+524288,Desi Paranthe Aur Chai,"South Mohali,Chandigarh",--
+524337,The Sentient Cafe,"Indira Nagar,Lucknow",--
+524439,Sardar G Family Restaurant,"Rajouri Garden,Delhi",4.3
+524477,KRUSHNA PARATHA AND MORE,"Baner,Pune",--
+524520,Pizza Galaxy,"Viman Nagar,Pune",--
+524551,AK's Chinese Corner,"Bibwewadi,Pune",--
+524604,La Mia,"Lajpat Nagar,Delhi",--
+524613,DIMSUM (MOMO) EXPRESS,"Baner,Pune",4.4
+524916,CHASKA MASKA,"Bbd,Lucknow",--
+524957,The momo co.,Bahraich,--
+525164,HOTEL ETERNITY,"Old Palasia,Indore",--
+525195,CAFE ASIA,"Sai Baba Colony,Coimbatore",4.0
+525340,Tana Tan Chat Point,"Indiranagar,Bangalore",--
+525364,Urban Tapri,"Mayur Vihar,Delhi",--
+525394,Swadist Corner,Patna,--
+525452,Momo Guy,"Vashi,Mumbai",4.0
+525507,Mom's Fitness Cafe,Patna,--
+525611,Annapurneshwari Darshini,Hubli,--
+525813,Cafe 9,"Kirti Nagar,Delhi",--
+525867,NARUNJSUVAI BIRIYANI,Pondicherry,3.8
+526073,Buddie's Briyani,"Arumbakkam,Chennai",--
+526341,BUBAI WATER SUPPLY,"Thakurpukur,Kolkata",--
+526518,Trendy # Pizza,"Old Gurgaon (Zone 6),Gurgaon",--
+526551,BASURI BAR AND RESTAURANT,"Matunga Wadala,Mumbai",--
+526555,Mega Biryani,"Kanakapura Road,Bangalore",--
+526678,ThirstySoulsBySd,Kanpur,--
+526853,Prajapati Foods,Jamnagar,--
+526858,Chef Hands Kitchen,Manjeri,--
+526906,Tandoori adda,North-goa,4.1
+527001,Chai Hukka Bar,Sagar,--
+527176,CHICK AND QUICK SNACKS,Satara,--
+527235,7 DAYS KITCHEN,"Kadubeesanahalli,Bangalore",--
+527277,The Spicy Affair,Samastipur,--
+527304,Wow Pork,Siliguri,--
+527436,Fried 69,"Jadavpur,Kolkata",--
+527607,Paratha Box,"Greater Kailash New,Delhi",--
+527839,The Ministry Of Rolls,"Bhawar Kuan,Indore",3.7
+528043,Mithai Express,"Wakad,Pune",--
+528175,Wians House Orchid Restaurant,Siliguri,--
+528229,Mr Cake King,"Aliganj,Lucknow",--
+528275,MAGIC COFFEE CUP,"Mahindra World City,Chennai",--
+528300,A ONE DISTRIBUTORS,"Kalamassery,Kochi",--
+528324,Tashi Cafe,"Jubilee Hills,Hyderabad",--
+528441,Om Restaurant,Durgapur,3.5
+528475,Yam Yam Cake Story,"Laxmi Nagar,Delhi",--
+528485,Ludhiana Pizza,"Dugri,Ludhiana",--
+528532,Coffee Dhaba,"Mayur Vihar,Delhi",--
+528607,Dostea Cafe,"Maninagar,Ahmedabad",--
+528720,CYBER FOOD,"Laxmi Nagar,Delhi",--
+528744,Hayat Biryani,Durgapur,--
+528819,R & G Restaraunt Coolbar And Food Services,"Avadi,Chennai",--
+528892,Chai 19,"Kondhwa,Pune",--
+529173,SELAM SPECIAL THATTU VADAI SET,Ramanathapuram,--
+529334,Paratha Express,"Chattarpur,Delhi",--
+529444,momos chef,"Wakad,Pune",--
+529450,Rajmindir Ice Cream,"PCMC,Pune",--
+529549,Maa Ki Khichdi,"Bopal,Ahmedabad",--
+529817,House of Mexican - Food Orbit,"Bopal,Ahmedabad",--
+529967,WellnessOn- Nutritionist Crafted Healthy Food,"Lingampally & Nalagandla,Hyderabad",--
+530329,The Night Food Junction,"Bhawar Kuan,Indore",--
+530466,AAPLI SPACE,"Nigdi,Pune",--
+530656,R B Dhosa,"GOTA,Ahmedabad",--
+530682,Cake Korner Bakery & Cafe,"Old Palasia,Indore",--
+530757,Shake Junction,Ajmer,--
+530766,S Kumar Samosewale,Palampur,--
+530924,GIRISH KITCHEN,"Attapur,Hyderabad",--
+530932,PATTUKOTTAI MESS,"Royapettah,Chennai",--
+530951,Rangoli Ice Cream,Morbi,--
+530997,Mr. Tandoor,Hisar,--
+531039,Mainlane 13,"Chandkheda,Ahmedabad",--
+531106,Pizza Box,Rohtak,--
+531108,Mom's Touch,"Behala,Kolkata",--
+531202,Super Starters,"Benz Circle and Auto Nagar,Vijayawada",--
+531205,The Heaven,Nandyal,--
+531232,One o One,Jammu,--
+531267,TARA MAA RESTAURANT,"Ruby Area,Kolkata",--
+531493,Gupi bagha multicuisine cafe,"Rajarhat,Kolkata",--
+531595,Adityaa Inn veg & non-veg family restaurant,Dhar,--
+531736,Mumma's Kitchen,"Wardha Road,Nagpur",--
+531808,A-One Taj Biryani House,"Naktala,Kolkata",--
+531841,Jashn Restaurant,Aurangabad,--
+531988,Skyhigh by Clarks Inn,"Yelahanka,Bangalore",--
+532019,PARATHE WALA,"Howrah,Kolkata",--
+532033,Gabbu Wadapav,"Wakad,Pune",--
+532075,THE BEST DONNE BIRIYANI,"JP Nagar,Bangalore",--
+532150,HOTEL JEGAS (New Mother's Kitchen),Kovilpatti,--
+532167,Desi Paratha Gali,"Kammanahalli/Kalyan Nagar,Bangalore",--
+532423,THE KITCHEN RESTAURANT,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+532448,VARAD PAVBHAJI,"Bhosari,Pune",--
+532552,Food Corner,"Maninagar,Ahmedabad",--
+532623,Food Hunt,Tirupur,--
+532682,THE ANANDAM,Motihari,--
+532758,Non Stop Pizza,"Mayur Vihar,Delhi",--
+532824,Gopalpur Highway Dhaba,Berhampur,4.0
+532911,Bong Food Fire,"Dumdum,Kolkata",--
+533023,Shri Ram Anurag Restaurant,Kanpur,--
+533063,AFC (AFC IN TOWN,Thiruvarur,--
+533104,THE BELGIAN CAKE,"Aundh,Pune",--
+533117,Sardara Di Chaap,Noida-1,--
+533244,J P R IN AAHARAM,Dindigul,4.7
+533267,ADG AQUA,"Thakurpukur,Kolkata",--
+533368,STAR AMBUR DUM BIRYANI,"BTM,Bangalore",--
+533614,YOUNG THEKKA,"Zirakpur,Chandigarh",3.7
+533775,Crown Cafe,"Kondhwa,Pune",--
+533776,The Factory Kitchen,Kanpur,--
+533859,AB's Kitchen,Jorhat,--
+533937,Bocca Lite,Bhubaneswar,--
+534102,Nice Food Zone,Eluru,--
+534213,HOTEL TAJ PALACE DUM BIRIYANI,"CV Raman Nagar,Bangalore",--
+534218,AASHI AAHAR JUNCTION&FAST FOOD,"Zirakpur,Chandigarh",--
+534263,Charvi's,"Arekere,Bangalore",--
+534380,M3 Cafe & Restaurant,Faizabad,--
+534403,MADHURA ENTERPRISES,Tiruvannamalai,--
+534426,Star Light,Sikar,--
+534467,Big Bite Sweets & Cafe,Bhiwadi,--
+534516,TIRUPATI CAKE PALACE SWEETS AND NAMKEEN,Patna,--
+534531,ZAIQAA THE TASTE OF  TRADITION,"Vashi,Mumbai",--
+534677,HIDDEN TASTE,"Viman Nagar,Pune",--
+534997,JANTA TEA COMPANY,"South Tukoganj,Indore",--
+535031,Choukhat Fast Food Corner,Narsinghpur,--
+535325,The Big Pizza Story,Balasore,--
+535393,Rolls Karvaan,Bikaner,--
+535443,KHANA Khazana.com,Orai,--
+535545,The Inside Cafe,"Panchkula,Chandigarh",--
+535564,KAKA'S HOTEL,Kolhapur,--
+535592,Garvaa Biryani,"Narhe,Pune",3.2
+535611,SANIAS TIFFIN SERVICE,"Narhe,Pune",--
+535989,JFC (Jishnu Fried Chicken),Tuni,--
+536110,CHEESE STORIES,Muktsar,4.7
+536245,Kafe Kebab,Jaunpur,--
+536300,Biryani Zaika,"Punjabi Bagh,Delhi",5.0
+536302,Thali Factory,"GOTA,Ahmedabad",--
+536365,Early Bird Cafe,Panipat,--
+536386,Protiens & Herbs,Panipat,--
+536516,Famous Aamlet Hotel And Restaurant,Nadiad,--
+536560,China Hurt,"Kharadi,Pune",--
+536569,Prince Chhole Bhature,"Vijay Nagar,Indore",--
+536650,FRESH CAFE,"Gandhipuram,Coimbatore",--
+536800,SLOW FOOD,"Zirakpur,Chandigarh",3.9
+536820,Chinese & king,"Kadubeesanahalli,Bangalore",--
+536824,Flirt With Spices,"Whitefield,Bangalore",--
+536871,SWEET & SPICE SNACKS POINT,Dharmapuri,--
+536892,Foods Around The World,"Sector 15_FBD,Gurgaon",--
+537019,Briyani Kadai,"OMR Navalur,Chennai",--
+537297,Sacred Shawarma,"Nanakramguda,Hyderabad",3.5
+537342,N M Chicken Shawarma,Bardhaman,--
+537397,MAYURI HOTEL - PURE VEG,Proddatur,--
+537637,GS RESTAURANT,"Urapakkam,Chennai",--
+537758,Iceberg Organic Icecreams,"Shivaji Nagar,Pune",--
+538018,Iceberg Organic Icecreams,"N A D,Vizag",--
+538345,Fast & Fresh,Begusarai,--
+538424,Enter The Dragon,"Manikonda,Hyderabad",--
+538454,HOTEL SUSWAD,"Bibwewadi,Pune",--
+538481,Captain Cook,"Ameerpet,Hyderabad",3.8
+538498,TKT Restaurant,"Aliganj,Lucknow",--
+538523,The Brooklyn Creamery - Healthy Ice Cream,"Mysore South,Mysore",--
+538597,Pegs and Pints,"Malviya Nagar,Delhi",--
+538609,Great Indian Khichdi by EatFit,"Mayur Vihar,Delhi",4.3
+538667,VEGGIE TABLE,Nagercoil,--
+538835,Kingdom Biryani,"South Chd,Chandigarh",--
+538894,Indian Tandoori Vs Chinese,"Dwarka,Delhi",--
+539059,Tasty delight,"Kukatpally,Hyderabad",--
+539072,Mayur Sweet Mart,Latur,--
+539089,Coolhad Katta Cafe,"Mulund,Mumbai",--
+539353,GIRMIT AJJA,"BTM,Bangalore",--
+539620,Gateway cafe,"Yelahanka,Bangalore",3.5
+539648,CHOWDHURY'S KITCHEN,"Dumdum,Kolkata",--
+539665,Hydrate - Juices & More,"sohna road,Gurgaon",4.9
+539828,FOOD SINGH - THE PUNJAB TASTE,"Rajouri Garden,Delhi",--
+539884,The Real Foods,"Santoshpur,Kolkata",--
+539885,BAMBO TREES MAREDUMALLIS BAMBO  CHICKEN,"Kukatpally,Hyderabad",--
+539960,BOX 18,"Old Palasia,Indore",--
+540010,London Pizza,"Rajouri Garden,Delhi",--
+540351,SEI DURGAPARAMESHWARI JUICE AND CONDIMENTS,"Central Bangalore,Bangalore",--
+540413,Cafe Durga - Wadia College,"Koregaon Park,Pune",--
+540512,The Taste Of Haveli,"Rohini,Delhi",--
+540514,The Punjabi Chaap Corner,"Rohini,Delhi",--
+540598,Ching Chong Fast Foods,"Kothrud,Pune",--
+540626,Tea On,"Madhapur,Hyderabad",--
+540717,LAHYA FOODS,"Marathahalli,Bangalore",--
+540820,THE NAGPUR VINTAGE,"Nandanvan,Nagpur",--
+540869,Hodophile,"Akota,Vadodara",--
+540917,Its Burger Time,Amritsar,--
+541026,GUMMBAA FOOD RESTO,"Kammanahalli/Kalyan Nagar,Bangalore",--
+541148,GWALIOR PAWBHAJI,Rajnandgaon,--
+541251,HUNGRILL FOOD CENTRE,"Jadavpur,Kolkata",--
+541285,Punjabi Dhaba,"Kharadi,Pune",--
+541400,Happy Sardar,"Indiranagar,Bangalore",--
+541433,Sushi Junction,Bikaner,--
+541576,Good Food Good Mood,"Kothrud,Pune",--
+541631,Khana or Khelana,Bikaner,--
+541657,OPEN TERRACE RESTAURANT,"Raj Nagar,Noida",--
+541834,Try It,"Ambattur,Chennai",--
+542231,Vaibhav Restaurant,Bhopal,--
+542244,Sanjha Chulha Pure Veg Restaurant,"Sector 15_FBD,Gurgaon",--
+542353,The Dessert Zone,"Indirapuram,Delhi",4.2
+542523,Taco Bell,"Panampilly Nagar,Kochi",3.8
+542649,ZAZA 22 Spice Biryani,"Sinhgad Road,Pune",--
+543082,The Flavour Restaurant,Gorakhpur,--
+543318,ALAGAPPA CHETTINADU RESTAURANT,"Urapakkam,Chennai",4.0
+543385,PARATHALAND,"Sector-14,Gurgaon",--
+543455,Momo Point,Haldwani,--
+543668,INESA PASTAZ,Meerut,--
+543700,CHAI BAR,"Bhawar Kuan,Indore",--
+543810,PARATHA AND MAGGI KING,"Rajarhat,Kolkata",--
+543875,Bakers fun  Arundelpet,Guntur,--
+543917,Miami Shakes & More,"CV Raman Nagar,Bangalore",--
+543969,A One Bakery,Udaipur,--
+544149,Frankie's,Dibrugarh,--
+544561,SAGAR FOODS,"Bavdhan,Pune",--
+544604,MILESTONE REFRESHING ZONE,Neyveli,--
+544840,SoGo : Sandwhich on Go,"Piplod,Surat",--
+544903,Drishti food corner,"Sadar,Nagpur",--
+545132,ROTI SHOTI,Varanasi,3.9
+545180,Havmor Vepery,"Purasawalkam,Chennai",--
+545234,Pt Punjabi And Chinese,"Maninagar,Ahmedabad",--
+545375,Namma Vettu Biriyani,Kadayanallur,--
+545388,Rich Tandoor And Kabab,"Baner,Pune",--
+545558,THE DONER CAFE,"Jadavpur,Kolkata",--
+545652,The Biryani King,"Old Gurgaon (Zone 6),Gurgaon",--
+545724,Laila's Kitchen,"Central Kolkata,Kolkata",--
+545727,New Sitara Grand,Tadepalligudem,3.8
+545755,99 @ Biryani,"Hadapsar,Pune",--
+545875,HOTEL SAHO,Rajapalayam,--
+545974,Red Chopstick,"Garia,Kolkata",--
+546037,Sri Sai Srinivasa Restaurant,"George Town,Chennai",--
+546074,HUNGER@99,"Jadavpur,Kolkata",--
+546154,Shock 99,"Narhe,Pune",--
+546158,A-one Cake Cafe,Sri-ganganagar,--
+546238,FOOD BUGGY,"Panchkula,Chandigarh",--
+546308,Mr Tandoor,Bikaner,--
+546373,Shanghai Kitchen by Kitchen Hotspot,Meerut,4.6
+546560,Hotel Friends Food Court,"Perambur,Chennai",3.7
+546583,Kylin Experience,Noida-1,4.7
+546682,SEZWAN CHINESH,"Narhe,Pune",--
+546838,Mayka Food Palace,Meerut,--
+546858,Chicken Day,Varanasi,--
+546860,Zaika The family restaurant,Gorakhpur,--
+546935,Apni Rasoi,Faridabad,--
+546949,HOTEL SHREE CHAMUNDEESWARI,"Egmore,Chennai",4.2
+546962,ROYAL PIZZA,Noida-1,--
+546973,Hotel Abhishek,"Bibwewadi,Pune",--
+547002,Honeypark Restaurant,"Adajan,Surat",--
+547200,Peppy Parathas & Rolls By Chai Point,"Kothapet & Dilsukhnagar,Hyderabad",--
+547307,Chai Sutta Bar,"Chandkheda,Ahmedabad",--
+547418,Muradabadi Chicken Biryani,Jhansi,--
+547483,High Me Up,Bhubaneswar,--
+547502,The Biryaniwala,Berhampore,--
+547530,Anand Sweets and Savouries,"Manikonda,Hyderabad",4.4
+547541,Madhuram Multicuisine Takeaway,Srikakulam,--
+547606,eat n joy,"Ganeshguri,Guwahati",--
+547629,JASHN E PUNAJB,Ratnagiri,--
+547631,RAJADHANI CAFE,"Basaveshwaranagar,Bangalore",--
+547656,Rajesh Chat Bhandar,"Raj Nagar,Noida",--
+547741,Punjabi Zaika,"Rajouri Garden,Delhi",--
+547809,THEOBROMA,"Himayath Nagar,Hyderabad",4.3
+547883,Cheese Burst Kingdom,"Mahindra World City,Chennai",--
+547989,MEHAR'S KUKKAD SHUKKAD,"Manasarovar,Jaipur",--
+548024,FondUs,"Avadi,Chennai",4.5
+548075,Yummpys,"Vanasthalipuram,Hyderabad",--
+548141,D ASIAN KITCHEN,"Vashi,Mumbai",--
+548151,Kaka Halwai Sweet Center,"Wakad,Pune",--
+548421,Gen X Cafe,"Burrabazar,Kolkata",--
+548437,BIRYANI BITE,"Panchkula,Chandigarh",--
+548504,PALOODA THE CHAAT BUSTER,Kannur,--
+548537,Unmarried Kitchen - Value Meals and Combos,"Mayur Vihar,Delhi",4.6
+548603,DESERT SHAWARMA,Namakkal,--
+548648,Apna Cafe,Allahabad,--
+548680,Quik Bite,"Malviya Nagar,Delhi",--
+548685,Sugardaddy Bistro,"Bandra West,Mumbai",--
+548694,Madras Meal Company,"Wagholi,Pune",--
+548713,Madras Meal Company,"Narhe,Pune",--
+548736,Stop N Joy,"Rajarajeshwari Nagar,Bangalore",--
+548762,Kute's cafe,"Bhosari,Pune",--
+548882,Krishva Dosa Zone,Morbi,--
+549106,Egg Donalds,"Vastrapur,Ahmedabad",--
+549127,Minus 30,"Indiranagar,Bangalore",5.0
+549237,Muri Bhoj,"Howrah,Kolkata",--
+549377,Nfc food funda,"Central Kolkata,Kolkata",--
+549447,SIP N BITE,Mancherial,--
+549493,Dilli wala pav bhaji & chaap,"Gomti Nagar,Lucknow",--
+549617,Short Order,Ranchi,1.6
+549638,Hungry bunny momos,"Electronic City,Bangalore",--
+549639,Shri Krishna Chatt Corner,Alwar,--
+549675,THENI SANTHI UNAVAGAM,Theni,--
+549814,Chinese Karkhana,"Kharadi,Pune",4.0
+549951,Rangoli Foods,Jhansi,--
+550029,Shakes&bites,"North Mohali,Chandigarh",--
+550539,MBA In Khichdi,"GOTA,Ahmedabad",--
+550545,Rajasthan Guest House,"Burrabazar,Kolkata",--
+550549,Maa Ki Khichdi,"GOTA,Ahmedabad",--
+550574,Hungry Point,Phagwara,--
+550751,CHIKN N GRILL,"Benz Circle and Auto Nagar,Vijayawada",--
+550854,Chai space,"Electronic City,Bangalore",--
+550989,HARISH NAMKEEN,Bhopal,--
+551060,ICE TASTIC,"Perambur,Chennai",--
+551164,Maharaj Chinese Centre,"Magarpatta,Pune",--
+551191,Fountain Family Restaurant,"Shivaji Nagar,Pune",--
+551192,Habibi Foods,"Paldi & Ambawadi,Ahmedabad",--
+551276,ULTRA BIRIYANI PARADISE,"JP Nagar,Bangalore",--
+551346,What A Sandwich!,"Himayath Nagar,Hyderabad",--
+551432,Laxmi Misthan,"GTB Nagar,Delhi",--
+551459,24 carat juice centre,Jhunjhunu,--
+551895,Am 2 Pm,Morbi,--
+551928,USTAV RESTAURANT,"Bhosari,Pune",--
+551992,LAZEEZZ,"Greater Mohali,Chandigarh",--
+552020,AKHTYAR BAKERY,"South Mohali,Chandigarh",--
+552103,Rolling Over Rolls,"GTB Nagar,Delhi",--
+552289,Chicken Bites,"Bhawar Kuan,Indore",--
+552293,Pizza King,"Zirakpur,Chandigarh",--
+552353,Anya's Paratha,"Malviya Nagar,Delhi",--
+552397,Chim Soy,"Malviya Nagar,Delhi",--
+552430,Garvaa Biryani - Sasane Nagar,"Hadapsar,Pune",--
+552435,Agrawal Kachori,"Vijay Nagar,Indore",--
+552552,Catch @ ECR,"ECR-Kottivakkam,Chennai",--
+552598,TULJA MATA CHINESE CENTER,"Nandanvan,Nagpur",--
+552672,Parth Kitchen,"Pimple Saudagar,Pune",--
+552810,Biryani King,"Hadapsar,Pune",--
+552960,R chandra kitchen,Sitapur,--
+552966,Box@69,"Bavdhan,Pune",--
+553001,BAKE LAND,Kottayam,--
+553206,KASHYAP CHAAP,Bahadurgarh,--
+553321,Fresh Pizza House,Faridabad,--
+553434,Radha Coffee,"Bibwewadi,Pune",--
+553638,AJMIR HOTEL,Perinthalmanna,4.2
+553894,SONU SOYA CHAAP(SONU CHAT POINT),Faridkot,--
+553967,Le Chef Restaurant,"Laxmi Nagar,Delhi",--
+553974,A-one Muradabadi Chicken Corner,"Sector-14,Gurgaon",--
+553999,Mannat Bakers,Adityapur,--
+554019,NEW BISMILLAH CATERERS,"Airoli,Mumbai",--
+554032,Aroma Cafe & Restaurant,"Electronic City,Bangalore",--
+554059,Rads Everyday,Solan,--
+554362,Swat Pizza,"Malviya Nagar,Delhi",--
+554412,Lalaji Dilliwale,Valsad,--
+554513,Continental Chai Cafe,"Dwarka Nagar,Vizag",--
+554514,Cake ADDICT,"Greater Kailash 2,Delhi",--
+554563,Wok Upto Wok,Kanpur,4.6
+554579,CAKE POINT,"Hinjewadi,Pune",--
+554819,food plus,Agra,--
+554841,Delhi 007,"Dugri,Ludhiana",--
+554976,Marina nagaraj Kulfi,"Mylapore,Chennai",--
+555022,Fb Cakes,"Banjara Hills,Hyderabad",--
+555030,GetAwhey,"Wakad,Pune",--
+555119,Just Bake - Cakes & Desserts,"Vanasthalipuram,Hyderabad",--
+555197,Great Burger Bar,Halol,--
+555228,Johri Kebab Junction,"GTB Nagar,Delhi",--
+555266,VIVA LA ITALIA,"Rajarajeshwari Nagar,Bangalore",--
+555272,MOMOS & MAYO,Varanasi,--
+555400,CHINA XPRESS,"Kondhwa,Pune",--
+555539,Kunal Vadapav Center,"PCMC,Pune",--
+555570,Mr.Cafee,Tanuku,--
+555663,DM Food Corner,"Ganeshguri,Guwahati",--
+555666,Kolkata Ashirbad Biryani,Bardhaman,--
+555724,PAPA'S GRILL,Roorkee,--
+555846,Lalajee,"Raj Nagar,Noida",--
+555883,VANIS CREATIVE BAKERS,Tirunelveli,--
+555934,Kailas Misal House,"PCMC,Pune",--
+556038,Lazza Premium Gold Ice Creams,Kottayam,--
+556066,Kwality Walls Frozen Dessert and Ice Cream Shop,Bhiwani,--
+556120,Bowl Time,"Dumdum,Kolkata",--
+556185,Sailaja Restaurant And Bar,"Abids & Koti,Hyderabad",--
+556186,Shasri Home Foods,"Manikonda,Hyderabad",--
+556238,Golden Family Restaurant,"Banjara Hills,Hyderabad",--
+556331,SENDUR SARAVANA BHAVAN,"Bavdhan,Pune",--
+556534,THE FOOD ZONE,"South Chd,Chandigarh",--
+556541,Amul Ice Cream Parlour,Vellore,--
+556610,GARAM MASALA FOODCOURT,"Vanasthalipuram,Hyderabad",--
+556698,JO S LANDMARK HOTEL,"Saravanampatti,Coimbatore",--
+556760,Chefs Kitchen,Raipur,3.9
+556777,SAI CAKES & SWEETS,Tirupur,--
+556982,Om bikaneri sweets,"Dwarka,Delhi",--
+557118,Taste Me,Bardhaman,--
+557161,Arya Chaat & Fast Food,"Bandra West,Mumbai",--
+557204,V Go Nuts,"Frazer Town,Bangalore",--
+557351,We Idliwale,"Kondhwa,Pune",--
+557387,Govindas Restaurant,Noida-1,--
+557393,SHALIMAR RESTAURANT,"Gandhibagh,Nagpur",--
+557400,Waffle Palace,Junagadh,--
+557503,Cafe House Reeka,"Kothrud,Pune",--
+557507,ENGINEER'S DOSA,"Kharadi,Pune",--
+557544,Pizza Master,"Banjara Hills,Hyderabad",--
+557554,Grill A Burger,"Greater Kailash 2,Delhi",--
+557581,First Call,Ranchi,4.4
+557607,Vaishnav Food,"Piplod,Surat",--
+557608,Kshatriya biryanis,"Madhapur,Hyderabad",--
+557701,Angel Kitchen,"Indiranagar,Bangalore",--
+557840,BIRIYANI MAHAL,"Magarpatta,Pune",--
+557862,KENCHAPPAS KITCHEN,"Rajarajeshwari Nagar,Bangalore",--
+557870,MADURAI MANI YIN ETTAM SUVAI,Trichy,--
+557925,Meal Scout,"Vashi,Mumbai",--
+558037,Rajbhog Restaurant,"Vijay Nagar,Indore",--
+558215,Kurry Kingdom,"GTB Nagar,Delhi",--
+558258,Chinese Buddy,"Greater Kailash 2,Delhi",--
+558263,Maggi Point,"Panchkula,Chandigarh",--
+558283,The Master Fast Food Centre,"Ashok Vihar,Delhi",--
+558319,BABBU MEAT WALA,Kanpur,--
+558341,De Royale Spice restaurant,"Mahadevpura,Bangalore",--
+558347,Pizza Corners,"Marathahalli,Bangalore",4.0
+558353,Taste Of Bihar,"Kumaraswamy Layout & Uttarahalli,Bangalore",--
+558358,DESI CHINESE FAST FOOD HUB,Kanpur,--
+558575,FRESH SUGARCANE,"BTM,Bangalore",--
+558614,Eva's pizza,"Indirapuram,Delhi",--
+558706,Desi Thaat,Meerut,--
+558975,geeta ka hot pizza,"Greenfields_FBD,Gurgaon",--
+559014,Aice Cake,Kozhikode,--
+559055,AROMA GRILL AND LIQUIDS,"Vashi,Mumbai",--
+559127,Sairam tiffins,Eluru,4.2
+559138,CHAI SUTTA BAR,"Royapettah,Chennai",--
+559160,Kolkata Foods,"BTM,Bangalore",--
+559172,Dattakrupa Veg And Non-veg Chinese,"Hadapsar,Pune",--
+559602,DIYA ORGANIC N NATURAL,"Mylapore,Chennai",--
+559605,Shaan e punjab,Bhilwara,--
+559851,999 dosa,"Dwarka Nagar,Vizag",--
+559937,Tummy Full,Amritsar,--
+560079,The Cafeteria,"Lake Town,Kolkata",--
+560160,Maheru's Homemade Food,"Dwarka,Delhi",--
+560205,Rasoi Darbaar,Gandhidham,--
+560246,SPICY FOODS,"Vadapalani,Chennai",--
+560333,POOJA LAWN AND RESTAURANT,Solapur,--
+560398,Mirapakai Restaurant,Vizianagaram,--
+560484,Bombay A-one Bhatiyara,Anand,--
+560531,Shri Krishna jalpaan greh,"Dwarka,Delhi",--
+560547,99rs Store,Chittoor,--
+560755,Kekiz,Jammu,--
+560917,ANY TIME CAKE POURLER,Varanasi,--
+560919,PRATHMESH CHINES AND PAV BHAJI CENTER,Solapur,--
+561057,Cafe 702,"Vasai,Mumbai",--
+561084,Cake Adict,"Lingampally & Nalagandla,Hyderabad",4.8
+561116,Shegaon Kachori Center,"Wakad,Pune",--
+561130,PUNERI DARBAR,"Wakad,Pune",--
+561131,LASSI SHOP,"Dharampeth,Nagpur",--
+561264,Baskin Robbins Happyness Shakes,"Kammanahalli/Kalyan Nagar,Bangalore",--
+561385,Ashik Bhai Biryani,"Royapettah,Chennai",--
+561390,Havmor Ice creams,"Kammanahalli/Kalyan Nagar,Bangalore",--
+561485,Harshit Tea Center,Mansa,--
+561532,Shanghai Chinese Food,"Laxmi Nagar,Delhi",--
+561586,IN HOUSE KITCHEN,"Kothapet & Dilsukhnagar,Hyderabad",--
+561599,Spice Nyce,"Iyyapanthangal,Chennai",4.9
+561705,PUNJABI SPICE CHAAP,"Aliganj,Lucknow",--
+561913,Castle Cafe,"Whitefield,Bangalore",--
+562009,Greek pizza,"Indirapuram,Delhi",--
+562206,Butter Chicken Wala,Bikaner,--
+562241,Srinivasa Biryanis and More,"Governorpet,Vijayawada",--
+562263,STIR FRY EXPRESS,"Baner,Pune",--
+562339,Bhojanasthalam,"Madhapur,Hyderabad",--
+562512,WrapeX Internet Foods,"Kharadi,Pune",--
+562553,Momo Zone - The Momo Company,"Panchkula,Chandigarh",--
+562644,Secret Recipe,Manipal,--
+562699,Biryani Raaibar,"Malviya Nagar,Delhi",--
+562779,RS LUNCH HOME,"Bhayandar,Mumbai",--
+562809,KOHINOOR RESTAURANT,Kothagudem,--
+562842,Pizza Hut,"Vadapalani,Chennai",4.1
+562874,birbal ki khichdi,"Raj Nagar,Noida",4.7
+562883,Noodle bowl,"Viman Nagar,Pune",--
+562886,De Babu Bhai Cloud Kitchen,Jodhpur,4.2
+562933,U KITCHEN EXPRESS,"Chattarpur,Delhi",--
+563002,Radha Rani Cafe,Hindaun,--
+563152,punjabi zaika,"Nandanvan,Nagpur",--
+563162,ANJALI's KITCHEN,"Viman Nagar,Pune",--
+563185,DROOLING CHINESE,Rohtak,3.8
+563188,PIZZA HUNTER SHADOW,"Ambattur,Chennai",--
+563225,Hindustan Amritsari Naan,"Mayur Vihar,Delhi",--
+563354,Hotel Crowne Plaza,"Ambattur,Chennai",--
+563422,CREA LA TUA PIZZA,"Himayath Nagar,Hyderabad",--
+563503,Suruchi Snacks,"Kothrud,Pune",--
+563508,HOTEL AARAMBHA,"Sinhgad Road,Pune",--
+563614,Pizza Zone,Meerut,--
+563691,Taste of Mumbai,"Vashi,Mumbai",--
+563718,7th Heaven cake shop,Patna,--
+563992,ImGroot.in - Gomti Nagar,"Gomti Nagar,Lucknow",--
+564014,PanjTara,"Raj Nagar,Noida",--
+564058,ITALY PIZZA WORLD,"Benz Circle and Auto Nagar,Vijayawada",--
+564193,Nature2scoop's Icecream,Ratlam,--
+564225,KERALA KITCHEN,Jodhpur,3.8
+564309,Goila Butter Chicken,"Miyapur,Hyderabad",4.3
+564525,Cakeology - Hazratganj,"Hazratganj,Lucknow",--
+564541,Mise en place cafe,"Jadavpur,Kolkata",--
+564626,N Feast,Eluru,--
+564885,United Momos,Noida-1,--
+564955,Mingle Maggi,"Kukatpally,Hyderabad",--
+565029,NAGU FOODS,"Kadubeesanahalli,Bangalore",--
+565103,VADILAL ICE CREAMS,"Burrabazar,Kolkata",--
+565370,Hotel Royal,"Wagholi,Pune",--
+565560,SHAWARMA SHOWER,"Annanagar,Chennai",--
+565836,Tandoor House,Valsad,--
+565912,GTR Cafe,"HSR,Bangalore",--
+566018,SHOBHA ENTERPRISES,Karad,--
+566098,Nav Asha Fast Food,Varanasi,--
+566127,Connect We Tea,"Vijay Nagar,Indore",--
+566248,Faasos' Signature Wraps & Rolls,"South Extension,Delhi",--
+566408,Faasos' Signature Wraps & Rolls,"East Chd,Chandigarh",--
+566508,Faasos' Signature Wraps & Rolls,Varanasi,--
+566552,Pyara Sa  Tiffin,Mathura,--
+566577,HOTEL ROYAL AND CHIESE CENTR,"Magarpatta,Pune",--
+566638,chennur Biryani (New Branch ),Anantapur,--
+566686,Shakes & Bakes,"Vastrapur,Ahmedabad",--
+566713,Hyder's kitchen,"Madhapur,Hyderabad",--
+566816,MUTTON MAST KALANDAR,"Marathahalli,Bangalore",--
+566824,Ninja Momos,"Ashok Vihar,Delhi",--
+566886,Mumbaiya Delight Kitchen,"Bhayandar,Mumbai",--
+566929,Shakes N Fries,"Laxmi Nagar,Delhi",--
+567069,Biryani expertz,"Viman Nagar,Pune",--
+567089,Malvan Tadka,"Vashi,Mumbai",--
+567095,SHARK FIN RESTAURANT,"Banjara Hills,Hyderabad",--
+567212,Shero Home Food - Chettinad,Theni,--
+567218,Sree foods burger adda,Jaunpur,--
+567324,One Bowl,"Vastrapur,Ahmedabad",--
+567330,Shri Shyam Tasty Sandwich,"Vijay Nagar,Indore",--
+567506,HINDU MILITARY HOTEL,"Yelahanka,Bangalore",--
+567523,kancha fast food,Barnala,--
+567717,KARISHMA E BIRYANI,"Kothrud,Pune",--
+567881,DAILY DELIGHT,North-goa,4.7
+568273,JUGNU PUNJABI DHABA,"Virar,Mumbai",--
+568464,United Farmers Creamery UFC,"GOTA,Ahmedabad",--
+568480,CAKEFEAST,Raipur,--
+568482,P C HOTEL,Noida-1,--
+568575,Juicentrate,"Karappakam,Chennai",--
+568589,CAKES BY PRIHAN,"Vashi,Mumbai",--
+568645,Hunger Island,Ajmer,--
+568674,SHERI,"Magarpatta,Pune",--
+568758,Durga Khasta Corner,"Aminabad,Lucknow",--
+568837,CAKE AND BAKE,Kanchrapara,--
+568890,BHOJAN BHAAT,Patna,--
+568947,Rana Biryani HUB,"Dugri,Ludhiana",--
+569088,APANJAN,"Esplanade,Kolkata",--
+569092,Khushi Food Junction,"Chukkuwala,Dehradun",--
+569102,Punjabi Chicken And Fish Plaza,Fatehabad,--
+569104,Ez Pizza Shop,Gorakhpur,--
+569182,My Pizza Khichan,"Sector 15_FBD,Gurgaon",--
+569200,Bollywood Momos,"Kothrud,Pune",--
+569253,third wave coffee,"East Chd,Chandigarh",--
+569289,Balaji Tiffin ( Sunshine Enterprises),Adityapur,--
+569320,Spice Valley Restaurant,Bela-pratapgarh,--
+569395,Pizza 1st,Faridabad,--
+569439,Bengali Rannaghor,"Jayanagar,Bangalore",--
+569471,Food Centric Restaurant,"Piplod,Surat",--
+569501,Tea max cafe,Lakhimpur,--
+569536,CHATORIANS CAFE,Jahanabad,--
+569662,Spotlight Restaurant,"Hadapsar,Pune",--
+569713,Garden Grillz,Faridabad,--
+569715,Spicy Homes,"Wakad,Pune",--
+569962,CHICK TREAT,Theni,--
+569993,Morning Treat,"Vastrapur,Ahmedabad",--
+570040,Ya-marhaba mandi,"Banjara Hills,Hyderabad",--
+570082,MOORTHY TIFFIN CENTER,"Gandhipuram,Coimbatore",--
+570115,Madras Cafe,Meerut,--
+570142,Pandeyji Restaurant And Parcel Point,Porbandar,--
+570178,Om Sai Ram Food Junction,"Indiranagar,Bangalore",4.1
+570234,Deep Punjabi Restaurant,Haridwar,--
+570270,BARAGAD FOOD WORKS PVT LTD (HOUSE OF HUNGER),"Koramangala,Bangalore",--
+570289,The Dessert Heaven - Pure Veg,"Bandra West,Mumbai",5.0
+570548,Sabji Vala,Orai,--
+570662,Kwality Walls Frozen Dessert and Ice Cream Shop,"Chandkheda,Ahmedabad",--
+570712,Khatri foodies,"GOTA,Ahmedabad",--
+570799,Burger Beast,Bhopal,--
+570823,Dumpling and Momo,Faridabad,--
+570884,Shri Kunj eating Point,Banda,--
+571041,Noor's Noorani kitchen,"Vijay Nagar,Indore",--
+571122,Punjab Paratha Express,Udaipur,--
+571157,HUNGRY BEAR,"Malviya Nagar,Delhi",--
+571202,Rasoi,"Mayur Vihar,Delhi",--
+571207,SRI LAXMI FOOD COURT,"Gachibowli,Hyderabad",--
+571253,Magic Pizza & More,Gondia,--
+571346,Kebab Chacha,"Alipore,Kolkata",--
+571361,Vcan cafe,Rohtak,--
+571452,Melting Memories,"Vashi,Mumbai",--
+571458,Hotel Saivam,"George Town,Chennai",--
+571514,Coastline The Chinese Hut,"Bhayandar,Mumbai",--
+571523,Rathore Cafe,Ajmer,--
+571537,Pizza Delight,"Dilshad Gardens,Delhi",--
+571630,NATION OF ROLL,"Zirakpur,Chandigarh",--
+571713,the paratha king,Noida-1,--
+571775,Street Of Pizza,Faridabad,--
+571847,TASTE N' TALK,Jabalpur,--
+571919,Navratna Udupi Pure Veg,Central-goa,--
+571956,Shawarma Corner,Nagercoil,--
+571978,The Rolling Stove,Nagaon,--
+571995,The Griddles Bakery,"South Kolkata,Kolkata",--
+572047,Vinaya Royal Inn (PAN ASIAN FOOD),"Electronic City,Bangalore",--
+572078,The Pizza Hub,Vyara,--
+572088,Mistu Momos Cafe,Bardoli,--
+572143,Rajwadi Kathiyawadi,North-goa,--
+572242,New Punjabi Zaika,Faridabad,--
+572291,santosh kitchen,"Ashok Vihar,Delhi",--
+572513,Ting Tong Grills,Vellore,--
+572724,Amba's Kitchen,"Ganeshguri,Guwahati",--
+572798,THE SPICE DELIGHT,Noida-1,--
+572843,Breakfast king,Amritsar,--
+572862,Nani ki rasoi,Faridabad,--
+572871,Chinese Chowki,"Kothrud,Pune",--
+572915,PRATHAM INN,"Gomti Nagar,Lucknow",--
+572981,JD - Jodhpur Delight,Jodhpur,--
+572985,Saravana hotel,"Mylapore,Chennai",--
+572996,Ananta Puri veg,"Kothrud,Pune",--
+573123,GURJI DHABA,Kalady,4.1
+573450,WORKOUT MEALS,"Gachibowli,Hyderabad",--
+573519,daawat biryani,"MVP Colony,Vizag",--
+573631,Maa Sammo Idli & Dosa Corner,Varanasi,--
+573661,Maruti rasoi,Bilaspur,--
+573688,Saravana Chettinad,"Adyar,Chennai",--
+573767,Morya Lunch & Snacks,"Vashi,Mumbai",--
+574043,Babu Meat Shop,"Greenfields_FBD,Gurgaon",--
+574065,Fried Chicken Centre,"Fort Colaba,Mumbai",--
+574092,Jhole Jhale Bangali,"Ruby Area,Kolkata",--
+574268,The Meals Junction,"Indiranagar,Bangalore",4.6
+574293,The Masala Bay Leaf,"Kammanahalli/Kalyan Nagar,Bangalore",--
+574302,Mad about Momos,"sohna road,Gurgaon",--
+574315,Healthy me,"Baner,Pune",--
+574475,The Cold Hearted,"Powai,Mumbai",--
+574498,VISHAL FAST FOODS,"Aliganj,Lucknow",--
+574529,Grill N Spices,"Ashok Vihar,Delhi",--
+574565,NOMOU VEGAN ICECREAM,"Indiranagar,Bangalore",--
+574612,Khan chicken,"Dilshad Gardens,Delhi",--
+574657,Nero burgers,"Bandra West,Mumbai",--
+574818,Mohan hotel and chats,"Majestic,Bangalore",--
+574845,AAI EKVIRA AAGRI KOLI DHABA,"Vashi,Mumbai",--
+575319,MOHABBAT RESTAURANT,"Electronic City,Bangalore",--
+575322,Honey bee cafe,"Chrompet,Chennai",--
+575369,VILLAGE COOKIES,"Santoshnagar & Saidabad,Hyderabad",--
+575409,TASTE OF SHILLONG,Shillong,--
+575427,TARTE RESTAURANT,Aurangabad,--
+575470,GSR Dharbar Biriyani,"Medavakkam,Chennai",--
+575586,Urban Edge,"Greater Mohali,Chandigarh",--
+575658,Annapurna Food Corner,"Laxmi Nagar,Delhi",--
+575862,Beluga,"Jubilee Hills,Hyderabad",--
+575885,Karigari,Noida-1,--
+575891,MORNING CUPP,"Kukatpally,Hyderabad",--
+575902,Ayush fast food centre,"Ruby Area,Kolkata",--
+576227,Healthy Conclusion,"Chattarpur,Delhi",--
+576244,HRX by Eatfit,"Mogappair,Chennai",5.0
+576338,Mughlai Gharana Since 1987,"Dwarka,Delhi",--
+576403,CAKEFELLAS BAKERY,"Zirakpur,Chandigarh",--
+576477,Bhola Veg Corner,"Aliganj,Lucknow",--
+576482,KOLI HUT/ PAVITHRA M/ SLV ENTERPRISES,"Sanjay Nagar, New BEL Road,Bangalore",--
+576752,FOOD POINT,"Virar,Mumbai",--
+576791,HOTEL PANDIYAS KARAIKUDI CHETTINAD RESTAURANT,"Porur,Chennai",--
+576838,The street kitchen,"Tarnaka, Nacharam & Malkajigiri,Hyderabad",--
+576844,MALGUDI MITHAIS,Madurai,--
+576914,Roti House,"Whitefield,Bangalore",--
+577172,HANGOVER BIRIYANI,"Sanjay Nagar, New BEL Road,Bangalore",--
+577260,MA'S HOMEMADE FOOD,"sohna road,Gurgaon",--
+577303,Shobha Refreshment,"Powai,Mumbai",--
+577351,SPOT SEVEN FOOD CAFE,"Sadar,Nagpur",--
+577355,Sankalp Paratha House And Breakfast,"Sangvi,Pune",--
+577548,Nashta Centre,"Nizampet & Pragathi Nagar,Hyderabad",--
+577706,CHOW MOW CHINESE & FAST FOOD,Varanasi,--
+577718,Zaika  Fast  Food,Moradabad,--
+577786,Sonali Vada Pav,Gondal,--
+577810,Metro Food Corner,"Ashok Vihar,Delhi",--
+578122,DK Momos,"Rohini,Delhi",--
+578139,HOTEL LAXMI,Kolhapur,--
+578263,SRA Foods,"Indirapuram,Delhi",--
+578294,A LA KIEV (D & K COMPANY),"Behala,Kolkata",--
+578316,Apna Adda,Faridabad,--
+578383,Nagori Golden Fast Food,"Matunga Wadala,Mumbai",--
+578397,KITTY PIZZA,Aligarh,--
+578510,MANDI.IN,"Vanasthalipuram,Hyderabad",--
+578585,Bubble Cakery,Barnala,--
+578792,WE CHAI,"Indirapuram,Delhi",--
+578982,Anish Elite Exotic Restaurant,Eluru,--
+579209,Banarasi Chinese & Momos,"Piplod,Surat",--
+579241,JH 10 Cafe,Bokaro,--
+579256,Akram's Biryani,"Dumdum,Kolkata",--
+579349,The Pitchers Cafe,"Hathibarkala,Dehradun",--
+579377,Rushabh Caterers & Tiffin Service,"Adajan,Surat",--
+579468,Moms kitchen,Bokaro,--
+579469,Jhanvis kitchen,"Sadar,Nagpur",--
+579591,Love 99,"Fort Colaba,Mumbai",--
+579610,TRUE FOOD LOVERS,"Indirapuram,Delhi",--
+580154,Food O Meter,Gorakhpur,--
+580537,BIRIYANIZZ,"Ambattur,Chennai",--
+580553,CHINESE BITE,"Battarahalli,Bangalore",--
+580582,A one food Corner,"Akota,Vadodara",--

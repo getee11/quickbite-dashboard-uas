@@ -1,0 +1,28 @@
+name: Verifikasi ETL QuickBite
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 0 * * 1'
+  push:
+    paths: ['etl/**', 'data/**', '.github/workflows/etl.yml']
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Bangun dari sampel dan verifikasi snapshot
+        shell: bash
+        run: |
+          set -o pipefail
+          python etl/build.py --output "$RUNNER_TEMP/hasil" 2>&1 | tee etl.log
+          diff -r data/quickbite_marts "$RUNNER_TEMP/hasil/quickbite_marts"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: log-etl
+          path: etl.log

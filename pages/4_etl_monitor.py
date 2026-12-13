@@ -2,7 +2,8 @@ import streamlit as st
 from dashboard_ui import apply_design, page_heading
 import sqlite3
 import pandas as pd
-import os
+from contextlib import closing
+from pathlib import Path
 
 st.set_page_config(page_title="ETL Monitor | QuickBite BI", page_icon="🛠️", layout="wide")
 apply_design("etl")
@@ -12,34 +13,33 @@ page_heading("etl",
     "Inspeksi real-time struktur Data Warehouse SQLite, jumlah baris tabel fakta & dimensi, serta alat kueri kustom.",
 )
 
-db_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'food_delivery_dw.db')
+db_path = Path(__file__).resolve().parents[1] / 'data' / 'food_delivery_dw.db'
+
+def open_database():
+    return sqlite3.connect(db_path.as_uri() + "?mode=ro", uri=True)
+
 
 @st.cache_data
-def get_db_info():
-    if not os.path.exists(db_path):
-        return None, []
-    conn = sqlite3.connect(db_path)
-    cursor = conn.cursor()
-    cursor.execute("SELECT name FROM sqlite_master WHERE type='table';")
-    tables = [row[0] for row in cursor.fetchall()]
+def get_db_info(modified):
+    with closing(open_database()) as conn:
+        tables = conn.execute("SELECT name FROM sqlite_master WHERE type='table' ORDER BY name").fetchall()
+        stats = []
+        for (name,) in tables:
+            identifier = name.replace('"', '""')
+            count = conn.execute(f'SELECT COUNT(*) FROM "{identifier}"').fetchone()[0]
+            stats.append({"Table Name": name, "Row Count": count})
+    return db_path.stat().st_size / (1024*1024), stats
 
-    table_stats = []
-    for t in tables:
-        try:
-            cursor.execute(f"SELECT COUNT(*) FROM {t}")
-            cnt = cursor.fetchone()[0]
-            table_stats.append({"Table Name": t, "Row Count": cnt})
-        except:
-            pass
-    conn.close()
-    return os.path.getsize(db_path) / (1024*1024), table_stats
 
-db_size_mb, stats = get_db_info()
+try:
+    db_size_mb, stats = get_db_info(db_path.stat().st_mtime_ns)
+except (OSError, sqlite3.Error):
+    db_size_mb, stats = None, []
 
 if db_size_mb is not None:
     col1, col2, col3 = st.columns(3)
     col1.metric("Database File Size", f"{db_size_mb:.2f} MB")
-    col2.metric("Total Tables / Views", f"{len(stats)}")
+    col2.metric("Jumlah tabel", f"{len(stats)}")
     col3.metric("Storage Engine", f"SQLite {sqlite3.sqlite_version}")
 
 else:
@@ -56,9 +56,11 @@ with editor:
 
     if st.button("Jalankan Query"):
         try:
-            conn = sqlite3.connect(db_path)
-            df_res = pd.read_sql_query(query, conn)
-            conn.close()
+            with closing(open_database()) as conn:
+                allowed = {sqlite3.SQLITE_SELECT, sqlite3.SQLITE_READ,
+                           sqlite3.SQLITE_FUNCTION, sqlite3.SQLITE_RECURSIVE}
+                conn.set_authorizer(lambda action, *_: sqlite3.SQLITE_OK if action in allowed else sqlite3.SQLITE_DENY)
+                df_res = pd.read_sql_query(query, conn)
             st.success("Query berhasil dieksekusi!")
             st.dataframe(df_res, width="stretch")
         except Exception as e:
